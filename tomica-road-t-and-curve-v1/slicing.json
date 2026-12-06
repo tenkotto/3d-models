@@ -1,0 +1,35 @@
+{
+  "profile": "Bambu A1, 0.4 mm nozzle, 0.2 mm layers, Generic PLA, 10% gyroid, 3 walls, support/brim off",
+  "results": {
+    "curve_45": {
+      "sha256": "05f6954dda8a4dda229fa889e15b7e876bcf1b4ed344245997fb070d65627726",
+      "grams": 31.755966186523438,
+      "minutes": 56.870707194010414,
+      "placed_bbox_mm": {
+        "depth": 196.40338134765625,
+        "height": 2.799999952316284,
+        "width": 210.92626953125,
+        "x": 18.510536193847656,
+        "y": 31.97882652282715,
+        "z": 0.0
+      },
+      "warning": "",
+      "support_paths": false
+    },
+    "t_junction": {
+      "sha256": "434c7f0df423c4f6e424b7222e1c73167252cb172aa87f5cc66dcb8486a55a46",
+      "grams": 50.00408172607422,
+      "minutes": 85.79396158854166,
+      "placed_bbox_mm": {
+        "depth": 151.5,
+        "height": 4.0,
+        "width": 191.0,
+        "x": 32.5,
+        "y": 52.25,
+        "z": 0.0
+      },
+      "warning": "",
+      "support_paths": false
+    }
+  }
+}

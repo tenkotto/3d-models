@@ -1,0 +1,46 @@
+TOMICA OVERPASS — efficient v2 / 印刷メモ
+
+Print only files in parts/. STL and 3MF are alternatives, not extra pieces.
+Geometry-only 3MF: apply the following settings in your own slicer.
+parts/ 内が印刷用です。3MF に以下の印刷設定は自動適用されません。
+
+PLA / 0.4 mm nozzle / nominal 0.2 mm layers
+3 walls / 5 top layers with 1.0 mm minimum top thickness / 3 bottom layers
+Gyroid infill / supplied orientation (Z=0) / no scaling
+
+File                  Qty   Infill   Supports
+ramp_1.3mf             2     10%      Normal auto, snug, on build plate only
+ramp_2.3mf             2      5%      Off
+ramp_3.3mf             2      5%      Off
+ramp_4.3mf             2      5%      Off
+ramp_5_abutment.3mf    2      5%      Off
+bridge_deck.3mf        1     15%      Off
+
+11 main pieces. Every part footprint: 191 x 112 mm.
+220 x 220 mm bed assumed for geometry fit; check your usable bed before slicing.
+Assembled upper route: 1791 mm long, 112 mm wide, 96.4 mm high.
+Lower road: reuse existing v5 straight road. Nominal clearance: 72 mm.
+
+順番: 地面側から 1 → 2 → 3 → 4 → 5 → 橋。
+反対側は同じ部品をテーブル上で180度回転し、左右対称に並べます。
+橋は最後に、4つの受け座と突起に上から載せます。接着は不要です。
+
+Optional fit test: optional/fit_male.3mf + optional/fit_female.3mf, one each.
+Start with coupons, one ramp_1 with the old road, then both abutments + deck.
+Remove ramp_1 underside support before assembly. Check top surfaces and warping.
+Single-colour printing + painted road lines avoids multi-colour purge waste.
+
+Measured slicer estimate for all 11 pieces:
+1,649 g / 51.9 h, saving 345 g (17.3%) against all ramps at 10%.
+Assumption: Bambu A1, 0.4 mm, textured PEI, Generic PLA, Bambu Studio 02.09.01.70.
+Actual printer unconfirmed. Coupons, existing roads and failed prints excluded.
+
+CAD・メッシュ・上記条件でのスライスは確認済み。
+実印刷・はめ合い・強度・子供が遊ぶ際の耐久性は未検証です。
+Ready for a test print; physical fit and strength are not yet verified.
+Existing v1 parts can be reused: no geometry/interface change is required.
+
+output/ and slicing/experiments/ are viewing/diagnostic files, NOT print plates.
+Local slicing/runs/*.gcode files are benchmark data for an assumed printer.
+They are excluded from the ZIP and are NOT print deliverables.
+See README.md for detailed assembly, Japanese reference and audit evidence.

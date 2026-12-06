@@ -1,0 +1,828 @@
+{
+  "v5/cross": {
+    "triangles": 912,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      191.0,
+      2.8
+    ],
+    "size_mm": [
+      191.0,
+      191.0,
+      2.8
+    ],
+    "volume_mm3": 61549.5378,
+    "unchanged_copy": false,
+    "source_sha256": "bce43ad7e9aefdb7fc8502c5a704379dd7a83b47e759ddb3a26cd74763542e1b",
+    "cleanup": {
+      "grid_mm": 0.0001,
+      "maximum_grid_shift_mm": 6.722856642064329e-05,
+      "collinear_triangle_edge_splits": 0,
+      "plane_preserving_edge_collapses": 0,
+      "maximum_incident_plane_error_mm": 0,
+      "maximum_collinear_edge_length_mm": 0,
+      "collapsed_faces_removed": 42,
+      "opposite_pairs_removed": 0
+    },
+    "underside": {
+      "file": "parts/v5/cross.stl",
+      "sha256": "52eb6eabf1088dddf2b991d424fc1dd09618ff0649e32b1539989443cb136aeb",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        191.0,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 25514.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    }
+  },
+  "v5/cross_crosswalk": {
+    "triangles": 1348,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      191.0,
+      2.8
+    ],
+    "size_mm": [
+      191.0,
+      191.0,
+      2.8
+    ],
+    "volume_mm3": 63115.4578,
+    "unchanged_copy": false,
+    "source_sha256": "56d2bfcfebfbe11529bceb0ab2bc187e778d921252718ab844fbd3f897295eab",
+    "cleanup": {
+      "grid_mm": 0.0001,
+      "maximum_grid_shift_mm": 6.74130402166565e-05,
+      "collinear_triangle_edge_splits": 13,
+      "plane_preserving_edge_collapses": 0,
+      "maximum_incident_plane_error_mm": 5.551115123125783e-17,
+      "maximum_collinear_edge_length_mm": 0,
+      "collapsed_faces_removed": 77,
+      "opposite_pairs_removed": 0
+    },
+    "underside": {
+      "file": "parts/v5/cross_crosswalk.stl",
+      "sha256": "8fd10570fe91c74aa612fbc19b5ccc4091a019416db7733e17fc5803b0287c59",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        191.0,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 25514.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [
+        1.3,
+        2.4
+      ],
+      "flat_at_sampled_points": true
+    }
+  },
+  "v5/curve": {
+    "triangles": 1306,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      151.5,
+      151.5,
+      2.8
+    ],
+    "size_mm": [
+      151.5,
+      151.5,
+      2.8
+    ],
+    "volume_mm3": 34043.7851,
+    "unchanged_copy": false,
+    "source_sha256": "e87da8162a50e26a90a848bc7312226934156057afd3e570b7b7fc8d652155bc",
+    "cleanup": {
+      "grid_mm": 0.0001,
+      "maximum_grid_shift_mm": 6.867366913862209e-05,
+      "collinear_triangle_edge_splits": 11,
+      "plane_preserving_edge_collapses": 0,
+      "maximum_incident_plane_error_mm": 1.4210854715202004e-14,
+      "maximum_collinear_edge_length_mm": 0,
+      "collapsed_faces_removed": 45,
+      "opposite_pairs_removed": 0
+    },
+    "underside": {
+      "file": "parts/v5/curve.stl",
+      "sha256": "8123943c71a8f92509a51066daf90c659245ea26766d4c7165a3a164c7dc48ed",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        151.5,
+        151.5,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 14013.5,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [
+        1.3,
+        2.4
+      ],
+      "flat_at_sampled_points": true
+    }
+  },
+  "v5/straight": {
+    "triangles": 498,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      112.0,
+      2.8
+    ],
+    "size_mm": [
+      191.0,
+      112.0,
+      2.8
+    ],
+    "volume_mm3": 43360.3688,
+    "unchanged_copy": false,
+    "source_sha256": "75f1331bd7e4dc2e5829ca90b838d62c44ce894daa6a7c7076a9ad637820b719",
+    "cleanup": {
+      "grid_mm": 0.0001,
+      "maximum_grid_shift_mm": 5.591578402310124e-05,
+      "collinear_triangle_edge_splits": 0,
+      "plane_preserving_edge_collapses": 0,
+      "maximum_incident_plane_error_mm": 0,
+      "maximum_collinear_edge_length_mm": 0,
+      "collapsed_faces_removed": 22,
+      "opposite_pairs_removed": 0
+    },
+    "underside": {
+      "file": "parts/v5/straight.stl",
+      "sha256": "014f4aca06fbabfa5e873d47e88d1940832ad7b5f734d34ef8fff64184329255",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17877.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    }
+  },
+  "v5/straight_crosswalk": {
+    "triangles": 672,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      112.0,
+      2.8
+    ],
+    "size_mm": [
+      191.0,
+      112.0,
+      2.8
+    ],
+    "volume_mm3": 44083.9688,
+    "unchanged_copy": false,
+    "source_sha256": "3040250ad5161ee021fedd8cca61df56cc1b71d495433c69133dce81175cc767",
+    "cleanup": {
+      "grid_mm": 0.0001,
+      "maximum_grid_shift_mm": 5.591578402310124e-05,
+      "collinear_triangle_edge_splits": 0,
+      "plane_preserving_edge_collapses": 0,
+      "maximum_incident_plane_error_mm": 0,
+      "maximum_collinear_edge_length_mm": 0,
+      "collapsed_faces_removed": 22,
+      "opposite_pairs_removed": 0
+    },
+    "underside": {
+      "file": "parts/v5/straight_crosswalk.stl",
+      "sha256": "21fa651487f250e7b4506feaf5aad0e0b6d54bfe8c41de5366c7addb578a2c02",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17877.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    }
+  },
+  "v5/straight_half": {
+    "triangles": 468,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      111.0,
+      112.0,
+      2.8
+    ],
+    "size_mm": [
+      111.0,
+      112.0,
+      2.8
+    ],
+    "volume_mm3": 21606.7685,
+    "unchanged_copy": false,
+    "source_sha256": "d5ea5257037123db811c66ec58fcca43fa828bfe5c0654b3e0df97610779f4f7",
+    "cleanup": {
+      "grid_mm": 0.0001,
+      "maximum_grid_shift_mm": 5.286886796049425e-05,
+      "collinear_triangle_edge_splits": 0,
+      "plane_preserving_edge_collapses": 0,
+      "maximum_incident_plane_error_mm": 0,
+      "maximum_collinear_edge_length_mm": 0,
+      "collapsed_faces_removed": 22,
+      "opposite_pairs_removed": 0
+    },
+    "underside": {
+      "file": "parts/v5/straight_half.stl",
+      "sha256": "f90d295caae1dcb539a5392a1939772efb34e1885814f7be5519e21bf4ab46f1",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        111.0,
+        112.0,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 8917.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    }
+  },
+  "flow/bend_left_15": {
+    "triangles": 8266,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      199.10471,
+      130.86169,
+      2.8
+    ],
+    "size_mm": [
+      199.10471,
+      130.86169,
+      2.8
+    ],
+    "volume_mm3": 43360.3584,
+    "unchanged_copy": false,
+    "source_sha256": "bac57a7c549ae8481bcf9d67442ddbe4e5c38db1369155269a63fa199d414303",
+    "cleanup": {
+      "grid_mm": 0.0001,
+      "maximum_grid_shift_mm": 7.701390044067386e-05,
+      "collinear_triangle_edge_splits": 0,
+      "plane_preserving_edge_collapses": 0,
+      "maximum_incident_plane_error_mm": 0,
+      "maximum_collinear_edge_length_mm": 0,
+      "collapsed_faces_removed": 38,
+      "opposite_pairs_removed": 0
+    },
+    "underside": {
+      "file": "parts/flow/bend_left_15.stl",
+      "sha256": "94984857d568f39cee93998b301fcf0c532e392528899d328f7732d1add1a554",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        199.10470581054688,
+        130.8616943359375,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17882.5,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [
+        1.2
+      ],
+      "flat_at_sampled_points": true
+    }
+  },
+  "flow/bend_right_15": {
+    "triangles": 8308,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      187.7563,
+      130.86169,
+      2.8
+    ],
+    "size_mm": [
+      187.7563,
+      130.86169,
+      2.8
+    ],
+    "volume_mm3": 43360.3639,
+    "unchanged_copy": false,
+    "source_sha256": "2be848c188aeeb64cbcc75ec3335a20192d5b066c6b0113435aec79a0d758281",
+    "cleanup": {
+      "grid_mm": 0.0001,
+      "maximum_grid_shift_mm": 7.409400474313628e-05,
+      "collinear_triangle_edge_splits": 0,
+      "plane_preserving_edge_collapses": 0,
+      "maximum_incident_plane_error_mm": 0,
+      "maximum_collinear_edge_length_mm": 0,
+      "collapsed_faces_removed": 22,
+      "opposite_pairs_removed": 0
+    },
+    "underside": {
+      "file": "parts/flow/bend_right_15.stl",
+      "sha256": "50bc707d2894aac591402bc16c4f772c959173feb956744357ae9c5d20373aef",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        187.7563018798828,
+        130.8616943359375,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17882.5,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [
+        1.3
+      ],
+      "flat_at_sampled_points": true
+    }
+  },
+  "terrain/gentle_hill": {
+    "triangles": 6390,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      112.0,
+      6.8
+    ],
+    "size_mm": [
+      191.0,
+      112.0,
+      6.8
+    ],
+    "volume_mm3": 70051.3492,
+    "unchanged_copy": false,
+    "source_sha256": "8031891a17623cac209d1f7224c625b53b7a2680d06446847b982d905a848bf5",
+    "cleanup": {
+      "grid_mm": 0.0001,
+      "maximum_grid_shift_mm": 6.489851029813952e-05,
+      "collinear_triangle_edge_splits": 0,
+      "plane_preserving_edge_collapses": 0,
+      "maximum_incident_plane_error_mm": 0,
+      "maximum_collinear_edge_length_mm": 0,
+      "collapsed_faces_removed": 16,
+      "opposite_pairs_removed": 0
+    },
+    "underside": {
+      "file": "parts/terrain/gentle_hill.stl",
+      "sha256": "cdfb6c976016dd83367e15e08a5c9c7f59bc3af412f9d778faf2f7cf656830f5",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        6.800000190734863
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17901.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    }
+  },
+  "terrain/hill_curve": {
+    "triangles": 7766,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      151.5,
+      151.5,
+      4.3
+    ],
+    "size_mm": [
+      151.5,
+      151.5,
+      4.3
+    ],
+    "volume_mm3": 40604.7942,
+    "unchanged_copy": false,
+    "source_sha256": "8b6681b31a9c69967bd38f5ff4f346cf523ab53f6e93b7e4658d2d7b7ac21ee6",
+    "cleanup": {
+      "grid_mm": 0.0001,
+      "maximum_grid_shift_mm": 8.486079909422538e-05,
+      "collinear_triangle_edge_splits": 11,
+      "plane_preserving_edge_collapses": 0,
+      "maximum_incident_plane_error_mm": 1.4210854715202004e-14,
+      "maximum_collinear_edge_length_mm": 0,
+      "collapsed_faces_removed": 47,
+      "opposite_pairs_removed": 0
+    },
+    "underside": {
+      "file": "parts/terrain/hill_curve.stl",
+      "sha256": "329cd90833fe000f639c3bea112022a6978a5c2d8827f949aece2d5f6f5d6040",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        151.5,
+        151.5,
+        4.300000190734863
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 14113.25,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [
+        1.3,
+        2.4
+      ],
+      "flat_at_sampled_points": true
+    }
+  },
+  "terrain/rolling_road": {
+    "triangles": 6390,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      112.0,
+      4.2997
+    ],
+    "size_mm": [
+      191.0,
+      112.0,
+      4.2997
+    ],
+    "volume_mm3": 53391.3383,
+    "unchanged_copy": false,
+    "source_sha256": "72929d9e0a8a65c76dcdf33aafdb1d37ef87155ffb38487c57ee5d85cee00d30",
+    "cleanup": {
+      "grid_mm": 0.0001,
+      "maximum_grid_shift_mm": 6.489851029813952e-05,
+      "collinear_triangle_edge_splits": 0,
+      "plane_preserving_edge_collapses": 0,
+      "maximum_incident_plane_error_mm": 0,
+      "maximum_collinear_edge_length_mm": 0,
+      "collapsed_faces_removed": 16,
+      "opposite_pairs_removed": 0
+    },
+    "underside": {
+      "file": "parts/terrain/rolling_road.stl",
+      "sha256": "7e81a548efc373c8f18ab83947048facbdbb8b7f4a56d88906d585519f02e8c3",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        4.299699783325195
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17901.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    }
+  },
+  "overpass/bridge_deck": {
+    "triangles": 396,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      112.0,
+      22.0
+    ],
+    "size_mm": [
+      191.0,
+      112.0,
+      22.0
+    ],
+    "volume_mm3": 122296.8136,
+    "unchanged_copy": true,
+    "source_sha256": "c9873dc3bca74322dc21792d566d117313d4a9da3c5c1c1f03ed6fd7f84d8451",
+    "cleanup": null,
+    "underside": {
+      "file": "parts/overpass/bridge_deck.stl",
+      "sha256": "c9873dc3bca74322dc21792d566d117313d4a9da3c5c1c1f03ed6fd7f84d8451",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        22.0
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 146.0,
+      "sampled_bed_xy_area_mm2": 17709.0,
+      "lowest_surface_above_bed_mm": [
+        2.3,
+        5.9
+      ],
+      "horizontal_downward_face_heights_mm": [
+        2.3,
+        5.9
+      ],
+      "flat_at_sampled_points": false
+    }
+  },
+  "overpass/ramp_1": {
+    "triangles": 9782,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      112.0,
+      24.9474
+    ],
+    "size_mm": [
+      191.0,
+      112.0,
+      24.9474
+    ],
+    "volume_mm3": 89954.8135,
+    "unchanged_copy": false,
+    "source_sha256": "f636f1fd6f9cb4490efe7fca68379dd2f9666c419f1ab58651bbc1d90ce813d7",
+    "cleanup": {
+      "grid_mm": 0.0001,
+      "maximum_grid_shift_mm": 6.937089657646966e-05,
+      "collinear_triangle_edge_splits": 1,
+      "plane_preserving_edge_collapses": 0,
+      "maximum_incident_plane_error_mm": 0,
+      "maximum_collinear_edge_length_mm": 0,
+      "collapsed_faces_removed": 47,
+      "opposite_pairs_removed": 0
+    },
+    "underside": {
+      "file": "parts/overpass/ramp_1.stl",
+      "sha256": "2dacf1988629b905a186061c56d24556b90fb512a73ed66003e6f0eb047d1848",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        24.947399139404297
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17863.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [
+        1.3
+      ],
+      "flat_at_sampled_points": true
+    }
+  },
+  "overpass/ramp_2": {
+    "triangles": 10740,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      112.0,
+      44.8443
+    ],
+    "size_mm": [
+      191.0,
+      112.0,
+      44.8443
+    ],
+    "volume_mm3": 343893.8974,
+    "unchanged_copy": true,
+    "source_sha256": "6066cf98c9ec595f5aff834847aaa024fd4f3725475af373d3fbddd386c5ebd8",
+    "cleanup": null,
+    "underside": {
+      "file": "parts/overpass/ramp_2.stl",
+      "sha256": "6066cf98c9ec595f5aff834847aaa024fd4f3725475af373d3fbddd386c5ebd8",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        44.84429931640625
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17849.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    }
+  },
+  "overpass/ramp_3": {
+    "triangles": 10608,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      112.0,
+      69.3616
+    ],
+    "size_mm": [
+      191.0,
+      112.0,
+      69.3616
+    ],
+    "volume_mm3": 754507.9716,
+    "unchanged_copy": true,
+    "source_sha256": "dcbc61f47cf88538fa9aeabdc5ab31f6e919f741261802d4aa17e4cf18e36c9d",
+    "cleanup": null,
+    "underside": {
+      "file": "parts/overpass/ramp_3.stl",
+      "sha256": "dcbc61f47cf88538fa9aeabdc5ab31f6e919f741261802d4aa17e4cf18e36c9d",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        69.36160278320312
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17849.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    }
+  },
+  "overpass/ramp_4": {
+    "triangles": 10740,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      112.0,
+      89.4838
+    ],
+    "size_mm": [
+      191.0,
+      112.0,
+      89.4838
+    ],
+    "volume_mm3": 1165122.0195,
+    "unchanged_copy": true,
+    "source_sha256": "58098c0a7cf1792990ddf280c9c7a571d3440f35945e2d8afc37cdcbf36de6fb",
+    "cleanup": null,
+    "underside": {
+      "file": "parts/overpass/ramp_4.stl",
+      "sha256": "58098c0a7cf1792990ddf280c9c7a571d3440f35945e2d8afc37cdcbf36de6fb",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        89.48380279541016
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17849.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    }
+  },
+  "overpass/ramp_5_abutment": {
+    "triangles": 9260,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      112.0,
+      96.4
+    ],
+    "size_mm": [
+      191.0,
+      112.0,
+      96.4
+    ],
+    "volume_mm3": 1436861.7045,
+    "unchanged_copy": true,
+    "source_sha256": "0b1073c04d79bfec29b50530273dfbccbb23af007b80ce69efc090e52e9d2c43",
+    "cleanup": null,
+    "underside": {
+      "file": "parts/overpass/ramp_5_abutment.stl",
+      "sha256": "0b1073c04d79bfec29b50530273dfbccbb23af007b80ce69efc090e52e9d2c43",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        96.4000015258789
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 18140.5,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    }
+  }
+}

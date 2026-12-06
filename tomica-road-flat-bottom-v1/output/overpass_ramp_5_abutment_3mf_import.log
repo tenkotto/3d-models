@@ -1,0 +1,14 @@
+[ramp_5_abutment.3mf]
+size_x = 191.000000
+size_y = 112.000000
+size_z = 96.400002
+min_x = -95.500000
+min_y = -56.000000
+min_z = -48.200001
+max_x = 95.500000
+max_y = 56.000000
+max_z = 48.200001
+number_of_facets = 9260
+manifold = yes
+number_of_parts =  1
+volume = 1436909.375000

@@ -1,0 +1,14 @@
+[straight_half.3mf]
+size_x = 111.000000
+size_y = 112.000000
+size_z = 2.800000
+min_x = -55.500000
+min_y = -56.000000
+min_z = -1.400000
+max_x = 55.500000
+max_y = 56.000000
+max_z = 1.400000
+number_of_facets = 468
+manifold = yes
+number_of_parts =  1
+volume = 21606.757812

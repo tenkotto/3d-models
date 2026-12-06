@@ -1,0 +1,17 @@
+{
+  "gentle_hill": {
+    "retained_end_zone_difference_volume_mm3": 0.0,
+    "note": "Float32/Boolean numerical residue; tolerance 0.0001 mm3.",
+    "bambu_geometry_import": "manifold=yes; not sliced"
+  },
+  "rolling_road": {
+    "retained_end_zone_difference_volume_mm3": 0.0,
+    "note": "Float32/Boolean numerical residue; tolerance 0.0001 mm3.",
+    "bambu_geometry_import": "manifold=yes; not sliced"
+  },
+  "hill_curve": {
+    "retained_end_zone_difference_volume_mm3": 2.2442922441949047e-05,
+    "note": "Float32/Boolean numerical residue; tolerance 0.0001 mm3.",
+    "bambu_geometry_import": "manifold=yes; not sliced"
+  }
+}

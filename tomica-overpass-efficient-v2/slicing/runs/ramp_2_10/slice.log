@@ -1,0 +1,4 @@
+[2026-11-28 16:18:06.147036] [0x000000020815ec40] [warning] [BambuStudio.cpp:1845 run] cli mode, Current BambuStudio Version 02.09.01.70
+[2026-11-28 16:18:06.153501] [0x000000020815ec40] [warning] [BambuStudio.cpp:4326 run] no filament colors found in projects
+[2026-11-28 16:18:06.687685] [0x000000016ef73000] [error]   [FillFloatingConcentric.cpp:487 detect_floating_line] ZFiller: encounter idx from clip: 26
+[2026-11-28 16:18:06.825538] [0x000000020815ec40] [warning] [SupportParameters.hpp:204 SupportParameters] tree support default to organic support

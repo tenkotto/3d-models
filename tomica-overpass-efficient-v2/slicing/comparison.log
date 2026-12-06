@@ -1,0 +1,73 @@
+ramp_1_10_support exit 0
+; model printing time: 2h 7m 3s; total estimated time: 2h 13m 20s
+; total filament length [mm] : 21427.20
+; total filament volume [cm^3] : 51538.44
+; total filament weight [g] : 63.91
+ramp_2_10 exit 0
+; model printing time: 4h 21m 57s; total estimated time: 4h 28m 14s
+; total filament length [mm] : 42959.76
+; total filament volume [cm^3] : 103330.34
+; total filament weight [g] : 128.13
+ramp_3_10 exit 0
+; model printing time: 6h 6m 1s; total estimated time: 6h 12m 19s
+; total filament length [mm] : 65347.01
+; total filament volume [cm^3] : 157177.97
+; total filament weight [g] : 194.90
+ramp_4_10 exit 0
+; model printing time: 8h 0m 40s; total estimated time: 8h 6m 57s
+; total filament length [mm] : 89433.89
+; total filament volume [cm^3] : 215113.71
+; total filament weight [g] : 266.74
+ramp_5_abutment_10 exit 0
+; model printing time: 8h 38m 14s; total estimated time: 8h 44m 31s
+; total filament length [mm] : 102938.73
+; total filament volume [cm^3] : 247596.66
+; total filament weight [g] : 307.02
+ramp_2_5 exit 0
+; model printing time: 4h 10m 7s; total estimated time: 4h 16m 24s
+; total filament length [mm] : 39952.03
+; total filament volume [cm^3] : 96095.90
+; total filament weight [g] : 119.16
+ramp_3_5 exit 0
+; model printing time: 5h 8m 29s; total estimated time: 5h 14m 47s
+; total filament length [mm] : 53887.53
+; total filament volume [cm^3] : 129614.69
+; total filament weight [g] : 160.72
+ramp_4_5 exit 0
+; model printing time: 6h 32m 59s; total estimated time: 6h 39m 16s
+; total filament length [mm] : 71586.57
+; total filament volume [cm^3] : 172185.87
+; total filament weight [g] : 213.51
+ramp_5_abutment_5 exit 0
+; model printing time: 6h 21m 58s; total estimated time: 6h 28m 15s
+; total filament length [mm] : 77341.18
+; total filament volume [cm^3] : 186027.34
+; total filament weight [g] : 230.67
+bridge_deck_15 exit 0
+; model printing time: 2h 2m 19s; total estimated time: 2h 8m 37s
+; total filament length [mm] : 24542.30
+; total filament volume [cm^3] : 59031.14
+; total filament weight [g] : 73.20
+{
+  "printer_assumption": "Bambu Lab A1, 0.4 mm nozzle, textured PEI, Generic PLA 1.24 g/cm3",
+  "slicer": "Bambu Studio 02.09.01.70",
+  "layer_height_mm": 0.2,
+  "walls": 3,
+  "top_layers": 5,
+  "bottom_layers": 3,
+  "infill": "gyroid",
+  "supports": "ramp_1 only, normal auto / snug / on bed only",
+  "brim": false,
+  "colour": "single colour; paint markings",
+  "baseline_total": {
+    "grams": 1994.5963516235352,
+    "hours": 61.65640367296007
+  },
+  "efficient_total": {
+    "grams": 1649.1449813842773,
+    "hours": 51.87898885091146
+  },
+  "saved_grams": 345.4513702392578,
+  "saved_percent": 17.31936238417723,
+  "excluded": "Optional coupons, existing lower roads, failed prints, purge/calibration outside slicer estimates; no physical verification"
+}

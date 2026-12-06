@@ -1,0 +1,586 @@
+{
+  "revision": "jp-v2",
+  "scale": 64,
+  "parts": {
+    "cone": {
+      "triangles": 332,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        6.0,
+        6.0,
+        11.0
+      ],
+      "size_mm": [
+        6.0,
+        6.0,
+        11.0
+      ],
+      "volume_mm3": 112.8471,
+      "bed_contact_area_mm2": 35.736428452951614,
+      "min_triangle_area_mm2": 0.0008137398391454553,
+      "quantity": 8
+    },
+    "foot": {
+      "triangles": 2676,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        10.0,
+        14.0,
+        4.0
+      ],
+      "size_mm": [
+        10.0,
+        14.0,
+        4.0
+      ],
+      "volume_mm3": 506.3757,
+      "bed_contact_area_mm2": 138.03955099340243,
+      "min_triangle_area_mm2": 0.0029019755255130543,
+      "quantity": 4
+    },
+    "barrier": {
+      "triangles": 3014,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        19.0,
+        8.0,
+        13.0
+      ],
+      "size_mm": [
+        19.0,
+        8.0,
+        13.0
+      ],
+      "volume_mm3": 257.4843,
+      "bed_contact_area_mm2": 7.839999065399141,
+      "min_triangle_area_mm2": 1.2482880036244932e-06,
+      "quantity": 4
+    },
+    "sign_work": {
+      "triangles": 2258,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        10.2,
+        25.0,
+        3.4
+      ],
+      "size_mm": [
+        10.2,
+        25.0,
+        3.4
+      ],
+      "volume_mm3": 728.6048,
+      "bed_contact_area_mm2": 235.64058668266313,
+      "min_triangle_area_mm2": 1.6476367818540893e-05,
+      "quantity": 1
+    },
+    "sign_closed": {
+      "triangles": 2604,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        10.2,
+        25.0,
+        3.4
+      ],
+      "size_mm": [
+        10.2,
+        25.0,
+        3.4
+      ],
+      "volume_mm3": 731.0051,
+      "bed_contact_area_mm2": 235.64058668266313,
+      "min_triangle_area_mm2": 1.086292013496859e-05,
+      "quantity": 1
+    },
+    "arrow_left": {
+      "triangles": 60,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        14.1,
+        5.6,
+        7.6
+      ],
+      "size_mm": [
+        14.1,
+        5.6,
+        7.6
+      ],
+      "volume_mm3": 385.9642,
+      "bed_contact_area_mm2": 73.3200005549192,
+      "min_triangle_area_mm2": 0.28000002324581175,
+      "quantity": 1
+    },
+    "arrow_right": {
+      "triangles": 60,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        14.1,
+        5.6,
+        7.6
+      ],
+      "size_mm": [
+        14.1,
+        5.6,
+        7.6
+      ],
+      "volume_mm3": 385.9642,
+      "bed_contact_area_mm2": 73.3200005549192,
+      "min_triangle_area_mm2": 0.28000002324581175,
+      "quantity": 1
+    },
+    "signal_stop": {
+      "triangles": 1272,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        11.0,
+        33.0,
+        9.0
+      ],
+      "size_mm": [
+        11.0,
+        33.0,
+        9.0
+      ],
+      "volume_mm3": 941.1591,
+      "bed_contact_area_mm2": 197.7364262658116,
+      "min_triangle_area_mm2": 0.0005826104224979645,
+      "quantity": 1
+    },
+    "signal_go": {
+      "triangles": 1272,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        11.0,
+        33.0,
+        9.0
+      ],
+      "size_mm": [
+        11.0,
+        33.0,
+        9.0
+      ],
+      "volume_mm3": 941.1591,
+      "bed_contact_area_mm2": 197.7364262658116,
+      "min_triangle_area_mm2": 0.0005826104224979645,
+      "quantity": 1
+    },
+    "road_plate": {
+      "triangles": 588,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        47.625,
+        23.8125,
+        1.0
+      ],
+      "size_mm": [
+        47.625,
+        23.8125,
+        1.0
+      ],
+      "volume_mm3": 1088.8023,
+      "bed_contact_area_mm2": 1130.8647860368337,
+      "min_triangle_area_mm2": 0.00030809796339781315,
+      "quantity": 1
+    },
+    "generator": {
+      "triangles": 544,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        8.0,
+        4.6,
+        6.7
+      ],
+      "size_mm": [
+        8.0,
+        4.6,
+        6.7
+      ],
+      "volume_mm3": 180.8415,
+      "bed_contact_area_mm2": 36.48632748655464,
+      "min_triangle_area_mm2": 9.436905656912131e-08,
+      "quantity": 1
+    },
+    "storage_tray": {
+      "triangles": 460,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        160.0,
+        119.2,
+        25.2
+      ],
+      "size_mm": [
+        160.0,
+        119.2,
+        25.2
+      ],
+      "volume_mm3": 93319.5322,
+      "bed_contact_area_mm2": 19064.157718638962,
+      "min_triangle_area_mm2": 0.001925942866364494,
+      "quantity": 1
+    },
+    "foot_tight": {
+      "triangles": 2676,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        10.0,
+        14.0,
+        4.0
+      ],
+      "size_mm": [
+        10.0,
+        14.0,
+        4.0
+      ],
+      "volume_mm3": 509.8874,
+      "bed_contact_area_mm2": 138.03955099340243,
+      "min_triangle_area_mm2": 0.0027429549031832675,
+      "quantity": 0
+    },
+    "foot_loose": {
+      "triangles": 2676,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        10.0,
+        14.0,
+        4.0
+      ],
+      "size_mm": [
+        10.0,
+        14.0,
+        4.0
+      ],
+      "volume_mm3": 501.4792,
+      "bed_contact_area_mm2": 138.03955099340243,
+      "min_triangle_area_mm2": 0.0031196051929774436,
+      "quantity": 0
+    },
+    "test_stem": {
+      "triangles": 192,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        8.0,
+        18.0,
+        3.0
+      ],
+      "size_mm": [
+        8.0,
+        18.0,
+        3.0
+      ],
+      "volume_mm3": 309.3861,
+      "bed_contact_area_mm2": 103.1286899801148,
+      "min_triangle_area_mm2": 0.03693437576293945,
+      "quantity": 0
+    },
+    "sign_blank": {
+      "triangles": 188,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        10.2,
+        25.0,
+        3.0
+      ],
+      "size_mm": [
+        10.2,
+        25.0,
+        3.0
+      ],
+      "volume_mm3": 706.9218,
+      "bed_contact_area_mm2": 235.6405866826631,
+      "min_triangle_area_mm2": 0.0003081459501146355,
+      "quantity": 0
+    }
+  },
+  "plates": {
+    "00_fit_trial": {
+      "objects": [
+        "foot_tight",
+        "foot",
+        "foot_loose",
+        "test_stem",
+        "cone",
+        "sign_work"
+      ],
+      "bounds_mm": [
+        [
+          5.0,
+          5.0,
+          0.0
+        ],
+        [
+          84.19999980926514,
+          30.0,
+          11.0
+        ]
+      ],
+      "bed_mm": [
+        180,
+        180
+      ],
+      "object_gap_mm": 5
+    },
+    "01_cones_feet": {
+      "objects": [
+        "cone",
+        "cone",
+        "cone",
+        "cone",
+        "cone",
+        "cone",
+        "cone",
+        "cone",
+        "foot",
+        "foot",
+        "foot",
+        "foot"
+      ],
+      "bounds_mm": [
+        [
+          5.0,
+          5.0,
+          0.0
+        ],
+        [
+          148.0,
+          19.0,
+          11.0
+        ]
+      ],
+      "bed_mm": [
+        180,
+        180
+      ],
+      "object_gap_mm": 5
+    },
+    "02_signs_signals": {
+      "objects": [
+        "sign_work",
+        "sign_closed",
+        "signal_stop",
+        "signal_go"
+      ],
+      "bounds_mm": [
+        [
+          5.0,
+          5.0,
+          0.0
+        ],
+        [
+          62.39999961853027,
+          38.0,
+          9.0
+        ]
+      ],
+      "bed_mm": [
+        180,
+        180
+      ],
+      "object_gap_mm": 5
+    },
+    "03_barriers_support_required": {
+      "objects": [
+        "barrier",
+        "barrier",
+        "barrier",
+        "barrier"
+      ],
+      "bounds_mm": [
+        [
+          5.0,
+          5.0,
+          0.0
+        ],
+        [
+          96.0,
+          13.0,
+          13.0
+        ]
+      ],
+      "bed_mm": [
+        180,
+        180
+      ],
+      "object_gap_mm": 5
+    },
+    "04_equipment": {
+      "objects": [
+        "arrow_left",
+        "arrow_right",
+        "road_plate",
+        "generator"
+      ],
+      "bounds_mm": [
+        [
+          5.0,
+          5.0,
+          0.0
+        ],
+        [
+          103.82500076293945,
+          28.8125,
+          7.599999904632568
+        ]
+      ],
+      "bed_mm": [
+        180,
+        180
+      ],
+      "object_gap_mm": 5
+    },
+    "05_storage_optional": {
+      "objects": [
+        "storage_tray"
+      ],
+      "bounds_mm": [
+        [
+          5.0,
+          5.0,
+          0.0
+        ],
+        [
+          165.0,
+          124.19999694824219,
+          25.200000762939453
+        ]
+      ],
+      "bed_mm": [
+        180,
+        180
+      ],
+      "object_gap_mm": 5
+    }
+  },
+  "total_main_pieces": 25,
+  "storage_bounding_boxes": "PASS",
+  "physical_validation": "NOT DONE",
+  "slicing_toolpaths": "NOT DONE",
+  "toy_safety_certification": "NONE",
+  "assembly_socket_mm": [
+    4.4,
+    3.4
+  ],
+  "stem_mm": [
+    4,
+    3
+  ],
+  "insertion_mm": 3,
+  "panel_insertion_envelope": "PASS",
+  "sign_shoulder_clearance_mm": 0.1,
+  "support_review": {
+    "barrier": "REQUIRED: horizontal rails and apron; removal strength untested",
+    "other_parts": "review small bridges and glyphs in slicer"
+  },
+  "source_sha256": "4cdb56042f0f36cfe2460a8c896f2a6d796f6ab2cc3beb9da4005fca4e1e0424"
+}

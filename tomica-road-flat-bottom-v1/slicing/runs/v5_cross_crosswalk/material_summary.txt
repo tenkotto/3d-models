@@ -1,0 +1,4 @@
+; model printing time: 1h 35m 44s; total estimated time: 1h 42m 1s
+; total filament length [mm] : 19446.73
+; total filament volume [cm^3] : 46774.88
+; total filament weight [g] : 58.00

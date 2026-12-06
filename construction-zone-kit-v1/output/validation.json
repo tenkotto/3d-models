@@ -1,0 +1,1163 @@
+{
+  "revision": "construction-zone-kit-v1",
+  "units": "mm",
+  "parts": {
+    "cone": {
+      "triangles": 396,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        10.0,
+        10.0,
+        14.0
+      ],
+      "size_mm": [
+        10.0,
+        10.0,
+        14.0
+      ],
+      "volume_mm3": 412.3373,
+      "min_triangle_area_mm2": 0.001351133197431409,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 98.75098492296954,
+      "quantity": 8
+    },
+    "foot": {
+      "triangles": 3876,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        10.0,
+        14.0,
+        4.0
+      ],
+      "size_mm": [
+        10.0,
+        14.0,
+        4.0
+      ],
+      "volume_mm3": 506.4112,
+      "min_triangle_area_mm2": 0.0009121559153160587,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 138.04841462069075,
+      "quantity": 14
+    },
+    "barrier": {
+      "triangles": 324,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        32.0,
+        16.0,
+        3.6
+      ],
+      "size_mm": [
+        32.0,
+        16.0,
+        3.6
+      ],
+      "volume_mm3": 939.8779,
+      "min_triangle_area_mm2": 0.012832403182983398,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 303.77263012907014,
+      "quantity": 4
+    },
+    "reversible_sign": {
+      "triangles": 596,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        26.0,
+        36.0,
+        3.6
+      ],
+      "size_mm": [
+        26.0,
+        36.0,
+        3.6
+      ],
+      "volume_mm3": 1654.4084,
+      "min_triangle_area_mm2": 0.0025123823561443714,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 538.0484114526757,
+      "quantity": 2
+    },
+    "arrow_left": {
+      "triangles": 248,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        26.0,
+        36.0,
+        3.6
+      ],
+      "size_mm": [
+        26.0,
+        36.0,
+        3.6
+      ],
+      "volume_mm3": 1652.5453,
+      "min_triangle_area_mm2": 0.0025123823561443714,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 538.0484114526757,
+      "quantity": 1
+    },
+    "arrow_right": {
+      "triangles": 248,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        26.0,
+        36.0,
+        3.6
+      ],
+      "size_mm": [
+        26.0,
+        36.0,
+        3.6
+      ],
+      "volume_mm3": 1652.5453,
+      "min_triangle_area_mm2": 0.0025123823561443714,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 538.0484114526757,
+      "quantity": 1
+    },
+    "signal_stop": {
+      "triangles": 988,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        14.0,
+        42.0,
+        4.0
+      ],
+      "size_mm": [
+        14.0,
+        42.0,
+        4.0
+      ],
+      "volume_mm3": 1255.8433,
+      "min_triangle_area_mm2": 0.0021886581707804,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 406.04841263160466,
+      "quantity": 1
+    },
+    "signal_go": {
+      "triangles": 988,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        14.0,
+        42.0,
+        4.0
+      ],
+      "size_mm": [
+        14.0,
+        42.0,
+        4.0
+      ],
+      "volume_mm3": 1255.8433,
+      "min_triangle_area_mm2": 0.002188681015468319,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 406.04841263160466,
+      "quantity": 1
+    },
+    "road_plate": {
+      "triangles": 308,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        50.0,
+        36.0,
+        1.6
+      ],
+      "size_mm": [
+        50.0,
+        36.0,
+        1.6
+      ],
+      "volume_mm3": 2402.6122,
+      "min_triangle_area_mm2": 0.001116413579438813,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 1799.1326275496858,
+      "quantity": 1
+    },
+    "generator": {
+      "triangles": 732,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        26.0,
+        16.0,
+        18.0
+      ],
+      "size_mm": [
+        26.0,
+        16.0,
+        18.0
+      ],
+      "volume_mm3": 6588.4957,
+      "min_triangle_area_mm2": 0.0028588505283551058,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 414.0484134417584,
+      "quantity": 1
+    },
+    "storage_tray": {
+      "triangles": 492,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        160.0,
+        116.0,
+        30.0
+      ],
+      "size_mm": [
+        160.0,
+        116.0,
+        30.0
+      ],
+      "volume_mm3": 90605.7493,
+      "min_triangle_area_mm2": 0.02151795371537446,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 18552.193664686467,
+      "quantity": 1
+    },
+    "foot_tight": {
+      "triangles": 3876,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        10.0,
+        14.0,
+        4.0
+      ],
+      "size_mm": [
+        10.0,
+        14.0,
+        4.0
+      ],
+      "volume_mm3": 509.9229,
+      "min_triangle_area_mm2": 0.00086220959594328,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 138.04841462069075,
+      "quantity": 0
+    },
+    "foot_loose": {
+      "triangles": 3876,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        10.0,
+        14.0,
+        4.0
+      ],
+      "size_mm": [
+        10.0,
+        14.0,
+        4.0
+      ],
+      "volume_mm3": 501.5146,
+      "min_triangle_area_mm2": 0.0009805961975977065,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 138.04841462069075,
+      "quantity": 0
+    },
+    "test_stem": {
+      "triangles": 224,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        8.0,
+        18.0,
+        3.0
+      ],
+      "size_mm": [
+        8.0,
+        18.0,
+        3.0
+      ],
+      "volume_mm3": 309.3979,
+      "min_triangle_area_mm2": 0.025664806365966797,
+      "bed_180_with_5mm_margin": true,
+      "bed_contact_area_mm2": 103.13262887022056,
+      "quantity": 0
+    }
+  },
+  "plates": {
+    "00_fit_trial": {
+      "objects": [
+        "foot_tight",
+        "foot",
+        "foot",
+        "foot_loose",
+        "test_stem",
+        "cone",
+        "barrier",
+        "barrier"
+      ],
+      "bounds_mm": [
+        [
+          5.0,
+          5.0,
+          0.0
+        ],
+        [
+          162.0,
+          23.0,
+          14.0
+        ]
+      ],
+      "minimum_object_gap_mm": 5,
+      "assumed_bed_mm": [
+        180,
+        180
+      ],
+      "margin_mm": 5
+    },
+    "01_cones_and_feet": {
+      "objects": [
+        "cone",
+        "cone",
+        "cone",
+        "cone",
+        "cone",
+        "cone",
+        "cone",
+        "cone",
+        "foot",
+        "foot",
+        "foot",
+        "foot",
+        "foot",
+        "foot",
+        "foot",
+        "foot",
+        "foot",
+        "foot",
+        "foot",
+        "foot",
+        "foot",
+        "foot"
+      ],
+      "bounds_mm": [
+        [
+          5.0,
+          5.0,
+          0.0
+        ],
+        [
+          165.0,
+          38.0,
+          14.0
+        ]
+      ],
+      "minimum_object_gap_mm": 5,
+      "assumed_bed_mm": [
+        180,
+        180
+      ],
+      "margin_mm": 5
+    },
+    "02_barriers_and_signs": {
+      "objects": [
+        "barrier",
+        "barrier",
+        "barrier",
+        "barrier",
+        "reversible_sign",
+        "reversible_sign",
+        "arrow_left",
+        "arrow_right",
+        "signal_stop",
+        "signal_go"
+      ],
+      "bounds_mm": [
+        [
+          5.0,
+          5.0,
+          0.0
+        ],
+        [
+          162.0,
+          68.0,
+          4.0
+        ]
+      ],
+      "minimum_object_gap_mm": 5,
+      "assumed_bed_mm": [
+        180,
+        180
+      ],
+      "margin_mm": 5
+    },
+    "03_equipment": {
+      "objects": [
+        "road_plate",
+        "generator"
+      ],
+      "bounds_mm": [
+        [
+          5.0,
+          5.0,
+          0.0
+        ],
+        [
+          86.0,
+          41.0,
+          18.0
+        ]
+      ],
+      "minimum_object_gap_mm": 5,
+      "assumed_bed_mm": [
+        180,
+        180
+      ],
+      "margin_mm": 5
+    },
+    "04_storage": {
+      "objects": [
+        "storage_tray"
+      ],
+      "bounds_mm": [
+        [
+          5.0,
+          5.0,
+          0.0
+        ],
+        [
+          165.0,
+          121.0,
+          30.0
+        ]
+      ],
+      "minimum_object_gap_mm": 5,
+      "assumed_bed_mm": [
+        180,
+        180
+      ],
+      "margin_mm": 5
+    }
+  },
+  "interface": {
+    "stem_mm": [
+      4,
+      3
+    ],
+    "socket_mm": [
+      4.4,
+      3.4
+    ],
+    "total_clearance_mm": 0.4,
+    "insertion_mm": 3,
+    "foot_floor_mm": 1,
+    "barrier_tongue_mm": [
+      4,
+      3,
+      4
+    ],
+    "barrier_slot_mm": [
+      4.4,
+      3,
+      4.4
+    ],
+    "barrier_pitch_mm": 28.2,
+    "tongue_engagement_mm": 3.8,
+    "adjacent_feet_gap_mm": 2.2
+  },
+  "storage_cells_mm": [
+    [
+      53,
+      55,
+      27.6
+    ],
+    [
+      52,
+      55,
+      27.6
+    ],
+    [
+      47,
+      55,
+      27.6
+    ]
+  ],
+  "storage_packing": {
+    "all_parts_accounted_for": true,
+    "bounding_boxes_overlap": false,
+    "placements": [
+      {
+        "part": "road_plate",
+        "bounds_mm": [
+          [
+            3.5,
+            3.5,
+            2.4
+          ],
+          [
+            53.5,
+            39.5,
+            4.000000023841858
+          ]
+        ]
+      },
+      {
+        "part": "generator",
+        "bounds_mm": [
+          [
+            4.0,
+            40.0,
+            2.4
+          ],
+          [
+            30.0,
+            56.0,
+            20.4
+          ]
+        ]
+      },
+      {
+        "part": "barrier",
+        "bounds_mm": [
+          [
+            59.0,
+            4.0,
+            2.4
+          ],
+          [
+            91.0,
+            20.0,
+            5.999999904632569
+          ]
+        ]
+      },
+      {
+        "part": "barrier",
+        "bounds_mm": [
+          [
+            59.0,
+            4.0,
+            6.0
+          ],
+          [
+            91.0,
+            20.0,
+            9.599999904632568
+          ]
+        ]
+      },
+      {
+        "part": "barrier",
+        "bounds_mm": [
+          [
+            59.0,
+            4.0,
+            9.6
+          ],
+          [
+            91.0,
+            20.0,
+            13.199999904632568
+          ]
+        ]
+      },
+      {
+        "part": "barrier",
+        "bounds_mm": [
+          [
+            59.0,
+            4.0,
+            13.200000000000001
+          ],
+          [
+            91.0,
+            20.0,
+            16.79999990463257
+          ]
+        ]
+      },
+      {
+        "part": "signal_stop",
+        "bounds_mm": [
+          [
+            93.0,
+            4.0,
+            2.4
+          ],
+          [
+            107.0,
+            46.0,
+            6.4
+          ]
+        ]
+      },
+      {
+        "part": "signal_go",
+        "bounds_mm": [
+          [
+            93.0,
+            4.0,
+            6.4
+          ],
+          [
+            107.0,
+            46.0,
+            10.4
+          ]
+        ]
+      },
+      {
+        "part": "cone",
+        "bounds_mm": [
+          [
+            113.0,
+            5.0,
+            2.4
+          ],
+          [
+            123.0,
+            15.0,
+            16.4
+          ]
+        ]
+      },
+      {
+        "part": "cone",
+        "bounds_mm": [
+          [
+            124.0,
+            5.0,
+            2.4
+          ],
+          [
+            134.0,
+            15.0,
+            16.4
+          ]
+        ]
+      },
+      {
+        "part": "cone",
+        "bounds_mm": [
+          [
+            135.0,
+            5.0,
+            2.4
+          ],
+          [
+            145.0,
+            15.0,
+            16.4
+          ]
+        ]
+      },
+      {
+        "part": "cone",
+        "bounds_mm": [
+          [
+            146.0,
+            5.0,
+            2.4
+          ],
+          [
+            156.0,
+            15.0,
+            16.4
+          ]
+        ]
+      },
+      {
+        "part": "cone",
+        "bounds_mm": [
+          [
+            113.0,
+            19.0,
+            2.4
+          ],
+          [
+            123.0,
+            29.0,
+            16.4
+          ]
+        ]
+      },
+      {
+        "part": "cone",
+        "bounds_mm": [
+          [
+            124.0,
+            19.0,
+            2.4
+          ],
+          [
+            134.0,
+            29.0,
+            16.4
+          ]
+        ]
+      },
+      {
+        "part": "cone",
+        "bounds_mm": [
+          [
+            135.0,
+            19.0,
+            2.4
+          ],
+          [
+            145.0,
+            29.0,
+            16.4
+          ]
+        ]
+      },
+      {
+        "part": "cone",
+        "bounds_mm": [
+          [
+            146.0,
+            19.0,
+            2.4
+          ],
+          [
+            156.0,
+            29.0,
+            16.4
+          ]
+        ]
+      },
+      {
+        "part": "reversible_sign",
+        "bounds_mm": [
+          [
+            4.0,
+            61.0,
+            2.4
+          ],
+          [
+            30.0,
+            97.0,
+            5.999999904632569
+          ]
+        ]
+      },
+      {
+        "part": "reversible_sign",
+        "bounds_mm": [
+          [
+            4.0,
+            61.0,
+            6.0
+          ],
+          [
+            30.0,
+            97.0,
+            9.599999904632568
+          ]
+        ]
+      },
+      {
+        "part": "arrow_left",
+        "bounds_mm": [
+          [
+            4.0,
+            61.0,
+            9.6
+          ],
+          [
+            30.0,
+            97.0,
+            13.199999904632568
+          ]
+        ]
+      },
+      {
+        "part": "arrow_right",
+        "bounds_mm": [
+          [
+            4.0,
+            61.0,
+            13.200000000000001
+          ],
+          [
+            30.0,
+            97.0,
+            16.79999990463257
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            59.0,
+            61.0,
+            2.4
+          ],
+          [
+            69.0,
+            75.0,
+            6.4
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            71.0,
+            61.0,
+            2.4
+          ],
+          [
+            81.0,
+            75.0,
+            6.4
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            83.0,
+            61.0,
+            2.4
+          ],
+          [
+            93.0,
+            75.0,
+            6.4
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            95.0,
+            61.0,
+            2.4
+          ],
+          [
+            105.0,
+            75.0,
+            6.4
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            59.0,
+            77.0,
+            2.4
+          ],
+          [
+            69.0,
+            91.0,
+            6.4
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            71.0,
+            77.0,
+            2.4
+          ],
+          [
+            81.0,
+            91.0,
+            6.4
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            83.0,
+            77.0,
+            2.4
+          ],
+          [
+            93.0,
+            91.0,
+            6.4
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            95.0,
+            77.0,
+            2.4
+          ],
+          [
+            105.0,
+            91.0,
+            6.4
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            59.0,
+            93.0,
+            2.4
+          ],
+          [
+            69.0,
+            107.0,
+            6.4
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            71.0,
+            93.0,
+            2.4
+          ],
+          [
+            81.0,
+            107.0,
+            6.4
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            83.0,
+            93.0,
+            2.4
+          ],
+          [
+            93.0,
+            107.0,
+            6.4
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            95.0,
+            93.0,
+            2.4
+          ],
+          [
+            105.0,
+            107.0,
+            6.4
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            59.0,
+            61.0,
+            6.4
+          ],
+          [
+            69.0,
+            75.0,
+            10.4
+          ]
+        ]
+      },
+      {
+        "part": "foot",
+        "bounds_mm": [
+          [
+            71.0,
+            61.0,
+            6.4
+          ],
+          [
+            81.0,
+            75.0,
+            10.4
+          ]
+        ]
+      }
+    ]
+  },
+  "road_plate": {
+    "height_mm": 1.6,
+    "nose_mm": 0.4,
+    "bevel_run_mm": 5,
+    "max_grade_degrees": 13.5,
+    "use": "loose ground overlay; not a structural bridge; vehicle belly/bumper clearance untested"
+  },
+  "scene_anchors": {
+    "road_straight_width_mm": 112,
+    "road_connection_pitch_mm": 160,
+    "toy_envelope_assumed_mm": [
+      80,
+      35,
+      35
+    ],
+    "actual_toy_measured": false,
+    "suggested_unobstructed_lane_mm": 45,
+    "lateral_clearance_each_side_for_35mm_toy_mm": 5
+  },
+  "scale_audit": [
+    {
+      "item": "cone",
+      "model_height_mm": 14,
+      "full_size_height_m": 0.896,
+      "reference_height_m": 0.7,
+      "model_base_width_mm": 10,
+      "full_size_base_width_m": 0.64,
+      "reference_base_width_m": 0.38,
+      "verdict": "Deliberately enlarged for handling: height +28%, base +68%; not strict 1/64"
+    },
+    {
+      "item": "barrier",
+      "model_panel_width_mm": 28,
+      "model_assembled_height_mm": 17,
+      "full_size_m": [
+        1.792,
+        1.088
+      ],
+      "reference_example_m": [
+        1.2,
+        0.8
+      ],
+      "verdict": "Deliberately enlarged toy barrier: panel width +49%, height +36% at 1/64"
+    },
+    {
+      "item": "sign",
+      "model_panel_mm": [
+        26,
+        18
+      ],
+      "full_size_m": [
+        1.664,
+        1.152
+      ],
+      "verdict": "Uncertain scale: stylized readable sign, no matched real product"
+    },
+    {
+      "item": "signal",
+      "model_assembled_height_mm": 43,
+      "full_size_m": 2.752,
+      "verdict": "Uncertain scale: stylized temporary signal, no matched real product"
+    }
+  ],
+  "reference_url": "https://www.tougu.co.jp/files/digest_catalogue_2023.pdf",
+  "validation_levels": {
+    "cad": "checked",
+    "exported_meshes": "checked",
+    "geometric_bed_layout": "checked against assumed 180 x 180 bed",
+    "slicer_profile_and_toolpaths": "not checked",
+    "physical_print_and_fit": "not checked",
+    "strength_stability_and_child_play": "not checked"
+  },
+  "release_verdict": "Ready for test print; not physically verified",
+  "bambu_geometry_import": {
+    "exit_code": 0,
+    "objects": 43,
+    "manifold_yes": 43,
+    "scope": "Geometry import only; no printer profile or toolpaths checked"
+  }
+}

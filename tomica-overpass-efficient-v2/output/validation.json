@@ -1,0 +1,342 @@
+{
+  "parts": {
+    "ramp_1": {
+      "triangles": 9178,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        191.0,
+        112.0,
+        24.9474
+      ],
+      "size_mm": [
+        191.0,
+        112.0,
+        24.9474
+      ],
+      "volume_mm3": 88046.1876,
+      "quantity": 2,
+      "contact_area_mm2": 16280.299367974454,
+      "min_triangle_area_mm2": 0.0018021464347839355,
+      "cleanup": {
+        "grid_mm": 0.0001,
+        "maximum_grid_shift_mm": 6.065978565972929e-05,
+        "short_edges_collapsed": 0,
+        "short_edge_limit_mm": 0.00025,
+        "collapsed_faces_removed": 0,
+        "opposite_pairs_removed": 0
+      },
+      "fits_220_bed_with_5mm_margin": true
+    },
+    "ramp_2": {
+      "triangles": 10740,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        191.0,
+        112.0,
+        44.8443
+      ],
+      "size_mm": [
+        191.0,
+        112.0,
+        44.8443
+      ],
+      "volume_mm3": 343893.8974,
+      "quantity": 2,
+      "contact_area_mm2": 17854.820831095276,
+      "min_triangle_area_mm2": 0.0999751091003418,
+      "cleanup": {
+        "grid_mm": 0.0001,
+        "maximum_grid_shift_mm": 6.384241895402076e-05,
+        "short_edges_collapsed": 0,
+        "short_edge_limit_mm": 0.00025,
+        "collapsed_faces_removed": 0,
+        "opposite_pairs_removed": 0
+      },
+      "fits_220_bed_with_5mm_margin": true
+    },
+    "ramp_3": {
+      "triangles": 10608,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        191.0,
+        112.0,
+        69.3616
+      ],
+      "size_mm": [
+        191.0,
+        112.0,
+        69.3616
+      ],
+      "volume_mm3": 754507.9716,
+      "quantity": 2,
+      "contact_area_mm2": 17854.820831095276,
+      "min_triangle_area_mm2": 0.0999746322631836,
+      "cleanup": {
+        "grid_mm": 0.0001,
+        "maximum_grid_shift_mm": 6.249040776008867e-05,
+        "short_edges_collapsed": 0,
+        "short_edge_limit_mm": 0.00025,
+        "collapsed_faces_removed": 0,
+        "opposite_pairs_removed": 0
+      },
+      "fits_220_bed_with_5mm_margin": true
+    },
+    "ramp_4": {
+      "triangles": 10740,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        191.0,
+        112.0,
+        89.4838
+      ],
+      "size_mm": [
+        191.0,
+        112.0,
+        89.4838
+      ],
+      "volume_mm3": 1165122.0195,
+      "quantity": 2,
+      "contact_area_mm2": 17854.820831095276,
+      "min_triangle_area_mm2": 0.0999746322631836,
+      "cleanup": {
+        "grid_mm": 0.0001,
+        "maximum_grid_shift_mm": 6.194750134103089e-05,
+        "short_edges_collapsed": 0,
+        "short_edge_limit_mm": 0.00025,
+        "collapsed_faces_removed": 0,
+        "opposite_pairs_removed": 0
+      },
+      "fits_220_bed_with_5mm_margin": true
+    },
+    "ramp_5_abutment": {
+      "triangles": 9260,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        191.0,
+        112.0,
+        96.4
+      ],
+      "size_mm": [
+        191.0,
+        112.0,
+        96.4
+      ],
+      "volume_mm3": 1436861.7045,
+      "quantity": 2,
+      "contact_area_mm2": 18145.860812040868,
+      "min_triangle_area_mm2": 5.677545760305846e-06,
+      "cleanup": {
+        "grid_mm": 0.0001,
+        "maximum_grid_shift_mm": 5.9110015126736135e-05,
+        "short_edges_collapsed": 1,
+        "short_edge_limit_mm": 0.00025,
+        "collapsed_faces_removed": 2,
+        "opposite_pairs_removed": 0
+      },
+      "fits_220_bed_with_5mm_margin": true
+    },
+    "bridge_deck": {
+      "triangles": 396,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        191.0,
+        112.0,
+        22.0
+      ],
+      "size_mm": [
+        191.0,
+        112.0,
+        22.0
+      ],
+      "volume_mm3": 122296.8136,
+      "quantity": 1,
+      "contact_area_mm2": 17733.38071320203,
+      "min_triangle_area_mm2": 0.09999990463256836,
+      "cleanup": {
+        "grid_mm": 0.0001,
+        "maximum_grid_shift_mm": 5.24876255227089e-05,
+        "short_edges_collapsed": 0,
+        "short_edge_limit_mm": 0.00025,
+        "collapsed_faces_removed": 0,
+        "opposite_pairs_removed": 0
+      },
+      "fits_220_bed_with_5mm_margin": true
+    },
+    "fit_male": {
+      "triangles": 28,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        40.0,
+        40.0,
+        6.0
+      ],
+      "size_mm": [
+        40.0,
+        40.0,
+        6.0
+      ],
+      "volume_mm3": 6448.0,
+      "quantity": 1,
+      "contact_area_mm2": 1600.0,
+      "min_triangle_area_mm2": 4.0,
+      "cleanup": {
+        "grid_mm": 0.0001,
+        "maximum_grid_shift_mm": 0.0,
+        "short_edges_collapsed": 0,
+        "short_edge_limit_mm": 0.00025,
+        "collapsed_faces_removed": 0,
+        "opposite_pairs_removed": 0
+      },
+      "fits_220_bed_with_5mm_margin": true
+    },
+    "fit_female": {
+      "triangles": 28,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        40.0,
+        40.0,
+        6.0
+      ],
+      "size_mm": [
+        40.0,
+        40.0,
+        6.0
+      ],
+      "volume_mm3": 9530.172,
+      "quantity": 1,
+      "contact_area_mm2": 1569.6400170898414,
+      "min_triangle_area_mm2": 5.289998135566748,
+      "cleanup": {
+        "grid_mm": 0.0001,
+        "maximum_grid_shift_mm": 1.3214498966292198e-06,
+        "short_edges_collapsed": 0,
+        "short_edge_limit_mm": 0.00025,
+        "collapsed_faces_removed": 0,
+        "opposite_pairs_removed": 0
+      },
+      "fits_220_bed_with_5mm_margin": true
+    }
+  },
+  "assembled_bounds_mm": [
+    1791.0,
+    511.0,
+    96.4000015258789
+  ],
+  "upper_route_bounds_mm": [
+    1791.0,
+    112.00000000000003,
+    96.4000015258789
+  ],
+  "wheel_audit": {
+    "lane_1": {
+      "minimum_sampled_body_clearance_mm": 1.6768494330580452,
+      "rear_axle_x_mm": 38.0,
+      "interpolated_gap_samples": 0,
+      "max_sampled_grade_percent": 15.56015014649148
+    },
+    "lane_2": {
+      "minimum_sampled_body_clearance_mm": 1.6768494330580452,
+      "rear_axle_x_mm": 38.0,
+      "interpolated_gap_samples": 0,
+      "max_sampled_grade_percent": 15.56015014649148
+    },
+    "assumed_vehicle": {
+      "body_mm": [
+        70,
+        35
+      ],
+      "wheelbase_mm": 40,
+      "wheel_radius_mm": 5,
+      "track_mm": 24,
+      "body_clearance_mm": 2,
+      "overhang_mm": 15
+    },
+    "limits": "0.2 mm mesh profiles, 1 mm poses, ideal rigid car. Short connector voids interpolated as an upper surface only; physical tire contact/strength not validated. Descent geometry is symmetric."
+  },
+  "underpass": {
+    "clear_continuous_corridor_mm": 129,
+    "support_opening_mm": 136,
+    "lower_road_width_mm": 112,
+    "clear_height_above_asphalt_mm": 72,
+    "clear_height_above_raised_markings_mm": 71.6,
+    "assumed_lower_vehicle_mm": [
+      70,
+      35,
+      55
+    ]
+  },
+  "support": {
+    "bearing_pads": 4,
+    "nominal_each_pad_mm": [
+      12,
+      12
+    ],
+    "peg_mm": [
+      4,
+      6,
+      2
+    ],
+    "pocket_mm": [
+      4.6,
+      6.6,
+      2.3
+    ]
+  },
+  "source_sha256": "75f1331bd7e4dc2e5829ca90b838d62c44ce894daa6a7c7076a9ad637820b719"
+}

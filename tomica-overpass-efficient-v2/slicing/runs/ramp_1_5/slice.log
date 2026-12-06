@@ -1,0 +1,4 @@
+[2026-11-28 16:16:51.348061] [0x000000020815ec40] [warning] [BambuStudio.cpp:1845 run] cli mode, Current BambuStudio Version 02.09.01.70
+[2026-11-28 16:16:51.355472] [0x000000020815ec40] [warning] [BambuStudio.cpp:4326 run] no filament colors found in projects
+[2026-11-28 16:16:51.678744] [0x000000020815ec40] [warning] [SupportParameters.hpp:204 SupportParameters] tree support default to organic support
+[2026-11-28 16:16:51.696960] [0x000000020815ec40] [warning] [BambuStudio.cpp:7688 run] plate 1: found NON_CRITICAL slicing warnings: It seems object ramp_1.stl has floating cantilever. Please re-orient the object or enable support generation.

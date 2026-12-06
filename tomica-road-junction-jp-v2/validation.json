@@ -1,0 +1,166 @@
+{
+  "centre": {
+    "mesh": {
+      "triangles": 786,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        -68.0,
+        -68.0,
+        0.0
+      ],
+      "max_mm": [
+        68.0,
+        68.0,
+        4.0
+      ],
+      "size_mm": [
+        136.0,
+        136.0,
+        4.0
+      ],
+      "volume_mm3": 44058.4914
+    },
+    "underside": {
+      "file": "parts/centre.stl",
+      "sha256": "f1251c819d00d5d0469fd2c0f8cb251e1bbe986cb7876c46e3d0c1e7f197ab56",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        136.0,
+        136.0,
+        4.0
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17448.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    },
+    "raised_downface_projected_mm2": -0.0
+  },
+  "approach": {
+    "mesh": {
+      "triangles": 9190,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        58.0,
+        -68.0,
+        0.0
+      ],
+      "max_mm": [
+        175.5,
+        68.0,
+        4.4
+      ],
+      "size_mm": [
+        117.5,
+        136.0,
+        4.4
+      ],
+      "volume_mm3": 34327.5416
+    },
+    "underside": {
+      "file": "parts/approach.stl",
+      "sha256": "5407d87a1bc051148788846dd8a57326422c65b1ae890657bc9c4b03e93f1369",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        117.5,
+        136.0,
+        4.400000095367432
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 12303.5,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    },
+    "raised_downface_projected_mm2": 0.00018282749078935012
+  },
+  "straight_crosswalk": {
+    "mesh": {
+      "triangles": 9388,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        -95.5,
+        -68.0,
+        0.0
+      ],
+      "max_mm": [
+        95.5,
+        68.0,
+        4.4
+      ],
+      "size_mm": [
+        191.0,
+        136.0,
+        4.4
+      ],
+      "volume_mm3": 56270.4418
+    },
+    "underside": {
+      "file": "parts/straight_crosswalk.stl",
+      "sha256": "f497f76213c9821a596dae32259488943a8a0963cae04d47a0515c6e3f1b8dd9",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        136.0,
+        4.400000095367432
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 20392.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    },
+    "raised_downface_projected_mm2": 0.00018798524979501963
+  },
+  "compact_cross": {
+    "mesh": {
+      "triangles": 1232,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        -95.5,
+        -95.5,
+        0.0
+      ],
+      "max_mm": [
+        95.5,
+        95.5,
+        4.0
+      ],
+      "size_mm": [
+        191.0,
+        191.0,
+        4.0
+      ],
+      "volume_mm3": 66088.8535
+    },
+    "underside": {
+      "file": "parts/compact_cross.stl",
+      "sha256": "41067e5a9d032106f95a2926f6c64a2124cd63e5567013d5d340d7d7a9e5fc5d",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        191.0,
+        4.0
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 25514.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    },
+    "raised_downface_projected_mm2": 0.00037578767660306767
+  }
+}

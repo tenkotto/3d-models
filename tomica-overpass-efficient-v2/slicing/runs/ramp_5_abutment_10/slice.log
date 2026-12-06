@@ -1,0 +1,4 @@
+[2026-11-28 16:18:13.874331] [0x000000020815ec40] [warning] [BambuStudio.cpp:1845 run] cli mode, Current BambuStudio Version 02.09.01.70
+[2026-11-28 16:18:13.886079] [0x000000020815ec40] [warning] [BambuStudio.cpp:4326 run] no filament colors found in projects
+[2026-11-28 16:18:14.392190] [0x000000016df97000] [warning] [Voronoi.cpp:33 construct_voronoi] Detected missing Voronoi vertex, input polygons will be rotated back and forth.
+[2026-11-28 16:18:14.484075] [0x000000020815ec40] [warning] [SupportParameters.hpp:204 SupportParameters] tree support default to organic support

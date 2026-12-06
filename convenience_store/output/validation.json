@@ -1,0 +1,362 @@
+{
+  "shell_left": {
+    "triangles": 1478,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      150.0,
+      202.0,
+      63.0
+    ],
+    "size_mm": [
+      150.0,
+      202.0,
+      63.0
+    ],
+    "volume_mm3": 191321.144,
+    "removed_origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "copies": 1
+  },
+  "shell_right": {
+    "triangles": 1488,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      150.0,
+      202.0,
+      63.0
+    ],
+    "size_mm": [
+      150.0,
+      202.0,
+      63.0
+    ],
+    "volume_mm3": 187487.029,
+    "removed_origin_mm": [
+      150.0,
+      0.0,
+      0.0
+    ],
+    "copies": 1
+  },
+  "facade_left": {
+    "triangles": 2138,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      144.0,
+      58.0,
+      4.48
+    ],
+    "size_mm": [
+      144.0,
+      58.0,
+      4.48
+    ],
+    "volume_mm3": 10125.4766,
+    "removed_origin_mm": [
+      6.0,
+      5.0,
+      -22.399999618530273
+    ],
+    "copies": 1
+  },
+  "facade_right": {
+    "triangles": 490,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      144.0,
+      58.0,
+      3.0
+    ],
+    "size_mm": [
+      144.0,
+      58.0,
+      3.0
+    ],
+    "volume_mm3": 7464.0979,
+    "removed_origin_mm": [
+      150.0,
+      5.0,
+      -22.399999618530273
+    ],
+    "copies": 1
+  },
+  "side_return": {
+    "triangles": 208,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      58.0,
+      30.0,
+      3.0
+    ],
+    "size_mm": [
+      58.0,
+      30.0,
+      3.0
+    ],
+    "volume_mm3": 1511.9241,
+    "removed_origin_mm": [
+      -63.0,
+      20.0,
+      291.6000061035156
+    ],
+    "copies": 1
+  },
+  "roof_left": {
+    "triangles": 182,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      146.0,
+      180.0,
+      4.0
+    ],
+    "size_mm": [
+      146.0,
+      180.0,
+      4.0
+    ],
+    "volume_mm3": 54231.2754,
+    "removed_origin_mm": [
+      4.0,
+      18.0,
+      63.0
+    ],
+    "copies": 1
+  },
+  "roof_right": {
+    "triangles": 168,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      146.0,
+      180.0,
+      4.0
+    ],
+    "size_mm": [
+      146.0,
+      180.0,
+      4.0
+    ],
+    "volume_mm3": 54212.2673,
+    "removed_origin_mm": [
+      150.0,
+      18.0,
+      63.0
+    ],
+    "copies": 1
+  },
+  "glass_left": {
+    "triangles": 12,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      114.6,
+      41.2,
+      0.5
+    ],
+    "size_mm": [
+      114.6,
+      41.2,
+      0.5
+    ],
+    "volume_mm3": 2360.76,
+    "removed_origin_mm": [
+      35.400001525878906,
+      6.400000095367432,
+      -23.0
+    ],
+    "copies": 1
+  },
+  "glass_right": {
+    "triangles": 12,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      141.39999,
+      41.2,
+      0.5
+    ],
+    "size_mm": [
+      141.39999,
+      41.2,
+      0.5
+    ],
+    "volume_mm3": 2912.8398,
+    "removed_origin_mm": [
+      150.0,
+      6.400000095367432,
+      -23.0
+    ],
+    "copies": 1
+  },
+  "glass_side": {
+    "triangles": 12,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      41.2,
+      25.6,
+      0.5
+    ],
+    "size_mm": [
+      41.2,
+      25.6,
+      0.5
+    ],
+    "volume_mm3": 527.36,
+    "removed_origin_mm": [
+      -47.599998474121094,
+      23.399999618530273,
+      291.0
+    ],
+    "copies": 1
+  },
+  "rail": {
+    "triangles": 2184,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      25.8,
+      15.69567,
+      1.55
+    ],
+    "size_mm": [
+      25.8,
+      15.69567,
+      1.55
+    ],
+    "volume_mm3": 119.8047,
+    "removed_origin_mm": [
+      -0.8999999761581421,
+      3.200000047683716,
+      -7.650000095367432
+    ],
+    "copies": 6
+  },
+  "mat": {
+    "triangles": 12,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      32.0,
+      6.0,
+      0.5
+    ],
+    "size_mm": [
+      32.0,
+      6.0,
+      0.5
+    ],
+    "volume_mm3": 96.0,
+    "removed_origin_mm": [
+      142.0,
+      13.0,
+      5.0
+    ],
+    "copies": 1
+  },
+  "assembly": {
+    "triangles": 22566,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 8,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      300.0,
+      202.0,
+      67.0
+    ],
+    "size_mm": [
+      300.0,
+      202.0,
+      67.0
+    ],
+    "volume_mm3": 513031.8997
+  },
+  "existing_parking_sha256": "5e319326afcdd566b73407cf144cc973a3f63244bcbbe5a1aa454baf637d855d",
+  "scope": "Mesh topology, dimensions and orientation checked. No slicer, print or physical fit verification."
+}

@@ -1,0 +1,14 @@
+[gentle_hill.3mf]
+size_x = 191.000000
+size_y = 112.000000
+size_z = 6.800000
+min_x = -95.500000
+min_y = -56.000000
+min_z = -3.400000
+max_x = 95.500000
+max_y = 56.000000
+max_z = 3.400000
+number_of_facets = 6216
+manifold = yes
+number_of_parts =  1
+volume = 68173.351562

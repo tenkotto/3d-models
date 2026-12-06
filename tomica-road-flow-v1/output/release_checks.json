@@ -1,0 +1,44 @@
+{
+  "connector_surface_checks": {
+    "bend_left_15": {
+      "first_max_sampled_surface_deviation_mm": 1.9172541351068765e-05,
+      "last_max_sampled_surface_deviation_mm": 6.877944002541984e-05
+    },
+    "bend_right_15": {
+      "first_max_sampled_surface_deviation_mm": 1.9172541351068765e-05,
+      "last_max_sampled_surface_deviation_mm": 6.877944001960577e-05
+    }
+  },
+  "joint_intersections": {
+    "LL": {
+      "overlap_volume_mm3": 0.00030806884581124905,
+      "numerical_tolerance_mm3": 0.01
+    },
+    "LR": {
+      "overlap_volume_mm3": 0.00030806884581124905,
+      "numerical_tolerance_mm3": 0.01
+    }
+  },
+  "wheel_tracks": {
+    "LL": {
+      "samples": 1288,
+      "min_supported_surface_z_mm": 2.400000095367431,
+      "max_supported_surface_z_mm": 2.400000095367432,
+      "samples_above_connector_clearance": 2,
+      "max_two_sided_support_distance_mm": 0.3,
+      "max_R5_wheel_dip_bound_mm": 0.009008114612887752,
+      "sampling_pose_step_mm": 2,
+      "note": "Actual exported surfaces including adjoining original flat tiles. Narrow clearance gaps are explicitly bracketed, not filled. Simplified rolling wheel only; no physical/dynamic validation."
+    },
+    "LR": {
+      "samples": 1288,
+      "min_supported_surface_z_mm": 2.400000095367431,
+      "max_supported_surface_z_mm": 2.400000095367432,
+      "samples_above_connector_clearance": 2,
+      "max_two_sided_support_distance_mm": 0.3,
+      "max_R5_wheel_dip_bound_mm": 0.009008114612887752,
+      "sampling_pose_step_mm": 2,
+      "note": "Actual exported surfaces including adjoining original flat tiles. Narrow clearance gaps are explicitly bracketed, not filled. Simplified rolling wheel only; no physical/dynamic validation."
+    }
+  }
+}

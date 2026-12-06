@@ -1,0 +1,177 @@
+{
+  "assumptions": "Bambu Lab A1, 0.4 mm nozzle, textured PEI, Generic PLA 1.24 g/cm3",
+  "slicer": "Bambu Studio 02.09.01.70",
+  "parts": [
+    {
+      "part": "bridge_deck",
+      "quantity": 1,
+      "grams_each": 73.1986083984375,
+      "seconds_each": 7717.18798828125,
+      "warning": "",
+      "source": "identical v2 STL and profile",
+      "infill": 15,
+      "support": false
+    },
+    {
+      "part": "frame_2",
+      "quantity": 4,
+      "grams_each": 6.345330238342285,
+      "seconds_each": 1328.87548828125,
+      "warning": "",
+      "plate_bbox": {
+        "depth": 23.751251220703125,
+        "height": 12.0,
+        "width": 129.0,
+        "x": 63.4999885559082,
+        "y": 116.12467956542969,
+        "z": 0.0
+      },
+      "infill": 5,
+      "support": false,
+      "sha256": "3d80ad8e0504fe724303b3ce828142e66cb0e226d1fada82dc4e2522297bdce3"
+    },
+    {
+      "part": "frame_3",
+      "quantity": 4,
+      "grams_each": 10.128149032592773,
+      "seconds_each": 1674.8741455078125,
+      "warning": "",
+      "plate_bbox": {
+        "depth": 48.68303298950195,
+        "height": 12.0,
+        "width": 129.0,
+        "x": 63.4999885559082,
+        "y": 103.65918731689453,
+        "z": 0.0
+      },
+      "infill": 5,
+      "support": false,
+      "sha256": "316a973b3ea73f1476b1de352c7654d4402de2e3af08450ce1050a20f0946f6c"
+    },
+    {
+      "part": "frame_4",
+      "quantity": 4,
+      "grams_each": 12.305335998535156,
+      "seconds_each": 1913.5323486328125,
+      "warning": "",
+      "plate_bbox": {
+        "depth": 68.94304656982422,
+        "height": 12.0,
+        "width": 129.0,
+        "x": 63.4999885559082,
+        "y": 93.5287857055664,
+        "z": 0.0
+      },
+      "infill": 5,
+      "support": false,
+      "sha256": "6f544872ca19e75699cd5dcdb202d639d81854692015045b2a9f186de33fb755"
+    },
+    {
+      "part": "frame_5",
+      "quantity": 4,
+      "grams_each": 19.38725471496582,
+      "seconds_each": 2572.40673828125,
+      "warning": "",
+      "plate_bbox": {
+        "depth": 77.30728912353516,
+        "height": 12.0,
+        "width": 153.5,
+        "x": 51.2499885559082,
+        "y": 89.34638977050781,
+        "z": 0.0
+      },
+      "infill": 5,
+      "support": false,
+      "sha256": "56365595d2f983ae51fc1c237a74d41c5d8d958ec2b07b7f1058d1b9a569fc0b"
+    },
+    {
+      "part": "panel_2",
+      "quantity": 2,
+      "grams_each": 62.4842529296875,
+      "seconds_each": 6716.4072265625,
+      "warning": "",
+      "plate_bbox": {
+        "depth": 112.0,
+        "height": 20.51645278930664,
+        "width": 193.09494018554688,
+        "x": 31.4525203704834,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "infill": 5,
+      "support": false,
+      "sha256": "03948468ae861175de9c80f9cd1ca004f579354a6a95a31859e143adc67a46ee"
+    },
+    {
+      "part": "panel_3",
+      "quantity": 2,
+      "grams_each": 60.30895233154297,
+      "seconds_each": 6176.056640625,
+      "warning": "",
+      "plate_bbox": {
+        "depth": 112.0,
+        "height": 19.521060943603516,
+        "width": 193.74598693847656,
+        "x": 31.12700080871582,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "infill": 5,
+      "support": false,
+      "sha256": "4c6d3c352dcf838bf176791ed8425efcc61b8595000e5185930236152cdc56dc"
+    },
+    {
+      "part": "panel_4",
+      "quantity": 2,
+      "grams_each": 64.22254180908203,
+      "seconds_each": 6924.3271484375,
+      "warning": "",
+      "plate_bbox": {
+        "depth": 112.0,
+        "height": 20.960803985595703,
+        "width": 192.89529418945312,
+        "x": 31.552349090576172,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "infill": 5,
+      "support": false,
+      "sha256": "4844f0205a396ac1fd1621af957f7f77757377917831b2327dfce4922c0ea082"
+    },
+    {
+      "part": "panel_5",
+      "quantity": 2,
+      "grams_each": 67.41710662841797,
+      "seconds_each": 7612.94189453125,
+      "warning": "",
+      "plate_bbox": {
+        "depth": 112.0,
+        "height": 22.357013702392578,
+        "width": 191.327392578125,
+        "x": 32.336299896240234,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "infill": 5,
+      "support": false,
+      "sha256": "d596f167dbc19c9f8f74a869f8f5aa738a311c169a4e9c4b21be9bc1b67f48ca"
+    },
+    {
+      "part": "ramp_1",
+      "quantity": 2,
+      "grams_each": 63.90767288208008,
+      "seconds_each": 8000.6328125,
+      "warning": "",
+      "source": "identical v2 STL and profile",
+      "infill": 10,
+      "support": true
+    }
+  ],
+  "grams": 902.5439414978027,
+  "hours": 30.149076199001737,
+  "v2": {
+    "grams": 1649.1449813842773,
+    "hours": 51.87898885091146
+  },
+  "saving_percent": 45.2720075138442
+}

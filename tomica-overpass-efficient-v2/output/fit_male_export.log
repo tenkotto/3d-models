@@ -1,0 +1,13 @@
+Geometries in cache: 3
+Geometry cache size in bytes: 2568
+CGAL Polyhedrons in cache: 3
+CGAL cache size in bytes: 80880
+Total rendering time: 0:00:00.008
+Top level object is a 3D object (Nef polyhedron):
+   Simple:     yes
+   Vertices:       16
+   Halfedges:      48
+   Edges:          24
+   Halffacets:     22
+   Facets:         11
+   Volumes:         2

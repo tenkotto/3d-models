@@ -1,0 +1,194 @@
+{
+  "profile": "Bambu Lab A1, 0.4 mm nozzle, textured PEI, Generic PLA 1.24 g/cm3",
+  "slicer": "Bambu Studio 02.09.01.70",
+  "v3_whole_set_grams": 902.5439414978027,
+  "trials": [
+    {
+      "part": "panel_2",
+      "shape": "wide opening",
+      "orientation": "side",
+      "slot_width_mm": null,
+      "support": true,
+      "grams": 65.13955688476562,
+      "seconds": 9001.8251953125,
+      "v3_part_grams": 62.4842529296875,
+      "warning": ""
+    },
+    {
+      "part": "panel_3",
+      "shape": "wide opening",
+      "orientation": "side",
+      "slot_width_mm": null,
+      "support": true,
+      "grams": 64.75715637207031,
+      "seconds": 8821.9228515625,
+      "v3_part_grams": 60.30895233154297,
+      "warning": ""
+    },
+    {
+      "part": "panel_4",
+      "shape": "wide opening",
+      "orientation": "side",
+      "slot_width_mm": null,
+      "support": true,
+      "grams": 66.2172622680664,
+      "seconds": 9026.3466796875,
+      "v3_part_grams": 64.22254180908203,
+      "warning": ""
+    },
+    {
+      "part": "panel_5",
+      "shape": "wide opening",
+      "orientation": "v3",
+      "slot_width_mm": null,
+      "support": false,
+      "grams": 65.67788696289062,
+      "seconds": 8148.67626953125,
+      "v3_part_grams": 67.41710662841797,
+      "warning": ""
+    },
+    {
+      "part": "panel_5",
+      "shape": "wide opening",
+      "orientation": "side",
+      "slot_width_mm": null,
+      "support": true,
+      "grams": 66.48851776123047,
+      "seconds": 8860.3740234375,
+      "v3_part_grams": 67.41710662841797,
+      "warning": ""
+    },
+    {
+      "part": "panel_5",
+      "shape": "uncut",
+      "orientation": "side",
+      "slot_width_mm": null,
+      "support": true,
+      "grams": 76.57482147216797,
+      "seconds": 9316.068359375,
+      "v3_part_grams": 67.41710662841797,
+      "warning": ""
+    },
+    {
+      "part": "ramp_1",
+      "shape": "wide opening",
+      "orientation": "v3",
+      "slot_width_mm": null,
+      "support": true,
+      "grams": 68.2888412475586,
+      "seconds": 10374.4560546875,
+      "v3_part_grams": 63.90767288208008,
+      "warning": ""
+    },
+    {
+      "part": "ramp_1",
+      "shape": "wide opening",
+      "orientation": "side",
+      "slot_width_mm": null,
+      "support": true,
+      "grams": 62.468746185302734,
+      "seconds": 9431.7353515625,
+      "v3_part_grams": 63.90767288208008,
+      "warning": ""
+    },
+    {
+      "part": "ramp_1",
+      "shape": "uncut",
+      "orientation": "side",
+      "slot_width_mm": null,
+      "support": true,
+      "grams": 69.94438171386719,
+      "seconds": 9036.45703125,
+      "v3_part_grams": 63.90767288208008,
+      "warning": ""
+    },
+    {
+      "part": "panel_2",
+      "shape": "repeated slots",
+      "orientation": "v3",
+      "slot_width_mm": 12,
+      "support": false,
+      "grams": 65.78262329101562,
+      "seconds": 7646.21484375,
+      "v3_part_grams": 62.4842529296875,
+      "warning": "It seems object panel_2.stl has floating cantilever. Please re-orient the object or enable support generation."
+    },
+    {
+      "part": "panel_3",
+      "shape": "repeated slots",
+      "orientation": "v3",
+      "slot_width_mm": 12,
+      "support": false,
+      "grams": 63.416839599609375,
+      "seconds": 7057.189453125,
+      "v3_part_grams": 60.30895233154297,
+      "warning": "It seems object panel_3.stl has floating cantilever. Please re-orient the object or enable support generation."
+    },
+    {
+      "part": "panel_4",
+      "shape": "repeated slots",
+      "orientation": "v3",
+      "slot_width_mm": 12,
+      "support": false,
+      "grams": 69.51087188720703,
+      "seconds": 8012.7197265625,
+      "v3_part_grams": 64.22254180908203,
+      "warning": "It seems object panel_4.stl has floating cantilever. Please re-orient the object or enable support generation."
+    },
+    {
+      "part": "panel_5",
+      "shape": "repeated slots",
+      "orientation": "v3",
+      "slot_width_mm": 12,
+      "support": false,
+      "grams": 74.86904907226562,
+      "seconds": 8849.72265625,
+      "v3_part_grams": 67.41710662841797,
+      "warning": "It seems object panel_5.stl has floating cantilever. Please re-orient the object or enable support generation."
+    },
+    {
+      "part": "panel_5",
+      "shape": "repeated slots",
+      "orientation": "v3",
+      "slot_width_mm": 16,
+      "support": false,
+      "grams": 72.65312957763672,
+      "seconds": 8663.6728515625,
+      "v3_part_grams": 67.41710662841797,
+      "warning": "It seems object panel_5.stl has floating cantilever. Please re-orient the object or enable support generation."
+    },
+    {
+      "part": "panel_5",
+      "shape": "repeated slots",
+      "orientation": "v3",
+      "slot_width_mm": 8,
+      "support": false,
+      "grams": 79.04639434814453,
+      "seconds": 9327.2216796875,
+      "v3_part_grams": 67.41710662841797,
+      "warning": ""
+    },
+    {
+      "part": "ramp_1",
+      "shape": "repeated slots",
+      "orientation": "v3",
+      "slot_width_mm": 12,
+      "support": true,
+      "grams": 71.77510833740234,
+      "seconds": 9785.9892578125,
+      "v3_part_grams": 63.90767288208008,
+      "warning": ""
+    },
+    {
+      "part": "ramp_1",
+      "shape": "repeated slots",
+      "orientation": "v3",
+      "slot_width_mm": 8,
+      "support": true,
+      "grams": 73.84233856201172,
+      "seconds": 10106.09375,
+      "v3_part_grams": 63.90767288208008,
+      "warning": ""
+    }
+  ]
+}

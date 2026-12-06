@@ -1,0 +1,56 @@
+[04_equipment.3mf]
+size_x = 14.100000
+size_y = 5.600000
+size_z = 7.600000
+min_x = -7.050000
+min_y = -2.800000
+min_z = -3.800000
+max_x = 7.050000
+max_y = 2.800000
+max_z = 3.800000
+number_of_facets = 60
+manifold = yes
+number_of_parts =  1
+volume = 385.964294
+[04_equipment.3mf]
+size_x = 14.100000
+size_y = 5.600000
+size_z = 7.600000
+min_x = -7.050001
+min_y = -2.800000
+min_z = -3.800000
+max_x = 7.049999
+max_y = 2.800000
+max_z = 3.800000
+number_of_facets = 60
+manifold = yes
+number_of_parts =  1
+volume = 385.964355
+[04_equipment.3mf]
+size_x = 8.000000
+size_y = 4.600000
+size_z = 6.700000
+min_x = -4.000000
+min_y = -2.300000
+min_z = -3.350000
+max_x = 4.000000
+max_y = 2.300000
+max_z = 3.350000
+number_of_facets = 544
+manifold = yes
+number_of_parts =  1
+volume = 180.841339
+[04_equipment.3mf]
+size_x = 47.624996
+size_y = 23.812500
+size_z = 1.000000
+min_x = -23.812496
+min_y = -11.906250
+min_z = -0.500000
+max_x = 23.812500
+max_y = 11.906250
+max_z = 0.500000
+number_of_facets = 588
+manifold = yes
+number_of_parts =  1
+volume = 1088.802734

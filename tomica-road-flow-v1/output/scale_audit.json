@@ -1,0 +1,65 @@
+{
+  "scale": "1:64",
+  "overall": "unrated",
+  "dimensions": [
+    {
+      "name": "road_width",
+      "model_mm": 112.0,
+      "full_size_m": 7.168,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    },
+    {
+      "name": "lane_clear",
+      "model_mm": 43.5,
+      "full_size_m": 2.784,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    },
+    {
+      "name": "min_center_radius",
+      "model_mm": 285.2056580206765,
+      "full_size_m": 18.253162113323295,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    },
+    {
+      "name": "assembly_path",
+      "model_mm": 320.0,
+      "full_size_m": 20.48,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    }
+  ],
+  "bed_mm": [
+    220.0,
+    220.0
+  ],
+  "margin_mm": 5.0,
+  "parts": [
+    {
+      "name": "bend_left_15",
+      "size_mm": [
+        199.10471,
+        130.86169,
+        2.8
+      ],
+      "fits_bed": true,
+      "fits_with_margin": true
+    },
+    {
+      "name": "bend_right_15",
+      "size_mm": [
+        187.7563,
+        130.86169,
+        2.8
+      ],
+      "fits_bed": true,
+      "fits_with_margin": true
+    }
+  ]
+}

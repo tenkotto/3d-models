@@ -1,0 +1,23 @@
+[
+  "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+  "--datadir",
+  "~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-overpass-efficient-v2/slicing/runs/hollow_ramp5_5/datadir",
+  "--debug",
+  "2",
+  "--load-settings",
+  "~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-overpass-efficient-v2/slicing/profiles/machine.json;~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-overpass-efficient-v2/slicing/profiles/process_5.json",
+  "--load-filaments",
+  "~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-overpass-efficient-v2/slicing/profiles/filament.json",
+  "--arrange",
+  "1",
+  "--orient",
+  "0",
+  "--ensure-on-bed",
+  "--slice",
+  "0",
+  "--outputdir",
+  "~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-overpass-efficient-v2/slicing/runs/hollow_ramp5_5",
+  "--export-settings",
+  "~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-overpass-efficient-v2/slicing/runs/hollow_ramp5_5/resolved_settings.json",
+  "~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-overpass-efficient-v2/parts/ramp_5_abutment.stl"
+]

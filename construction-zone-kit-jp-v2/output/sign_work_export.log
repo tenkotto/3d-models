@@ -1,0 +1,10 @@
+Geometries in cache: 58
+Geometry cache size in bytes: 358560
+CGAL Polyhedrons in cache: 8
+CGAL cache size in bytes: 2262000
+Total rendering time: 0:00:00.067
+   Top level object is a 3D object (manifold):
+   Status:     NoError
+   Genus:      0
+   Vertices:     1131
+   Facets:       2258

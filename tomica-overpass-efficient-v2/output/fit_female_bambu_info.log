@@ -1,0 +1,14 @@
+[fit_female.3mf]
+size_x = 40.000000
+size_y = 40.000000
+size_z = 6.000000
+min_x = -20.000000
+min_y = -20.000000
+min_z = -3.000000
+max_x = 20.000000
+max_y = 20.000000
+max_z = 3.000000
+number_of_facets = 28
+manifold = yes
+number_of_parts =  1
+volume = 9530.171875

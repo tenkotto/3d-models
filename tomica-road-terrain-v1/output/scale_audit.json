@@ -1,0 +1,83 @@
+{
+  "scale": "1:64",
+  "overall": "unrated",
+  "dimensions": [
+    {
+      "name": "pitch",
+      "model_mm": 160.0,
+      "full_size_m": 10.24,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    },
+    {
+      "name": "width",
+      "model_mm": 112.0,
+      "full_size_m": 7.168,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    },
+    {
+      "name": "clear_lane",
+      "model_mm": 43.5,
+      "full_size_m": 2.784,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    },
+    {
+      "name": "hill_rise",
+      "model_mm": 4.0,
+      "full_size_m": 0.256,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    },
+    {
+      "name": "curve_radius",
+      "model_mm": 80.0,
+      "full_size_m": 5.12,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    }
+  ],
+  "bed_mm": [
+    220.0,
+    220.0
+  ],
+  "margin_mm": 5.0,
+  "parts": [
+    {
+      "name": "gentle_hill",
+      "size_mm": [
+        191.0,
+        112.0,
+        6.8
+      ],
+      "fits_bed": true,
+      "fits_with_margin": true
+    },
+    {
+      "name": "rolling_road",
+      "size_mm": [
+        191.0,
+        112.0,
+        4.29974
+      ],
+      "fits_bed": true,
+      "fits_with_margin": true
+    },
+    {
+      "name": "hill_curve",
+      "size_mm": [
+        151.5,
+        151.5,
+        4.3
+      ],
+      "fits_bed": true,
+      "fits_with_margin": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+  "--datadir",
+  "~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-road-flat-bottom-v1/slicing/runs/terrain_gentle_hill/datadir",
+  "--debug",
+  "2",
+  "--load-settings",
+  "~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-road-flat-bottom-v1/slicing/profiles/machine.json;~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-road-flat-bottom-v1/slicing/profiles/process_10.json",
+  "--load-filaments",
+  "~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-road-flat-bottom-v1/slicing/profiles/filament.json",
+  "--arrange",
+  "1",
+  "--orient",
+  "0",
+  "--ensure-on-bed",
+  "--slice",
+  "0",
+  "--outputdir",
+  "~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-road-flat-bottom-v1/slicing/runs/terrain_gentle_hill",
+  "--export-settings",
+  "~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-road-flat-bottom-v1/slicing/runs/terrain_gentle_hill/resolved_settings.json",
+  "~/Documents/ChatGPT/64\u30b9\u30b1\u30fc\u30eb\u30e2\u30c7\u30eb/tomica-road-flat-bottom-v1/parts/terrain/gentle_hill.stl"
+]

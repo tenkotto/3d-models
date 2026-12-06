@@ -1,0 +1,47 @@
+{
+  "overlap_mm3": {
+    "centre/approach": 0.0,
+    "adjacent approaches": 0.0,
+    "approach/old straight": 0.0,
+    "compact/0": 7.579122514774402e-14,
+    "compact/90": 2.2737367544323206e-13,
+    "compact/180": 0.0,
+    "compact/270": 0.0,
+    "straight/0": 0.0,
+    "straight/180": 0.0
+  },
+  "marking_measurements": {
+    "approach": {
+      "bars": 7,
+      "length_mm": 62.5,
+      "bar_width_mm": 7.03125,
+      "gap_mm": 7.03125,
+      "near_edge_setback_mm": 16
+    },
+    "straight_crosswalk": {
+      "bars": 7,
+      "length_mm": 62.5,
+      "bar_width_mm": 7.03125,
+      "gap_mm": 7.03125,
+      "near_edge_setback_mm": 16
+    }
+  },
+  "vehicle_mm": [
+    75,
+    32
+  ],
+  "swept_mask_step_mm": 0.2,
+  "turn_sampling_deg": 0.25,
+  "curb_overlap_pixels": {
+    "main": {
+      "straight": 0,
+      "left": 0,
+      "right": 0
+    },
+    "compact": {
+      "straight": 0,
+      "left": 0,
+      "right": 0
+    }
+  }
+}

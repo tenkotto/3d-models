@@ -1,0 +1,6 @@
+[2026-11-28 16:18:10.763054] [0x000000020815ec40] [warning] [BambuStudio.cpp:1845 run] cli mode, Current BambuStudio Version 02.09.01.70
+[2026-11-28 16:18:10.773704] [0x000000020815ec40] [warning] [BambuStudio.cpp:4326 run] no filament colors found in projects
+[2026-11-28 16:18:11.301646] [0x000000016dc97000] [warning] [Voronoi.cpp:33 construct_voronoi] Detected missing Voronoi vertex, input polygons will be rotated back and forth.
+[2026-11-28 16:18:11.316456] [0x000000016e0a3000] [error]   [FillFloatingConcentric.cpp:487 detect_floating_line] ZFiller: encounter idx from clip: 197
+[2026-11-28 16:18:11.524995] [0x000000020815ec40] [warning] [Voronoi.cpp:33 construct_voronoi] Detected missing Voronoi vertex, input polygons will be rotated back and forth.
+[2026-11-28 16:18:11.563180] [0x000000020815ec40] [warning] [SupportParameters.hpp:204 SupportParameters] tree support default to organic support

@@ -1,0 +1,119 @@
+{
+  "nominal_scale": 64,
+  "turn_per_module_deg": 15,
+  "seam_path_length_mm": 160,
+  "minimum_design_center_radius_mm": 285.2056580206765,
+  "end_pose_left": [
+    157.7624554786975,
+    20.769821289287272,
+    15
+  ],
+  "parts": {
+    "bend_left_15": {
+      "triangles": 6764,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        199.10471,
+        130.86169,
+        2.8
+      ],
+      "size_mm": [
+        199.10471,
+        130.86169,
+        2.8
+      ],
+      "volume_mm3": 39543.1114,
+      "min_triangle_area_mm2": 1.3204999999988365e-05,
+      "bed_contact_area_mm2": 14705.776996334997,
+      "assembly_to_print_translation_mm": [
+        15.5,
+        56.0,
+        -0.0
+      ],
+      "fits_220_bed_with_5mm_margin": true,
+      "fits_180_bed_with_5mm_margin": false
+    },
+    "bend_right_15": {
+      "triangles": 6764,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        187.7563,
+        130.86169,
+        2.8
+      ],
+      "size_mm": [
+        187.7563,
+        130.86169,
+        2.8
+      ],
+      "volume_mm3": 39543.1161,
+      "min_triangle_area_mm2": 1.3204999999988365e-05,
+      "bed_contact_area_mm2": 14705.779588285,
+      "assembly_to_print_translation_mm": [
+        15.5,
+        74.8617,
+        -0.0
+      ],
+      "fits_220_bed_with_5mm_margin": true,
+      "fits_180_bed_with_5mm_margin": false
+    }
+  },
+  "assemblies": {
+    "curve_30": {
+      "bounds_mm": [
+        354.69705682940554,
+        186.16131296436663,
+        2.8
+      ],
+      "exit_heading_deg": 30,
+      "quantity": {
+        "bend_left_15": 2
+      },
+      "vehicle": {
+        "-23.25": {
+          "minimum_sampled_lane_margin_mm": 2.4033624152834605
+        },
+        "23.25": {
+          "minimum_sampled_lane_margin_mm": 2.116193889884567
+        },
+        "assumptions": "70x35 mm rigid body, centred and tangent to each lane; 1 mm poses, 1 mm perimeter samples, 0.5 mm centreline segments. Flat surface. Hand-guided ideal path, not vehicle dynamics."
+      }
+    },
+    "s_bend": {
+      "bounds_mm": [
+        346.52495154542055,
+        153.5396593395691,
+        2.8
+      ],
+      "exit_heading_deg": 0,
+      "quantity": {
+        "bend_left_15": 1,
+        "bend_right_15": 1
+      },
+      "vehicle": {
+        "-23.25": {
+          "minimum_sampled_lane_margin_mm": 2.1161938898845625
+        },
+        "23.25": {
+          "minimum_sampled_lane_margin_mm": 2.116193889884567
+        },
+        "assumptions": "70x35 mm rigid body, centred and tangent to each lane; 1 mm poses, 1 mm perimeter samples, 0.5 mm centreline segments. Flat surface. Hand-guided ideal path, not vehicle dynamics."
+      }
+    }
+  },
+  "source_sha256": "75f1331bd7e4dc2e5829ca90b838d62c44ce894daa6a7c7076a9ad637820b719"
+}

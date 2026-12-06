@@ -1,0 +1,3 @@
+[2026-11-30 18:50:08.207823] [0x000000020815ec40] [warning] [BambuStudio.cpp:1845 run] cli mode, Current BambuStudio Version 02.09.01.70
+[2026-11-30 18:50:08.212047] [0x000000020815ec40] [warning] [BambuStudio.cpp:4326 run] no filament colors found in projects
+[2026-11-30 18:50:08.904898] [0x000000020815ec40] [warning] [SupportParameters.hpp:204 SupportParameters] tree support default to organic support

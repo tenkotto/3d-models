@@ -1,0 +1,45 @@
+{
+  "solid_overlap_mm3": {
+    "t/straight 0": 0.0,
+    "t/straight 90": 2.2737367544323206e-13,
+    "t/straight 180": 0.0,
+    "curve/start": 0.0,
+    "curve/curve": 1.8368843446599687e-05,
+    "curve/end": 0.0,
+    "t/curve": 0.0
+  },
+  "end_seam_offset_mm": [
+    160,
+    160
+  ],
+  "end_heading_deg": 90,
+  "assumed_car_mm": [
+    75,
+    32
+  ],
+  "mask_pixel_mm": 0.2,
+  "t_curb_hits": {
+    "north left": 0,
+    "north right": 0,
+    "east right": 0,
+    "east straight": 0,
+    "west left": 0,
+    "west straight": 0
+  },
+  "curve": {
+    "footprint_mm": [
+      231.50005497173058,
+      231.499992443324,
+      2.799999952316284
+    ],
+    "lane_offsets_mm": [
+      24.5,
+      -22.5
+    ],
+    "painted_line_overlap_pixels": [
+      0,
+      0
+    ],
+    "opposing_sweeps_overlap_pixels": 0
+  }
+}

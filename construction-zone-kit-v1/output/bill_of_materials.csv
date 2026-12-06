@@ -1,0 +1,12 @@
+part,quantity,print_x_mm,print_y_mm,print_z_mm
+cone,8,10,10,14
+foot,14,10,14,4
+barrier,4,32,16,3.6
+reversible_sign,2,26,36,3.6
+arrow_left,1,26,36,3.6
+arrow_right,1,26,36,3.6
+signal_stop,1,14,42,4
+signal_go,1,14,42,4
+road_plate,1,50,36,1.6
+generator,1,26,16,18
+storage_tray,1,160,116,30

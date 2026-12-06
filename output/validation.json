@@ -1,0 +1,102 @@
+{
+  "parking_6": {
+    "triangles": 482,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      216.0,
+      128.0,
+      6.0
+    ],
+    "size_mm": [
+      216.0,
+      128.0,
+      6.0
+    ],
+    "volume_mm3": 84697.4638
+  },
+  "base": {
+    "triangles": 204,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      216.0,
+      128.0,
+      3.0
+    ],
+    "size_mm": [
+      216.0,
+      128.0,
+      3.0
+    ],
+    "volume_mm3": 82920.581
+  },
+  "markings": {
+    "triangles": 134,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      5.4,
+      44.0,
+      3.0
+    ],
+    "max_mm": [
+      210.60001,
+      122.6,
+      3.6
+    ],
+    "size_mm": [
+      205.20001,
+      78.6,
+      0.6
+    ],
+    "volume_mm3": 537.8428
+  },
+  "wheel_stops": {
+    "triangles": 120,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 6,
+    "min_mm": [
+      12.0,
+      111.0,
+      3.0
+    ],
+    "max_mm": [
+      204.0,
+      115.0,
+      6.0
+    ],
+    "size_mm": [
+      192.0,
+      4.0,
+      3.0
+    ],
+    "volume_mm3": 1239.04
+  },
+  "3mf": {
+    "valid_zip": true,
+    "unit": "millimeter",
+    "triangles": 482,
+    "colors": [
+      "#343C46FF",
+      "#F0BC43FF",
+      "#F5F3E9FF",
+      "#F9D72CFF"
+    ]
+  },
+  "scope": "CAD mesh checks only. Physical car fit, slicer settings and printing have not been verified."
+}

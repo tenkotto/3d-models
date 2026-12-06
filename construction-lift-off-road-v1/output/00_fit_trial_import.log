@@ -1,0 +1,28 @@
+[00_fit_trial.3mf]
+size_x = 32.000000
+size_y = 62.000000
+size_z = 6.400000
+min_x = -16.000000
+min_y = -31.000000
+min_z = -3.200000
+max_x = 16.000000
+max_y = 31.000000
+max_z = 3.200000
+number_of_facets = 884
+manifold = yes
+number_of_parts =  1
+volume = 7845.190430
+[00_fit_trial.3mf]
+size_x = 47.625000
+size_y = 23.812500
+size_z = 1.000000
+min_x = -23.812500
+min_y = -11.906250
+min_z = -0.500000
+max_x = 23.812500
+max_y = 11.906250
+max_z = 0.500000
+number_of_facets = 588
+manifold = yes
+number_of_parts =  1
+volume = 1088.802734

@@ -1,0 +1,108 @@
+{
+  "gentle_hill": {
+    "triangles": 6216,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      112.0,
+      6.8
+    ],
+    "size_mm": [
+      191.0,
+      112.0,
+      6.8
+    ],
+    "volume_mm3": 68175.0088,
+    "min_triangle_area_mm2": 0.0003485679626464844,
+    "contact_area_mm2": 16337.777801513672,
+    "fits_220_bed_with_5mm_margin": true,
+    "fits_180_bed_with_5mm_margin": false,
+    "vehicle": {
+      "minimum_sampled_clearance_mm": 0.788310046825782,
+      "max_sampled_grade_percent": 10.559654235839488,
+      "passes_simplified_test": true
+    }
+  },
+  "rolling_road": {
+    "triangles": 6216,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      191.0,
+      112.0,
+      4.29974
+    ],
+    "size_mm": [
+      191.0,
+      112.0,
+      4.29974
+    ],
+    "volume_mm3": 51515.0068,
+    "min_triangle_area_mm2": 0.0005223751068115234,
+    "contact_area_mm2": 16337.777801513672,
+    "fits_220_bed_with_5mm_margin": true,
+    "fits_180_bed_with_5mm_margin": false,
+    "vehicle": {
+      "minimum_sampled_clearance_mm": 0.4668967991570221,
+      "max_sampled_grade_percent": 7.918357849121538,
+      "passes_simplified_test": true
+    }
+  },
+  "hill_curve": {
+    "triangles": 7174,
+    "closed": true,
+    "consistent_winding": true,
+    "connected_shells": 1,
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      151.5,
+      151.5,
+      4.3
+    ],
+    "size_mm": [
+      151.5,
+      151.5,
+      4.3
+    ],
+    "volume_mm3": 37526.1632,
+    "min_triangle_area_mm2": 1.4305697093149724e-06,
+    "contact_area_mm2": 11552.276789193898,
+    "fits_220_bed_with_5mm_margin": true,
+    "fits_180_bed_with_5mm_margin": true,
+    "arc_profiles": {
+      "44.75": {
+        "max_sampled_grade_percent": 11.355682646080245
+      },
+      "56.75": {
+        "max_sampled_grade_percent": 8.92229128607895
+      },
+      "103.25": {
+        "max_sampled_grade_percent": 4.9965091483179815
+      }
+    },
+    "inner_lane_outer_corner_radius_70x35_mm": 82.08570216548068,
+    "inner_lane_outer_boundary_radius_mm": 78.5,
+    "vehicle_status": "REVIEW: large car inner-lane sweep crosses centre marking; full 3D rigid-car clearance not validated."
+  },
+  "reference_sha256": {
+    "straight.stl": "75f1331bd7e4dc2e5829ca90b838d62c44ce894daa6a7c7076a9ad637820b719",
+    "curve.stl": "e87da8162a50e26a90a848bc7312226934156057afd3e570b7b7fc8d652155bc"
+  }
+}

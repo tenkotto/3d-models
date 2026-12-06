@@ -1,0 +1,129 @@
+{
+  "scale": "1:64",
+  "overall": "unrated",
+  "dimensions": [
+    {
+      "name": "road_width",
+      "model_mm": 112.0,
+      "full_size_m": 7.168,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    },
+    {
+      "name": "underpass_clear_height",
+      "model_mm": 72.0,
+      "full_size_m": 4.608,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    },
+    {
+      "name": "support_span",
+      "model_mm": 136.0,
+      "full_size_m": 8.704,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    },
+    {
+      "name": "clear_corridor",
+      "model_mm": 129.0,
+      "full_size_m": 8.256,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    },
+    {
+      "name": "nominal_deck_length",
+      "model_mm": 160.0,
+      "full_size_m": 10.24,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    },
+    {
+      "name": "approach_length",
+      "model_mm": 800.0,
+      "full_size_m": 51.2,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    },
+    {
+      "name": "parapet_height",
+      "model_mm": 16.0,
+      "full_size_m": 1.024,
+      "reference": null,
+      "verdict": "unrated",
+      "deviation_percent": null
+    }
+  ],
+  "bed_mm": [
+    220.0,
+    220.0
+  ],
+  "margin_mm": 5.0,
+  "parts": [
+    {
+      "name": "ramp_1",
+      "size_mm": [
+        191.0,
+        112.0,
+        24.9474
+      ],
+      "fits_bed": true,
+      "fits_with_margin": true
+    },
+    {
+      "name": "ramp_2",
+      "size_mm": [
+        191.0,
+        112.0,
+        44.8443
+      ],
+      "fits_bed": true,
+      "fits_with_margin": true
+    },
+    {
+      "name": "ramp_3",
+      "size_mm": [
+        191.0,
+        112.0,
+        69.3616
+      ],
+      "fits_bed": true,
+      "fits_with_margin": true
+    },
+    {
+      "name": "ramp_4",
+      "size_mm": [
+        191.0,
+        112.0,
+        89.4838
+      ],
+      "fits_bed": true,
+      "fits_with_margin": true
+    },
+    {
+      "name": "ramp_5_abutment",
+      "size_mm": [
+        191.0,
+        112.0,
+        96.4
+      ],
+      "fits_bed": true,
+      "fits_with_margin": true
+    },
+    {
+      "name": "bridge_deck",
+      "size_mm": [
+        191.0,
+        112.0,
+        22.0
+      ],
+      "fits_bed": true,
+      "fits_with_margin": true
+    }
+  ]
+}

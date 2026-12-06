@@ -1,0 +1,14 @@
+[bend_left_15.3mf]
+size_x = 199.104706
+size_y = 130.861694
+size_z = 2.800000
+min_x = -99.552353
+min_y = -65.430847
+min_z = -1.400000
+max_x = 99.552353
+max_y = 65.430847
+max_z = 1.400000
+number_of_facets = 6764
+manifold = yes
+number_of_parts =  1
+volume = 39543.160156

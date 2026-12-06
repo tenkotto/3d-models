@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297"><rect width="210" height="297" fill="white"/><g font-family="Arial, sans-serif" fill="#243c3d"><text x="12" y="14" font-size="5">CLEAR GLAZING / CUTTING TEMPLATES</text><text x="12" y="21" font-size="3">A4 / Print at 100% / Disable fit-to-page</text>
+<text x="12" y="34" font-size="3">Front left: 114.6 x 41.2 mm</text>
+<rect x="12" y="38" width="114.6" height="41.2" fill="none" stroke="#555" stroke-width=".15"/>
+<text x="12" y="94" font-size="3">Front right: 141.4 x 41.2 mm</text>
+<rect x="12" y="98" width="141.4" height="41.2" fill="none" stroke="#555" stroke-width=".15"/>
+<text x="12" y="154" font-size="3">Corner return: 25.6 x 41.2 mm</text>
+<rect x="12" y="158" width="25.6" height="41.2" fill="none" stroke="#555" stroke-width=".15"/>
+<text x="12" y="216" font-size="3">Cut on the rectangle centerline. Suggested clear film: 0.2-0.5 mm.</text>
+<text x="12" y="223" font-size="3">Attach behind the window frames. Dry-fit before gluing.</text>
+<text x="12" y="230" font-size="3">Door leaves are fixed; glazing is decorative, not functional.</text>
+<path d="M12 279v3h50v-3 M12 282v3 M62 282v3" stroke="#263d3c" fill="none" stroke-width=".25"/><text x="12" y="290" font-size="3">This calibration line must measure exactly 50 mm.</text></g></svg>

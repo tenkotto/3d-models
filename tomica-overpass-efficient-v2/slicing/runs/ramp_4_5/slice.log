@@ -1,0 +1,7 @@
+[2026-11-28 16:18:21.233292] [0x000000020815ec40] [warning] [BambuStudio.cpp:1845 run] cli mode, Current BambuStudio Version 02.09.01.70
+[2026-11-28 16:18:21.244669] [0x000000020815ec40] [warning] [BambuStudio.cpp:4326 run] no filament colors found in projects
+[2026-11-28 16:18:21.646042] [0x000000016c5b7000] [warning] [Voronoi.cpp:33 construct_voronoi] Detected missing Voronoi vertex, input polygons will be rotated back and forth.
+[2026-11-28 16:18:21.657001] [0x000000016c9c3000] [error]   [FillFloatingConcentric.cpp:433 operator()] ZFiller: both point in subject : 1, 2, 1, 0 
+[2026-11-28 16:18:21.657139] [0x000000016c9c3000] [error]   [FillFloatingConcentric.cpp:433 operator()] ZFiller: both point in subject : 1, 2, 1, 0 
+[2026-11-28 16:18:21.842373] [0x000000016d5e7000] [warning] [Voronoi.cpp:33 construct_voronoi] Detected missing Voronoi vertex, input polygons will be rotated back and forth.
+[2026-11-28 16:18:21.888200] [0x000000020815ec40] [warning] [SupportParameters.hpp:204 SupportParameters] tree support default to organic support

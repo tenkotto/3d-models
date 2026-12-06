@@ -1,0 +1,1085 @@
+{
+  "road_parts": 28,
+  "matched_seams": 29,
+  "independent_loops": 2,
+  "open_ends_mm": [
+    [
+      -240.0,
+      0.0
+    ],
+    [
+      1115.52491,
+      41.53964
+    ]
+  ],
+  "scene_bounds_mm": [
+    [
+      -255.5,
+      -376.0,
+      0.0
+    ],
+    [
+      1131.025,
+      536.0,
+      67.0
+    ]
+  ],
+  "size_mm": [
+    1386.525,
+    912.0,
+    67.0
+  ],
+  "counts": {
+    "X": 1,
+    "J": 1,
+    "A": 4,
+    "ST": 10,
+    "H": 3,
+    "Z": 1,
+    "G": 1,
+    "R": 1,
+    "C": 4,
+    "L15": 1,
+    "R15": 1,
+    "parking": 1,
+    "store": 1,
+    "work": 1,
+    "cone": 5,
+    "barrier": 3
+  },
+  "placements": [
+    {
+      "code": "X",
+      "file": "tomica-road-junction-jp-v2/parts/compact_cross.stl",
+      "angle": 0,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label_xy": [
+        0.0,
+        0.0
+      ],
+      "ports": [
+        [
+          [
+            80.0,
+            0.0
+          ],
+          0
+        ],
+        [
+          [
+            0.0,
+            80.0
+          ],
+          90
+        ],
+        [
+          [
+            -80.0,
+            0.0
+          ],
+          180
+        ],
+        [
+          [
+            0.0,
+            -80.0
+          ],
+          270
+        ]
+      ]
+    },
+    {
+      "code": "J",
+      "file": "tomica-road-junction-jp-v2/parts/centre.stl",
+      "angle": 0,
+      "translation": [
+        640.0,
+        0.0,
+        0.0
+      ],
+      "label_xy": [
+        640.0,
+        0.0
+      ],
+      "ports": [
+        [
+          [
+            708.0,
+            0.0
+          ],
+          0
+        ],
+        [
+          [
+            640.0,
+            68.0
+          ],
+          90
+        ],
+        [
+          [
+            572.0,
+            0.0
+          ],
+          180
+        ],
+        [
+          [
+            640.0,
+            -68.0
+          ],
+          270
+        ]
+      ]
+    },
+    {
+      "code": "A",
+      "file": "tomica-road-junction-jp-v2/parts/approach.stl",
+      "angle": 0,
+      "translation": [
+        640.0,
+        0.0,
+        0.0
+      ],
+      "label_xy": [
+        756.75,
+        0.0
+      ],
+      "ports": [
+        [
+          [
+            708.0,
+            0.0
+          ],
+          180
+        ],
+        [
+          [
+            800.0,
+            0.0
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "code": "A",
+      "file": "tomica-road-junction-jp-v2/parts/approach.stl",
+      "angle": 90,
+      "translation": [
+        640.0,
+        0.0,
+        0.0
+      ],
+      "label_xy": [
+        640.0,
+        116.75
+      ],
+      "ports": [
+        [
+          [
+            640.0,
+            68.0
+          ],
+          270
+        ],
+        [
+          [
+            640.0,
+            160.0
+          ],
+          90
+        ]
+      ]
+    },
+    {
+      "code": "A",
+      "file": "tomica-road-junction-jp-v2/parts/approach.stl",
+      "angle": 180,
+      "translation": [
+        640.0,
+        0.0,
+        0.0
+      ],
+      "label_xy": [
+        523.25,
+        0.0
+      ],
+      "ports": [
+        [
+          [
+            572.0,
+            0.0
+          ],
+          0
+        ],
+        [
+          [
+            480.0,
+            0.0
+          ],
+          180
+        ]
+      ]
+    },
+    {
+      "code": "A",
+      "file": "tomica-road-junction-jp-v2/parts/approach.stl",
+      "angle": 270,
+      "translation": [
+        640.0,
+        0.0,
+        0.0
+      ],
+      "label_xy": [
+        640.0,
+        -116.75
+      ],
+      "ports": [
+        [
+          [
+            640.0,
+            -68.0
+          ],
+          90
+        ],
+        [
+          [
+            640.0,
+            -160.0
+          ],
+          270
+        ]
+      ]
+    },
+    {
+      "code": "ST",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/straight.stl",
+      "angle": 0,
+      "translation": [
+        64.5,
+        -56.0,
+        0.0
+      ],
+      "label_xy": [
+        160.0,
+        0.0
+      ],
+      "ports": [
+        [
+          [
+            80.0,
+            0.0
+          ],
+          180
+        ],
+        [
+          [
+            240.0,
+            0.0
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "code": "ST",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/straight.stl",
+      "angle": 0,
+      "translation": [
+        224.5,
+        -56.0,
+        0.0
+      ],
+      "label_xy": [
+        320.0,
+        0.0
+      ],
+      "ports": [
+        [
+          [
+            240.0,
+            0.0
+          ],
+          180
+        ],
+        [
+          [
+            400.0,
+            0.0
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "code": "H",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/straight_half.stl",
+      "angle": 0,
+      "translation": [
+        384.5,
+        -56.0,
+        0.0
+      ],
+      "label_xy": [
+        440.0,
+        0.0
+      ],
+      "ports": [
+        [
+          [
+            400.0,
+            0.0
+          ],
+          180
+        ],
+        [
+          [
+            480.0,
+            0.0
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "code": "Z",
+      "file": "tomica-road-junction-jp-v2/parts/straight_crosswalk.stl",
+      "angle": 0,
+      "translation": [
+        -160.0,
+        0.0,
+        0.0
+      ],
+      "label_xy": [
+        -160.0,
+        0.0
+      ],
+      "ports": [
+        [
+          [
+            -240.0,
+            0.0
+          ],
+          180
+        ],
+        [
+          [
+            -80.0,
+            0.0
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "code": "ST",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/straight.stl",
+      "angle": 90,
+      "translation": [
+        56.0,
+        64.5,
+        0.0
+      ],
+      "label_xy": [
+        0.0,
+        160.0
+      ],
+      "ports": [
+        [
+          [
+            0.0,
+            80.0
+          ],
+          270
+        ],
+        [
+          [
+            0.0,
+            240.0
+          ],
+          90
+        ]
+      ]
+    },
+    {
+      "code": "ST",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/straight.stl",
+      "angle": 90,
+      "translation": [
+        56.0,
+        224.5,
+        0.0
+      ],
+      "label_xy": [
+        0.0,
+        320.0
+      ],
+      "ports": [
+        [
+          [
+            0.0,
+            240.0
+          ],
+          270
+        ],
+        [
+          [
+            0.0,
+            400.0
+          ],
+          90
+        ]
+      ]
+    },
+    {
+      "code": "ST",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/straight.stl",
+      "angle": 90,
+      "translation": [
+        696.0,
+        144.5,
+        0.0
+      ],
+      "label_xy": [
+        640.0,
+        240.0
+      ],
+      "ports": [
+        [
+          [
+            640.0,
+            160.0
+          ],
+          270
+        ],
+        [
+          [
+            640.0,
+            320.0
+          ],
+          90
+        ]
+      ]
+    },
+    {
+      "code": "H",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/straight_half.stl",
+      "angle": 90,
+      "translation": [
+        696.0,
+        304.5,
+        0.0
+      ],
+      "label_xy": [
+        640.0,
+        360.0
+      ],
+      "ports": [
+        [
+          [
+            640.0,
+            320.0
+          ],
+          270
+        ],
+        [
+          [
+            640.0,
+            400.0
+          ],
+          90
+        ]
+      ]
+    },
+    {
+      "code": "ST",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/straight.stl",
+      "angle": 90,
+      "translation": [
+        56.0,
+        -255.5,
+        0.0
+      ],
+      "label_xy": [
+        0.0,
+        -160.0
+      ],
+      "ports": [
+        [
+          [
+            0.0,
+            -240.0
+          ],
+          270
+        ],
+        [
+          [
+            0.0,
+            -80.0
+          ],
+          90
+        ]
+      ]
+    },
+    {
+      "code": "H",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/straight_half.stl",
+      "angle": 90,
+      "translation": [
+        696.0,
+        -255.5,
+        0.0
+      ],
+      "label_xy": [
+        640.0,
+        -200.0
+      ],
+      "ports": [
+        [
+          [
+            640.0,
+            -240.0
+          ],
+          270
+        ],
+        [
+          [
+            640.0,
+            -160.0
+          ],
+          90
+        ]
+      ]
+    },
+    {
+      "code": "ST",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/straight.stl",
+      "angle": 0,
+      "translation": [
+        64.5,
+        424.0,
+        0.0
+      ],
+      "label_xy": [
+        160.0,
+        480.0
+      ],
+      "ports": [
+        [
+          [
+            80.0,
+            480.0
+          ],
+          180
+        ],
+        [
+          [
+            240.0,
+            480.0
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "code": "G",
+      "file": "tomica-road-flat-bottom-v1/parts/terrain/gentle_hill.stl",
+      "angle": 0,
+      "translation": [
+        224.5,
+        424.0,
+        0.0
+      ],
+      "label_xy": [
+        320.0,
+        480.0
+      ],
+      "ports": [
+        [
+          [
+            240.0,
+            480.0
+          ],
+          180
+        ],
+        [
+          [
+            400.0,
+            480.0
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "code": "ST",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/straight.stl",
+      "angle": 0,
+      "translation": [
+        384.5,
+        424.0,
+        0.0
+      ],
+      "label_xy": [
+        480.0,
+        480.0
+      ],
+      "ports": [
+        [
+          [
+            400.0,
+            480.0
+          ],
+          180
+        ],
+        [
+          [
+            560.0,
+            480.0
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "code": "ST",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/straight.stl",
+      "angle": 0,
+      "translation": [
+        64.5,
+        -376.0,
+        0.0
+      ],
+      "label_xy": [
+        160.0,
+        -320.0
+      ],
+      "ports": [
+        [
+          [
+            80.0,
+            -320.0
+          ],
+          180
+        ],
+        [
+          [
+            240.0,
+            -320.0
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "code": "R",
+      "file": "tomica-road-flat-bottom-v1/parts/terrain/rolling_road.stl",
+      "angle": 0,
+      "translation": [
+        224.5,
+        -376.0,
+        0.0
+      ],
+      "label_xy": [
+        320.0,
+        -320.0
+      ],
+      "ports": [
+        [
+          [
+            240.0,
+            -320.0
+          ],
+          180
+        ],
+        [
+          [
+            400.0,
+            -320.0
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "code": "ST",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/straight.stl",
+      "angle": 0,
+      "translation": [
+        384.5,
+        -376.0,
+        0.0
+      ],
+      "label_xy": [
+        480.0,
+        -320.0
+      ],
+      "ports": [
+        [
+          [
+            400.0,
+            -320.0
+          ],
+          180
+        ],
+        [
+          [
+            560.0,
+            -320.0
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "code": "C",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/curve.stl",
+      "angle": 0,
+      "translation": [
+        -56.0,
+        384.5,
+        0.0
+      ],
+      "label_xy": [
+        19.75,
+        460.25
+      ],
+      "ports": [
+        [
+          [
+            0.0,
+            400.0
+          ],
+          270
+        ],
+        [
+          [
+            80.0,
+            480.0
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "code": "C",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/curve.stl",
+      "angle": -90,
+      "translation": [
+        544.5,
+        536.0,
+        0.0
+      ],
+      "label_xy": [
+        620.25,
+        460.25
+      ],
+      "ports": [
+        [
+          [
+            560.0,
+            480.0
+          ],
+          180
+        ],
+        [
+          [
+            640.0,
+            400.0
+          ],
+          270
+        ]
+      ]
+    },
+    {
+      "code": "C",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/curve.stl",
+      "angle": 180,
+      "translation": [
+        696.0,
+        -224.5,
+        0.0
+      ],
+      "label_xy": [
+        620.25,
+        -300.25
+      ],
+      "ports": [
+        [
+          [
+            640.0,
+            -240.0
+          ],
+          90
+        ],
+        [
+          [
+            560.0,
+            -320.0
+          ],
+          180
+        ]
+      ]
+    },
+    {
+      "code": "C",
+      "file": "tomica-road-flat-bottom-v1/parts/v5/curve.stl",
+      "angle": 90,
+      "translation": [
+        95.5,
+        -376.0,
+        0.0
+      ],
+      "label_xy": [
+        19.75,
+        -300.25
+      ],
+      "ports": [
+        [
+          [
+            80.0,
+            -320.0
+          ],
+          0
+        ],
+        [
+          [
+            0.0,
+            -240.0
+          ],
+          90
+        ]
+      ]
+    },
+    {
+      "code": "L15",
+      "file": "tomica-road-flat-bottom-v1/parts/flow/bend_left_15.stl",
+      "angle": 0,
+      "translation": [
+        784.5,
+        -56.0,
+        0.0
+      ],
+      "label_xy": [
+        884.0523529052734,
+        9.43084716796875
+      ],
+      "ports": [
+        [
+          [
+            800.0,
+            0.0
+          ],
+          180
+        ],
+        [
+          [
+            957.76246,
+            20.76982
+          ],
+          15
+        ]
+      ]
+    },
+    {
+      "code": "R15",
+      "file": "tomica-road-flat-bottom-v1/parts/flow/bend_right_15.stl",
+      "angle": 15,
+      "translation": [
+        962.1662388799682,
+        -55.55272333970625,
+        0.0
+      ],
+      "label_xy": [
+        1031.4725816152306,
+        32.108818757745766
+      ],
+      "ports": [
+        [
+          [
+            957.76246,
+            20.76982
+          ],
+          195
+        ],
+        [
+          [
+            1115.52491,
+            41.53964
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "code": "parking",
+      "file": "parking_300/output/parking_300.3mf",
+      "angle": 0,
+      "translation": [
+        156.0,
+        56.0,
+        0.0
+      ],
+      "label_xy": [
+        306.0,
+        120.0
+      ],
+      "ports": []
+    },
+    {
+      "code": "store",
+      "file": "convenience_store/flat_kit/output/assembly.3mf",
+      "angle": 0,
+      "translation": [
+        156.0,
+        184.0,
+        0.0
+      ],
+      "label_xy": [
+        306.0,
+        285.0
+      ],
+      "ports": []
+    },
+    {
+      "code": "work",
+      "file": "construction-lift-off-road-v1/output/open_VIEW_ONLY.3mf",
+      "angle": 0,
+      "translation": [
+        229.0,
+        -209.0,
+        0.0
+      ],
+      "label_xy": [
+        309.0,
+        -172.0
+      ],
+      "ports": []
+    },
+    {
+      "code": "cone",
+      "file": "construction-zone-kit-jp-v2/parts/cone.stl",
+      "angle": 0,
+      "translation": [
+        204.0,
+        -86.0,
+        0.0
+      ],
+      "label_xy": [
+        207.0,
+        -83.0
+      ],
+      "ports": []
+    },
+    {
+      "code": "cone",
+      "file": "construction-zone-kit-jp-v2/parts/cone.stl",
+      "angle": 0,
+      "translation": [
+        260.0,
+        -86.0,
+        0.0
+      ],
+      "label_xy": [
+        263.0,
+        -83.0
+      ],
+      "ports": []
+    },
+    {
+      "code": "cone",
+      "file": "construction-zone-kit-jp-v2/parts/cone.stl",
+      "angle": 0,
+      "translation": [
+        316.0,
+        -86.0,
+        0.0
+      ],
+      "label_xy": [
+        319.0,
+        -83.0
+      ],
+      "ports": []
+    },
+    {
+      "code": "cone",
+      "file": "construction-zone-kit-jp-v2/parts/cone.stl",
+      "angle": 0,
+      "translation": [
+        372.0,
+        -86.0,
+        0.0
+      ],
+      "label_xy": [
+        375.0,
+        -83.0
+      ],
+      "ports": []
+    },
+    {
+      "code": "cone",
+      "file": "construction-zone-kit-jp-v2/parts/cone.stl",
+      "angle": 0,
+      "translation": [
+        414.0,
+        -86.0,
+        0.0
+      ],
+      "label_xy": [
+        417.0,
+        -83.0
+      ],
+      "ports": []
+    },
+    {
+      "code": "barrier",
+      "file": "construction-zone-kit-jp-v2/parts/barrier.stl",
+      "angle": 0,
+      "translation": [
+        188.0,
+        -260.0,
+        0.0
+      ],
+      "label_xy": [
+        197.5,
+        -256.0
+      ],
+      "ports": []
+    },
+    {
+      "code": "barrier",
+      "file": "construction-zone-kit-jp-v2/parts/barrier.stl",
+      "angle": 0,
+      "translation": [
+        295.0,
+        -260.0,
+        0.0
+      ],
+      "label_xy": [
+        304.5,
+        -256.0
+      ],
+      "ports": []
+    },
+    {
+      "code": "barrier",
+      "file": "construction-zone-kit-jp-v2/parts/barrier.stl",
+      "angle": 0,
+      "translation": [
+        408.0,
+        -260.0,
+        0.0
+      ],
+      "label_xy": [
+        417.5,
+        -256.0
+      ],
+      "ports": []
+    }
+  ]
+}

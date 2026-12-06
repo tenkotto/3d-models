@@ -1,0 +1,14 @@
+[05_storage_optional.3mf]
+size_x = 160.000000
+size_y = 119.199997
+size_z = 25.200001
+min_x = -80.000000
+min_y = -59.599998
+min_z = -12.600000
+max_x = 80.000000
+max_y = 59.599998
+max_z = 12.600000
+number_of_facets = 460
+manifold = yes
+number_of_parts =  1
+volume = 93319.234375

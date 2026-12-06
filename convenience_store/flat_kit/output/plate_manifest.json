@@ -1,0 +1,820 @@
+{
+  "bed_mm": [
+    180.0,
+    180.0
+  ],
+  "edge_margin_mm": 5.0,
+  "part_gap_mm": 5.0,
+  "plates": [
+    {
+      "file": "plate_01_180mm.3mf",
+      "items": [
+        {
+          "name": "A1_floor_front_left",
+          "label": "A1_floor_front_left (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            5.0
+          ],
+          "size": [
+            150.0,
+            101.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "B4_wall_back_left",
+          "label": "B4_wall_back_left (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            111.0
+          ],
+          "size": [
+            144.0,
+            60.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "F3_sliding_door_leaf",
+          "label": "F3_sliding_door_leaf (1)",
+          "copy": 1,
+          "xy": [
+            154.0,
+            111.0
+          ],
+          "size": [
+            18.0,
+            27.5
+          ],
+          "rotated": true
+        },
+        {
+          "name": "F3_sliding_door_leaf",
+          "label": "F3_sliding_door_leaf (2)",
+          "copy": 2,
+          "xy": [
+            154.0,
+            143.5
+          ],
+          "size": [
+            18.0,
+            27.5
+          ],
+          "rotated": true
+        },
+        {
+          "name": "R5_cap_left_front",
+          "label": "R5_cap_left_front (1)",
+          "copy": 1,
+          "xy": [
+            160.0,
+            5.0
+          ],
+          "size": [
+            5.0,
+            80.25
+          ],
+          "rotated": true
+        },
+        {
+          "name": "R6_cap_left_rear",
+          "label": "R6_cap_left_rear (1)",
+          "copy": 1,
+          "xy": [
+            170.0,
+            5.0
+          ],
+          "size": [
+            5.0,
+            80.25
+          ],
+          "rotated": true
+        },
+        {
+          "name": "K1_floor_key",
+          "label": "K1_floor_key (5)",
+          "copy": 5,
+          "xy": [
+            160.0,
+            90.25
+          ],
+          "size": [
+            12.0,
+            6.0
+          ],
+          "rotated": false
+        }
+      ]
+    },
+    {
+      "file": "plate_02_180mm.3mf",
+      "items": [
+        {
+          "name": "A2_floor_front_right",
+          "label": "A2_floor_front_right (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            5.0
+          ],
+          "size": [
+            150.0,
+            101.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "B5_wall_back_right",
+          "label": "B5_wall_back_right (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            111.0
+          ],
+          "size": [
+            144.0,
+            60.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "E1_guardrail",
+          "label": "E1_guardrail (1)",
+          "copy": 1,
+          "xy": [
+            154.0,
+            111.0
+          ],
+          "size": [
+            15.69567,
+            25.8
+          ],
+          "rotated": true
+        },
+        {
+          "name": "E1_guardrail",
+          "label": "E1_guardrail (2)",
+          "copy": 2,
+          "xy": [
+            154.0,
+            141.8
+          ],
+          "size": [
+            15.69567,
+            25.8
+          ],
+          "rotated": true
+        },
+        {
+          "name": "R7_cap_right_front",
+          "label": "R7_cap_right_front (1)",
+          "copy": 1,
+          "xy": [
+            160.0,
+            5.0
+          ],
+          "size": [
+            5.0,
+            80.25
+          ],
+          "rotated": true
+        },
+        {
+          "name": "R8_cap_right_rear",
+          "label": "R8_cap_right_rear (1)",
+          "copy": 1,
+          "xy": [
+            170.0,
+            5.0
+          ],
+          "size": [
+            5.0,
+            80.25
+          ],
+          "rotated": true
+        },
+        {
+          "name": "K1_floor_key",
+          "label": "K1_floor_key (6)",
+          "copy": 6,
+          "xy": [
+            160.0,
+            90.25
+          ],
+          "size": [
+            12.0,
+            6.0
+          ],
+          "rotated": false
+        }
+      ]
+    },
+    {
+      "file": "plate_03_180mm.3mf",
+      "items": [
+        {
+          "name": "A3_floor_rear_left",
+          "label": "A3_floor_rear_left (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            5.0
+          ],
+          "size": [
+            150.0,
+            101.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "C1_front_left",
+          "label": "C1_front_left (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            111.0
+          ],
+          "size": [
+            144.0,
+            60.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "E1_guardrail",
+          "label": "E1_guardrail (3)",
+          "copy": 3,
+          "xy": [
+            154.0,
+            111.0
+          ],
+          "size": [
+            15.69567,
+            25.8
+          ],
+          "rotated": true
+        },
+        {
+          "name": "E1_guardrail",
+          "label": "E1_guardrail (4)",
+          "copy": 4,
+          "xy": [
+            154.0,
+            141.8
+          ],
+          "size": [
+            15.69567,
+            25.8
+          ],
+          "rotated": true
+        },
+        {
+          "name": "J1_roof_joiner",
+          "label": "J1_roof_joiner (2)",
+          "copy": 2,
+          "xy": [
+            160.0,
+            5.0
+          ],
+          "size": [
+            10.0,
+            30.0
+          ],
+          "rotated": true
+        },
+        {
+          "name": "J1_roof_joiner",
+          "label": "J1_roof_joiner (3)",
+          "copy": 3,
+          "xy": [
+            160.0,
+            40.0
+          ],
+          "size": [
+            10.0,
+            30.0
+          ],
+          "rotated": true
+        },
+        {
+          "name": "J1_roof_joiner",
+          "label": "J1_roof_joiner (4)",
+          "copy": 4,
+          "xy": [
+            160.0,
+            75.0
+          ],
+          "size": [
+            10.0,
+            30.0
+          ],
+          "rotated": true
+        }
+      ]
+    },
+    {
+      "file": "plate_04_180mm.3mf",
+      "items": [
+        {
+          "name": "A4_floor_rear_right",
+          "label": "A4_floor_rear_right (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            5.0
+          ],
+          "size": [
+            150.0,
+            101.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "C2_front_right",
+          "label": "C2_front_right (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            111.0
+          ],
+          "size": [
+            144.0,
+            60.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "E1_guardrail",
+          "label": "E1_guardrail (5)",
+          "copy": 5,
+          "xy": [
+            154.0,
+            111.0
+          ],
+          "size": [
+            15.69567,
+            25.8
+          ],
+          "rotated": true
+        },
+        {
+          "name": "E1_guardrail",
+          "label": "E1_guardrail (6)",
+          "copy": 6,
+          "xy": [
+            154.0,
+            141.8
+          ],
+          "size": [
+            15.69567,
+            25.8
+          ],
+          "rotated": true
+        },
+        {
+          "name": "E2_door_mat",
+          "label": "E2_door_mat (1)",
+          "copy": 1,
+          "xy": [
+            160.0,
+            5.0
+          ],
+          "size": [
+            6.0,
+            32.0
+          ],
+          "rotated": true
+        },
+        {
+          "name": "K2_roof_key",
+          "label": "K2_roof_key (2)",
+          "copy": 2,
+          "xy": [
+            160.0,
+            42.0
+          ],
+          "size": [
+            12.0,
+            6.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "K2_roof_key",
+          "label": "K2_roof_key (3)",
+          "copy": 3,
+          "xy": [
+            160.0,
+            53.0
+          ],
+          "size": [
+            12.0,
+            6.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "K2_roof_key",
+          "label": "K2_roof_key (4)",
+          "copy": 4,
+          "xy": [
+            160.0,
+            64.0
+          ],
+          "size": [
+            12.0,
+            6.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "K2_roof_key",
+          "label": "K2_roof_key (5)",
+          "copy": 5,
+          "xy": [
+            160.0,
+            75.0
+          ],
+          "size": [
+            12.0,
+            6.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "K2_roof_key",
+          "label": "K2_roof_key (6)",
+          "copy": 6,
+          "xy": [
+            160.0,
+            86.0
+          ],
+          "size": [
+            12.0,
+            6.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "K2_roof_key",
+          "label": "K2_roof_key (7)",
+          "copy": 7,
+          "xy": [
+            160.0,
+            97.0
+          ],
+          "size": [
+            12.0,
+            6.0
+          ],
+          "rotated": false
+        }
+      ]
+    },
+    {
+      "file": "plate_05_180mm.3mf",
+      "items": [
+        {
+          "name": "D1_roof_front_left",
+          "label": "D1_roof_front_left (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            5.0
+          ],
+          "size": [
+            146.0,
+            90.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "B3_wall_right",
+          "label": "B3_wall_right (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            100.0
+          ],
+          "size": [
+            143.60001,
+            60.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "R1_cap_front_left",
+          "label": "R1_cap_front_left (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            165.0
+          ],
+          "size": [
+            141.25,
+            5.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "J1_roof_joiner",
+          "label": "J1_roof_joiner (1)",
+          "copy": 1,
+          "xy": [
+            153.60001,
+            100.0
+          ],
+          "size": [
+            10.0,
+            30.0
+          ],
+          "rotated": true
+        },
+        {
+          "name": "F1_door_track_lower",
+          "label": "F1_door_track_lower (1)",
+          "copy": 1,
+          "xy": [
+            156.0,
+            5.0
+          ],
+          "size": [
+            1.7,
+            73.0
+          ],
+          "rotated": true
+        },
+        {
+          "name": "F2_door_track_upper",
+          "label": "F2_door_track_upper (1)",
+          "copy": 1,
+          "xy": [
+            162.7,
+            5.0
+          ],
+          "size": [
+            1.7,
+            73.0
+          ],
+          "rotated": true
+        },
+        {
+          "name": "K1_floor_key",
+          "label": "K1_floor_key (1)",
+          "copy": 1,
+          "xy": [
+            168.60001,
+            100.0
+          ],
+          "size": [
+            6.0,
+            12.0
+          ],
+          "rotated": true
+        },
+        {
+          "name": "K1_floor_key",
+          "label": "K1_floor_key (2)",
+          "copy": 2,
+          "xy": [
+            168.60001,
+            117.0
+          ],
+          "size": [
+            6.0,
+            12.0
+          ],
+          "rotated": true
+        },
+        {
+          "name": "K1_floor_key",
+          "label": "K1_floor_key (3)",
+          "copy": 3,
+          "xy": [
+            156.0,
+            83.0
+          ],
+          "size": [
+            6.0,
+            12.0
+          ],
+          "rotated": true
+        },
+        {
+          "name": "K1_floor_key",
+          "label": "K1_floor_key (4)",
+          "copy": 4,
+          "xy": [
+            167.0,
+            83.0
+          ],
+          "size": [
+            6.0,
+            12.0
+          ],
+          "rotated": true
+        },
+        {
+          "name": "K1_floor_key",
+          "label": "K1_floor_key (7)",
+          "copy": 7,
+          "xy": [
+            153.60001,
+            135.0
+          ],
+          "size": [
+            12.0,
+            6.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "K1_floor_key",
+          "label": "K1_floor_key (8)",
+          "copy": 8,
+          "xy": [
+            153.60001,
+            146.0
+          ],
+          "size": [
+            6.0,
+            12.0
+          ],
+          "rotated": true
+        },
+        {
+          "name": "K2_roof_key",
+          "label": "K2_roof_key (1)",
+          "copy": 1,
+          "xy": [
+            164.60001,
+            146.0
+          ],
+          "size": [
+            6.0,
+            12.0
+          ],
+          "rotated": true
+        }
+      ]
+    },
+    {
+      "file": "plate_06_180mm.3mf",
+      "items": [
+        {
+          "name": "D2_roof_front_right",
+          "label": "D2_roof_front_right (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            5.0
+          ],
+          "size": [
+            146.0,
+            90.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "B2_wall_left_rear",
+          "label": "B2_wall_left_rear (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            100.0
+          ],
+          "size": [
+            92.60001,
+            60.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "C3_corner_frame",
+          "label": "C3_corner_frame (1)",
+          "copy": 1,
+          "xy": [
+            102.60001,
+            100.0
+          ],
+          "size": [
+            30.0,
+            60.0
+          ],
+          "rotated": true
+        },
+        {
+          "name": "R2_cap_front_right",
+          "label": "R2_cap_front_right (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            165.0
+          ],
+          "size": [
+            141.25,
+            5.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "K2_roof_key",
+          "label": "K2_roof_key (8)",
+          "copy": 8,
+          "xy": [
+            156.0,
+            5.0
+          ],
+          "size": [
+            12.0,
+            6.0
+          ],
+          "rotated": false
+        }
+      ]
+    },
+    {
+      "file": "plate_07_180mm.3mf",
+      "items": [
+        {
+          "name": "D3_roof_rear_left",
+          "label": "D3_roof_rear_left (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            5.0
+          ],
+          "size": [
+            146.0,
+            90.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "B1_wall_left_front",
+          "label": "B1_wall_left_front (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            100.0
+          ],
+          "size": [
+            78.6,
+            60.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "R3_cap_rear_left",
+          "label": "R3_cap_rear_left (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            165.0
+          ],
+          "size": [
+            141.25,
+            5.0
+          ],
+          "rotated": false
+        }
+      ]
+    },
+    {
+      "file": "plate_08_180mm.3mf",
+      "items": [
+        {
+          "name": "D4_roof_rear_right",
+          "label": "D4_roof_rear_right (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            5.0
+          ],
+          "size": [
+            146.0,
+            90.0
+          ],
+          "rotated": false
+        },
+        {
+          "name": "R4_cap_rear_right",
+          "label": "R4_cap_rear_right (1)",
+          "copy": 1,
+          "xy": [
+            5.0,
+            100.0
+          ],
+          "size": [
+            141.25,
+            5.0
+          ],
+          "rotated": false
+        }
+      ]
+    }
+  ]
+}

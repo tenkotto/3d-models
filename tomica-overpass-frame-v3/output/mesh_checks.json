@@ -1,0 +1,276 @@
+{
+  "parts": {
+    "bridge_deck": {
+      "triangles": 396,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        191.0,
+        112.0,
+        22.0
+      ],
+      "size_mm": [
+        191.0,
+        112.0,
+        22.0
+      ],
+      "volume_mm3": 122296.8136,
+      "bed_contact_mm2": 17733.38,
+      "sha256": "c9873dc3bca74322dc21792d566d117313d4a9da3c5c1c1f03ed6fd7f84d8451"
+    },
+    "frame_2": {
+      "triangles": 132,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        34.0,
+        -23.75125,
+        0.0
+      ],
+      "max_mm": [
+        163.0,
+        0.0,
+        12.0
+      ],
+      "size_mm": [
+        129.0,
+        23.75125,
+        12.0
+      ],
+      "volume_mm3": 7104.6993,
+      "bed_contact_mm2": 808.89,
+      "sha256": "3d80ad8e0504fe724303b3ce828142e66cb0e226d1fada82dc4e2522297bdce3"
+    },
+    "frame_3": {
+      "triangles": 132,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        34.0,
+        -48.68303,
+        0.0
+      ],
+      "max_mm": [
+        163.0,
+        0.0,
+        12.0
+      ],
+      "size_mm": [
+        129.0,
+        48.68303,
+        12.0
+      ],
+      "volume_mm3": 11496.6689,
+      "bed_contact_mm2": 1357.88,
+      "sha256": "316a973b3ea73f1476b1de352c7654d4402de2e3af08450ce1050a20f0946f6c"
+    },
+    "frame_4": {
+      "triangles": 128,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        34.0,
+        -68.94305,
+        0.0
+      ],
+      "max_mm": [
+        163.0,
+        0.0,
+        12.0
+      ],
+      "size_mm": [
+        129.0,
+        68.94305,
+        12.0
+      ],
+      "volume_mm3": 15602.5227,
+      "bed_contact_mm2": 1871.11,
+      "sha256": "6f544872ca19e75699cd5dcdb202d639d81854692015045b2a9f186de33fb755"
+    },
+    "frame_5": {
+      "triangles": 160,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        34.0,
+        -77.30729,
+        0.0
+      ],
+      "max_mm": [
+        187.5,
+        0.0,
+        12.0
+      ],
+      "size_mm": [
+        153.5,
+        77.30729,
+        12.0
+      ],
+      "volume_mm3": 29650.9351,
+      "bed_contact_mm2": 3139.32,
+      "sha256": "56365595d2f983ae51fc1c237a74d41c5d8d958ec2b07b7f1058d1b9a569fc0b"
+    },
+    "panel_2": {
+      "triangles": 11090,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        -0.0,
+        0.0,
+        -0.0
+      ],
+      "max_mm": [
+        193.09494,
+        112.0,
+        20.51645
+      ],
+      "size_mm": [
+        193.09494,
+        112.0,
+        20.51645
+      ],
+      "volume_mm3": 84711.2921,
+      "bed_contact_mm2": 17813.72,
+      "sha256": "03948468ae861175de9c80f9cd1ca004f579354a6a95a31859e143adc67a46ee"
+    },
+    "panel_3": {
+      "triangles": 10932,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        193.74599,
+        112.0,
+        19.52106
+      ],
+      "size_mm": [
+        193.74599,
+        112.0,
+        19.52106
+      ],
+      "volume_mm3": 79599.744,
+      "bed_contact_mm2": 17881.87,
+      "sha256": "4c6d3c352dcf838bf176791ed8425efcc61b8595000e5185930236152cdc56dc"
+    },
+    "panel_4": {
+      "triangles": 11072,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        -0.0,
+        0.0,
+        -0.0
+      ],
+      "max_mm": [
+        192.89529,
+        112.0,
+        20.9608
+      ],
+      "size_mm": [
+        192.89529,
+        112.0,
+        20.9608
+      ],
+      "volume_mm3": 99047.9627,
+      "bed_contact_mm2": 17813.72,
+      "sha256": "4844f0205a396ac1fd1621af957f7f77757377917831b2327dfce4922c0ea082"
+    },
+    "panel_5": {
+      "triangles": 9418,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        -0.0,
+        0.0,
+        -0.0
+      ],
+      "max_mm": [
+        191.32739,
+        112.0,
+        22.35701
+      ],
+      "size_mm": [
+        191.32739,
+        112.0,
+        22.35701
+      ],
+      "volume_mm3": 115068.8054,
+      "bed_contact_mm2": 17687.82,
+      "sha256": "d596f167dbc19c9f8f74a869f8f5aa738a311c169a4e9c4b21be9bc1b67f48ca"
+    },
+    "ramp_1": {
+      "triangles": 9178,
+      "closed": true,
+      "consistent_winding": true,
+      "connected_shells": 1,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        191.0,
+        112.0,
+        24.9474
+      ],
+      "size_mm": [
+        191.0,
+        112.0,
+        24.9474
+      ],
+      "volume_mm3": 88046.1876,
+      "bed_contact_mm2": 16280.3,
+      "sha256": "f636f1fd6f9cb4490efe7fca68379dd2f9666c419f1ab58651bbc1d90ce813d7"
+    }
+  },
+  "upper_route_mm": [
+    1791.0,
+    112.00000000000003,
+    96.40000177524217
+  ],
+  "wheel_audit": {
+    "lane_1": {
+      "minimum_sampled_body_clearance_mm": 1.6768494330580452,
+      "rear_axle_x_mm": 38.0,
+      "interpolated_gap_samples": 0,
+      "max_sampled_grade_percent": 15.560182244133358
+    },
+    "lane_2": {
+      "minimum_sampled_body_clearance_mm": 1.6768494330580452,
+      "rear_axle_x_mm": 38.0,
+      "interpolated_gap_samples": 0,
+      "max_sampled_grade_percent": 15.560182244129805
+    },
+    "assumed_vehicle": {
+      "body_mm": [
+        70,
+        35
+      ],
+      "wheelbase_mm": 40,
+      "wheel_radius_mm": 5,
+      "track_mm": 24,
+      "body_clearance_mm": 2,
+      "overhang_mm": 15
+    },
+    "limits": "0.2 mm mesh profiles, 1 mm poses, ideal rigid car. Short connector voids interpolated as an upper surface only; physical tire contact/strength not validated. Descent geometry is symmetric."
+  },
+  "underpass_mm": 72
+}

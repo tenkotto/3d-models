@@ -1,0 +1,14 @@
+[rolling_road.3mf]
+size_x = 191.000000
+size_y = 112.000000
+size_z = 4.299740
+min_x = -95.500000
+min_y = -56.000000
+min_z = -2.149870
+max_x = 95.500000
+max_y = 56.000000
+max_z = 2.149870
+number_of_facets = 6216
+manifold = yes
+number_of_parts =  1
+volume = 51514.496094

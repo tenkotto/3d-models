@@ -1,0 +1,37 @@
+ramp_1 [191.0, 112.0, 24.9474] closed / single shell / Z=0
+ramp_3 [191.0, 112.0, 69.3616] closed / single shell / Z=0
+ramp_2 [191.0, 112.0, 44.8443] closed / single shell / Z=0
+bridge_deck [191.0, 112.0, 22.0] closed / single shell / Z=0
+fit_male [40.0, 40.0, 6.0] closed / single shell / Z=0
+fit_female [40.0, 40.0, 6.0] closed / single shell / Z=0
+ramp_4 [191.0, 112.0, 89.4838] closed / single shell / Z=0
+ramp_5_abutment [191.0, 112.0, 96.4] closed / single shell / Z=0
+overview.png
+bridge_detail.png
+assembly_exploded.png
+{
+  "lane_1": {
+    "minimum_sampled_body_clearance_mm": 1.6768494330580452,
+    "rear_axle_x_mm": 38.0,
+    "interpolated_gap_samples": 0,
+    "max_sampled_grade_percent": 15.56015014649148
+  },
+  "lane_2": {
+    "minimum_sampled_body_clearance_mm": 1.6768494330580452,
+    "rear_axle_x_mm": 38.0,
+    "interpolated_gap_samples": 0,
+    "max_sampled_grade_percent": 15.56015014649148
+  },
+  "assumed_vehicle": {
+    "body_mm": [
+      70,
+      35
+    ],
+    "wheelbase_mm": 40,
+    "wheel_radius_mm": 5,
+    "track_mm": 24,
+    "body_clearance_mm": 2,
+    "overhang_mm": 15
+  },
+  "limits": "0.2 mm mesh profiles, 1 mm poses, ideal rigid car. Short connector voids interpolated as an upper surface only; physical tire contact/strength not validated. Descent geometry is symmetric."
+}

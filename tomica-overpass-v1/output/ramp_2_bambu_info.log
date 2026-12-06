@@ -1,0 +1,14 @@
+[ramp_2.3mf]
+size_x = 191.000000
+size_y = 112.000000
+size_z = 44.844299
+min_x = -95.500000
+min_y = -56.000000
+min_z = -22.422150
+max_x = 95.500000
+max_y = 56.000000
+max_z = 22.422150
+number_of_facets = 10740
+manifold = yes
+number_of_parts =  1
+volume = 343891.406250

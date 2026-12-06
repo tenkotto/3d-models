@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+  <style>text{font-family:Arial,sans-serif;fill:#222}.roof{fill:none;stroke:#111;stroke-width:.25}.locator{fill:#d9d5c9;stroke:#494443;stroke-width:.2}</style>
+  <text x="8" y="8" font-size="4.5">ROOF UNDERSIDE LOCATOR GUIDE / 屋根裏位置決め — PRINT 100%</text>
+  <rect class="roof" x="2.5" y="15" width="292" height="180"/>
+  <rect class="locator" x="7.25" y="19.75" width="141.25" height="5"/><text x="72" y="23.4" font-size="3">R1 FRONT LEFT</text>
+  <rect class="locator" x="148.5" y="19.75" width="141.25" height="5"/><text x="213" y="23.4" font-size="3">R2 FRONT RIGHT</text>
+  <rect class="locator" x="7.25" y="185.25" width="141.25" height="5"/><text x="72" y="188.9" font-size="3">R3 REAR LEFT</text>
+  <rect class="locator" x="148.5" y="185.25" width="141.25" height="5"/><text x="213" y="188.9" font-size="3">R4 REAR RIGHT</text>
+  <rect class="locator" x="7.25" y="24.75" width="5" height="80.25"/><text x="9.75" y="66" font-size="3" transform="rotate(90 9.75 66)">R5 LEFT FRONT</text>
+  <rect class="locator" x="7.25" y="105" width="5" height="80.25"/><text x="9.75" y="145" font-size="3" transform="rotate(90 9.75 145)">R6 LEFT REAR</text>
+  <rect class="locator" x="284.75" y="24.75" width="5" height="80.25"/><text x="287.25" y="66" font-size="3" transform="rotate(90 287.25 66)">R7 RIGHT FRONT</text>
+  <rect class="locator" x="284.75" y="105" width="5" height="80.25"/><text x="287.25" y="145" font-size="3" transform="rotate(90 287.25 145)">R8 RIGHT REAR</text>
+  <line class="roof" x1="120" y1="202" x2="170" y2="202"/><line class="roof" x1="120" y1="200" x2="120" y2="204"/><line class="roof" x1="170" y1="200" x2="170" y2="204"/>
+  <text x="132" y="208" font-size="3">50 mm calibration</text>
+  <text x="132" y="13" font-size="3">FRONT / 店舗正面</text>
+</svg>

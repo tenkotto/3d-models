@@ -1,0 +1,270 @@
+{
+  "README.md": {
+    "bytes": 7584,
+    "sha256": "aef319f8eaddb85b03ae76d6470b829a20afce2c6187307107cfd62a6a4c5e0f"
+  },
+  "REFERENCES.md": {
+    "bytes": 7784,
+    "sha256": "2b18bc21e7f7274c2eee6a5c68ef49a9bdbcdbb3f9db5483c564df3c66cbd2d7"
+  },
+  "build.py": {
+    "bytes": 12796,
+    "sha256": "9ea408bb8eedf1287c255588d793de305ecd185531f77c3ce56525b6c699922a"
+  },
+  "kit.scad": {
+    "bytes": 5650,
+    "sha256": "4cdb56042f0f36cfe2460a8c896f2a6d796f6ab2cc3beb9da4005fca4e1e0424"
+  },
+  "labels.scad": {
+    "bytes": 582,
+    "sha256": "6a8041214fb2d82d70d573324d578df96c5b5be37dc6a08dbaba26ce510c7ab4"
+  },
+  "optional/foot_loose.stl": {
+    "bytes": 133884,
+    "sha256": "f7d4b311228ab8a2eedf72268682048babe127135227a699120cb316e01bac1c"
+  },
+  "optional/foot_tight.stl": {
+    "bytes": 133884,
+    "sha256": "7af5f0140f684ff48a2b32504c10e4088cdd239dd614a271041f1a192cf5939a"
+  },
+  "optional/sign_blank.stl": {
+    "bytes": 9484,
+    "sha256": "1f22b454e6147111a7a32237238a8be28fa1652096288e5dd8a9456f716be025"
+  },
+  "optional/test_stem.stl": {
+    "bytes": 9684,
+    "sha256": "fc2ab6130b6c05beeded2710067f06db2469371dc101591e3a71e4515442be14"
+  },
+  "output/00_fit_trial_import.log": {
+    "bytes": 1558,
+    "sha256": "bd297814d3105bd8171b396a44fb8dc254f79ab83948f44c4a8ddf0d388d3496"
+  },
+  "output/01_cones_feet_import.log": {
+    "bytes": 3116,
+    "sha256": "0c9c96acb8337a81b79e79ca8d49236bc3bcfdc75db44bcd487a7e510a6d6f1b"
+  },
+  "output/02_signs_signals_import.log": {
+    "bytes": 1064,
+    "sha256": "50066188fe2b094cb0f3cef36f5219ecf5bdf321bdddb833001474772a19fd78"
+  },
+  "output/03_barriers_support_required_import.log": {
+    "bytes": 1104,
+    "sha256": "652ae2a48f4a8e928644071e1a7b658632050643288e98b8860a17282d50e11a"
+  },
+  "output/04_equipment_import.log": {
+    "bytes": 1035,
+    "sha256": "f9f8e56b65457cf0342ab249b46f44623ca9bac594a515cc6197a954e7743907"
+  },
+  "output/05_storage_optional_import.log": {
+    "bytes": 277,
+    "sha256": "883e4e613a2f79108d5f0c00187fb410843731825769e0a4f95810c6ef9bf2d8"
+  },
+  "output/arrow_left_export.log": {
+    "bytes": 286,
+    "sha256": "40ea4ce087429b3a6f3bfc1f7837066e0dfaa650c99a499a0f717e5b48866525"
+  },
+  "output/arrow_right_export.log": {
+    "bytes": 286,
+    "sha256": "179f446c3996cc654e09f0dc782081a7590435bbb07fc9af4dd1f154e293c373"
+  },
+  "output/assembly_VIEW_ONLY.3mf": {
+    "bytes": 326626,
+    "sha256": "5e6b2a14afed461621cfcdc08c5c691ab7bb772fb13e173c9d6d589bb57516be"
+  },
+  "output/barrier_export.log": {
+    "bytes": 290,
+    "sha256": "92e44f1f8e07544308a5fe55ca913b3f5250a9a7b25edb5397be68ada7a8da9e"
+  },
+  "output/barrier_text_outline.svg": {
+    "bytes": 12767,
+    "sha256": "002c1957ac6328ac18b9bab0c272eea698cdfc1bc558f71105d5b99abae3f2fb"
+  },
+  "output/closed_red_outline.svg": {
+    "bytes": 11626,
+    "sha256": "bca38c15308c1730b2bd0e60518709e427980dd5824a0af03c44e115e8851ba0"
+  },
+  "output/cone_export.log": {
+    "bytes": 286,
+    "sha256": "5a325497fb7c7ce4ad333805c50ee1287c84d5969ee13fb793ad064bc0bdd786"
+  },
+  "output/decals_100percent.svg": {
+    "bytes": 97040,
+    "sha256": "fa6b72a2205513fed65b0863280517bd78f9cbb2d262a3e6850dc61f97289502"
+  },
+  "output/decals_100percent.svg.png": {
+    "bytes": 135967,
+    "sha256": "1035458e68af8c5fbda1037f16e9f9669d3889817c03e096f6748c22759bc57b"
+  },
+  "output/foot_export.log": {
+    "bytes": 289,
+    "sha256": "383acad7892a715a85daffdebdc41ed8393728d22cd6d39f577c37c4cb2e808d"
+  },
+  "output/foot_loose_export.log": {
+    "bytes": 289,
+    "sha256": "167886a678f4bee17f4acd2a57dac7cb2e6d630a38f8c42d70511bd6fdff2586"
+  },
+  "output/foot_tight_export.log": {
+    "bytes": 289,
+    "sha256": "6cf96df4ea27e11fa2c6491c461a17ce661911637411a96efabfaafd28283a42"
+  },
+  "output/generator_export.log": {
+    "bytes": 289,
+    "sha256": "72fcefe5338824ed6c283550d157ad6e4f9919362e997eaec230acb8dd7c75e3"
+  },
+  "output/import_validation.json": {
+    "bytes": 818,
+    "sha256": "eaf8d91a2eb2e776369b61b50adf73345b7917888040d2b295ba26442ff1016f"
+  },
+  "output/japanese_detail.png": {
+    "bytes": 224925,
+    "sha256": "50fc1f4b088a820c2a694be65c5f4497e66f239013111da7af57934e33c8c80e"
+  },
+  "output/kit_preview.png": {
+    "bytes": 288111,
+    "sha256": "ff0416dee2e2b983227abe5b997401d4d5cc9fb1693e840f965f7a50db3dfc0d"
+  },
+  "output/print_layout.png": {
+    "bytes": 92690,
+    "sha256": "3d86c7d764b69be6da593fc1dae9dc3f8536b039bd5d46dc5077ef3e4c6a0f82"
+  },
+  "output/road_plate_export.log": {
+    "bytes": 289,
+    "sha256": "ec47e3f9ced7c19fdee97e3217d6c6a809f2d875dc8b57eb078df082ddf5a69c"
+  },
+  "output/sign_blank_export.log": {
+    "bytes": 236,
+    "sha256": "5104ddc2be5eb10f5d7f807b10d1a2409aa1f57d3353548f2db6daf3ad2b1e80"
+  },
+  "output/sign_closed_export.log": {
+    "bytes": 289,
+    "sha256": "9e4cd7a95d4170c8c38f7ed4d03acd12b001e68fa040f95eb5b5756021cfff9d"
+  },
+  "output/sign_work_export.log": {
+    "bytes": 289,
+    "sha256": "c929ea09b4121681d2c7f14491458f9b59fe387ffb8ad17c08eca47b44a4d968"
+  },
+  "output/signal_go_export.log": {
+    "bytes": 289,
+    "sha256": "3e10819f413c228fefef52cd3370eb1a4ddf2889c39f109f2c376f7fadb6df24"
+  },
+  "output/signal_stop_export.log": {
+    "bytes": 289,
+    "sha256": "8533faaf11b38868e0dc9e0d7c803de40f99ba86d664d4a7f3ff1063e785c058"
+  },
+  "output/storage_VIEW_ONLY.3mf": {
+    "bytes": 327476,
+    "sha256": "a64038a97236607566404b7c430f2729ec8d71025cf894029f85675a9b903de6"
+  },
+  "output/storage_preview.png": {
+    "bytes": 128507,
+    "sha256": "8527aed9dfafe0df8346ed4c8f36df9d93a049fea2a5474d0ac1a78ffcd1d566"
+  },
+  "output/storage_tray_export.log": {
+    "bytes": 359,
+    "sha256": "fad67016d7a59ee2f3d5e356cc37fa38287c0d568d884e59bb37b4730df69ce2"
+  },
+  "output/test_stem_export.log": {
+    "bytes": 287,
+    "sha256": "2c8f05bee6c11bd3d1965521c3b3dd9856c366e2d49ec97b742a20f4e7017585"
+  },
+  "output/validation.json": {
+    "bytes": 10979,
+    "sha256": "02e600601e5483543f2399db0727915c62171cd0855915e38e3eb329ac2f7181"
+  },
+  "output/work_black_outline.svg": {
+    "bytes": 2654,
+    "sha256": "bb3deb20d2e47bcf96a51494ef895a833efef69a933f34f2c0fe53d15e05c05a"
+  },
+  "output/work_red_outline.svg": {
+    "bytes": 7633,
+    "sha256": "58a192f4e52e15f79bd921f0f8a93a8d1708b235b0798f4275c536b033c07807"
+  },
+  "parts/arrow_left.stl": {
+    "bytes": 3084,
+    "sha256": "9e1c436fc6256adecd92075690e446e0e75e795ff162fdf70197a7d6502f6fd3"
+  },
+  "parts/arrow_right.stl": {
+    "bytes": 3084,
+    "sha256": "e783609429ab56e9d4026d08eda77901059bf045a10f05a9219353d2238ed7eb"
+  },
+  "parts/barrier.stl": {
+    "bytes": 150784,
+    "sha256": "470f7a7a786a562eeb720ff89802c56c7119009808e11858eaeb993b2936af30"
+  },
+  "parts/cone.stl": {
+    "bytes": 16684,
+    "sha256": "3cf30e85db53c0b98912211e115d1598c3237cf8898bdc79b71972ea7a0904b5"
+  },
+  "parts/foot.stl": {
+    "bytes": 133884,
+    "sha256": "eb37027bf7ec4291b46033ca919e77638c14bbf46562880ec195e984e4b4a32a"
+  },
+  "parts/generator.stl": {
+    "bytes": 27284,
+    "sha256": "c3736c34eeaf9f489367bb287618d15ba994fb97b50eef8fc1da262ea84f7eef"
+  },
+  "parts/road_plate.stl": {
+    "bytes": 29484,
+    "sha256": "c273ded45cf6c345637e88fd56a2db51f9fed366e5ef55ea90fc3ddc2df03a90"
+  },
+  "parts/sign_closed.stl": {
+    "bytes": 130284,
+    "sha256": "b9d514a6d8311dcbf2e980e3e75db28cd27d493ef80cd1a9a98629147f5ea462"
+  },
+  "parts/sign_work.stl": {
+    "bytes": 112984,
+    "sha256": "83ebcb564503f27c83050f2f5e68212c6df0db4d0f1bd15d232e4400253f9d70"
+  },
+  "parts/signal_go.stl": {
+    "bytes": 63684,
+    "sha256": "85362b506f947318071c17364fabc74e3dd6304846efa7d5e1010fc7edba5fa2"
+  },
+  "parts/signal_stop.stl": {
+    "bytes": 63684,
+    "sha256": "85362b506f947318071c17364fabc74e3dd6304846efa7d5e1010fc7edba5fa2"
+  },
+  "parts/storage_tray.stl": {
+    "bytes": 23084,
+    "sha256": "0283d7626771b0a7181b7d53eb8275f166c1307681a7b98891b096bd8581e1cc"
+  },
+  "plates/00_fit_trial.3mf": {
+    "bytes": 102458,
+    "sha256": "36520c028fe26de270a9df5cd769b04cd387f38d0b91f1f756c504ec770a7df4"
+  },
+  "plates/01_cones_feet.3mf": {
+    "bytes": 112162,
+    "sha256": "e867fafd2461fd8dc4743c4537f3d29eb3c13246e4b3098dd1c1c55c2affae9f"
+  },
+  "plates/02_signs_signals.3mf": {
+    "bytes": 71193,
+    "sha256": "a7874aa732b120a3952bbc952771148cee359436cf5896139b493b3d732be30d"
+  },
+  "plates/03_barriers_support_required.3mf": {
+    "bytes": 127209,
+    "sha256": "34c32108595f9e4d83acfae58b8b7b2512f8703b3cc635a3ee87cc6035ae6910"
+  },
+  "plates/04_equipment.3mf": {
+    "bytes": 12023,
+    "sha256": "183bde219927201dcfcf691ff191ed97adb9e40b45f48023defb96940476460d"
+  },
+  "plates/05_storage_optional.3mf": {
+    "bytes": 5213,
+    "sha256": "626acbad01c397a44f1f882234ef3635574e199c7eff263af038961ee6727a51"
+  },
+  "tools/make_labels.py": {
+    "bytes": 2667,
+    "sha256": "19367bad9a120d47dacd8a21bb9417cebbd0f17fba9c98555b76d4180bbf7850"
+  },
+  "tools/mesh_check.py": {
+    "bytes": 2305,
+    "sha256": "a51bc2abd6b01cbb9088c70f3f0f5ec93d712587904be02fdbf76f7de17c0c78"
+  },
+  "tools/release.py": {
+    "bytes": 3126,
+    "sha256": "d9a485825fd8d5c35f87eb5c8b292c0940b9ff7d683110b5acd364389b8d73e2"
+  },
+  "tools/render_mesh.py": {
+    "bytes": 6105,
+    "sha256": "d4409d798c3d38bf4c4bee1f196e028f393310af5a5be6c5ba61037414999c68"
+  }
+}

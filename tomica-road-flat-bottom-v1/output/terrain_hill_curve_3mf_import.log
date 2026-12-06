@@ -1,0 +1,14 @@
+[hill_curve.3mf]
+size_x = 151.500000
+size_y = 151.500000
+size_z = 4.300000
+min_x = -75.750000
+min_y = -75.750000
+min_z = -2.150000
+max_x = 75.750000
+max_y = 75.750000
+max_z = 2.150000
+number_of_facets = 7766
+manifold = yes
+number_of_parts =  1
+volume = 40604.820312

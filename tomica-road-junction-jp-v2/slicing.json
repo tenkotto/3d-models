@@ -1,0 +1,65 @@
+{
+  "profile": "Bambu Studio, A1 0.4 mm, Generic PLA, 0.20 mm layers, 10% gyroid, 3 walls, support/brim off",
+  "results": {
+    "approach": {
+      "sha256": "42119cdfdbaf64272c3bf4588192acf3f41d67ce1984d84533031569ff43a1de",
+      "g": 30.100040435791016,
+      "warning": "",
+      "bbox_mm": {
+        "depth": 136.0,
+        "height": 4.400000095367432,
+        "width": 117.5,
+        "x": 69.24999237060547,
+        "y": 60.0,
+        "z": 0.0
+      },
+      "support": false,
+      "hours": 1.0535463460286458
+    },
+    "centre": {
+      "sha256": "018c5edf6e5047545b179679715b4400d3d931290c86d0f7db3fd83d010a6733",
+      "g": 39.35664749145508,
+      "warning": "",
+      "bbox_mm": {
+        "depth": 136.0,
+        "height": 4.0,
+        "width": 136.0,
+        "x": 59.9999885559082,
+        "y": 60.0,
+        "z": 0.0
+      },
+      "support": false,
+      "hours": 1.1434785970052084
+    },
+    "compact_cross": {
+      "sha256": "99d8a05c11fa4a61aad3e52e39aeae2305c08c277e5297505ae6588a21d65109",
+      "g": 58.14609909057617,
+      "warning": "",
+      "bbox_mm": {
+        "depth": 218.4932098388672,
+        "height": 4.0,
+        "width": 218.4932098388672,
+        "x": 18.75339126586914,
+        "y": 18.75339126586914,
+        "z": 0.0
+      },
+      "support": false,
+      "hours": 1.6357157389322916
+    },
+    "straight_crosswalk": {
+      "sha256": "836dbfa299762803944bb0a6e72ca0f58f021191726a037327c4e627c18df25b",
+      "g": 48.76698303222656,
+      "warning": "",
+      "bbox_mm": {
+        "depth": 136.0,
+        "height": 4.400000095367432,
+        "width": 191.0,
+        "x": 32.4999885559082,
+        "y": 60.0,
+        "z": 0.0
+      },
+      "support": false,
+      "hours": 1.52377685546875
+    }
+  }
+}

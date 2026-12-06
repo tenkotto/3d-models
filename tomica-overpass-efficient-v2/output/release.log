@@ -1,0 +1,150 @@
+{
+  "original_entry_max_sampled_surface_deviation_mm": 1.8301054425595456e-05,
+  "intersections": {
+    "joint_1_2": {
+      "overlap_volume_mm3": 0.0,
+      "tolerance_mm3": 0.01,
+      "mode": "joint",
+      "joint": 0
+    },
+    "joint_2_3": {
+      "overlap_volume_mm3": 2.4253192047278085e-12,
+      "tolerance_mm3": 0.01,
+      "mode": "joint",
+      "joint": 1
+    },
+    "joint_3_4": {
+      "overlap_volume_mm3": 4.850638409455617e-12,
+      "tolerance_mm3": 0.01,
+      "mode": "joint",
+      "joint": 2
+    },
+    "joint_4_5": {
+      "overlap_volume_mm3": 1.9402553637822468e-11,
+      "tolerance_mm3": 0.01,
+      "mode": "joint",
+      "joint": 3
+    },
+    "foot_original": {
+      "overlap_volume_mm3": 0.0,
+      "tolerance_mm3": 0.01,
+      "mode": "foot"
+    },
+    "underpass_clear_volume": {
+      "overlap_volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "mode": "underpass"
+    },
+    "fit_coupon": {
+      "overlap_volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "mode": "coupon"
+    },
+    "deck_lift_0.001": {
+      "overlap_volume_mm3": 0.0,
+      "tolerance_mm3": 0.01,
+      "mode": "lift",
+      "lift": 0.001
+    },
+    "deck_lift_0.5": {
+      "overlap_volume_mm3": 0.0,
+      "tolerance_mm3": 0.01,
+      "mode": "lift",
+      "lift": 0.5
+    },
+    "deck_lift_1.9": {
+      "overlap_volume_mm3": 0.0,
+      "tolerance_mm3": 0.01,
+      "mode": "lift",
+      "lift": 1.9
+    },
+    "deck_lift_2.2": {
+      "overlap_volume_mm3": 0.0,
+      "tolerance_mm3": 0.01,
+      "mode": "lift",
+      "lift": 2.2
+    },
+    "deck_lift_10": {
+      "overlap_volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "mode": "lift",
+      "lift": 10
+    },
+    "deck_lift_55": {
+      "overlap_volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "mode": "lift",
+      "lift": 55
+    }
+  },
+  "bearing_pads": [
+    {
+      "centre_xy_mm": [
+        806,
+        6
+      ],
+      "sampled_seating_gaps_mm": [
+        -1.5258789005656581e-06,
+        -1.5258789005656581e-06,
+        -1.5258789005656581e-06,
+        -1.5258789005656581e-06
+      ]
+    },
+    {
+      "centre_xy_mm": [
+        806,
+        106
+      ],
+      "sampled_seating_gaps_mm": [
+        -1.5258789005656581e-06,
+        -1.5258789005656581e-06,
+        -1.5258789005656581e-06,
+        -1.5258789005656581e-06
+      ]
+    },
+    {
+      "centre_xy_mm": [
+        954,
+        6
+      ],
+      "sampled_seating_gaps_mm": [
+        -1.5258789005656581e-06,
+        -1.5258789005656581e-06,
+        -1.5258789005656581e-06,
+        -1.5258789147765128e-06
+      ]
+    },
+    {
+      "centre_xy_mm": [
+        954,
+        106
+      ],
+      "sampled_seating_gaps_mm": [
+        -1.5258789005656581e-06,
+        -1.5258789005656581e-06,
+        -1.5258789005656581e-06,
+        -1.5258789005656581e-06
+      ]
+    }
+  ],
+  "nominal_bearing_area_excluding_pockets_mm2": 454.56,
+  "nominal_peg_side_clearance_mm": 0.3,
+  "nominal_peg_headroom_mm": 0.3,
+  "lower_passage_measured_by_empty_volume_mm": [
+    128.998,
+    71.599
+  ],
+  "nominal_support_opening_mm": 136,
+  "physical_tests": "Not performed; geometry and sampled motion only.",
+  "same_triangle_geometry_as_v1": {
+    "ramp_1": true,
+    "ramp_2": true,
+    "ramp_3": true,
+    "ramp_4": true,
+    "ramp_5_abutment": true,
+    "bridge_deck": true
+  },
+  "slicer_estimate_total_grams": 1649.1449813842773,
+  "slicer_saved_percent": 17.31936238417723
+}
+./tomica-overpass-efficient-v2/tomica-overpass-efficient-v2.zip

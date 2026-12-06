@@ -1,0 +1,56 @@
+[03_barriers_support_required.3mf]
+size_x = 19.000000
+size_y = 8.000000
+size_z = 13.000000
+min_x = -9.500000
+min_y = -4.000000
+min_z = -6.500000
+max_x = 9.500000
+max_y = 4.000000
+max_z = 6.500000
+number_of_facets = 3014
+manifold = yes
+number_of_parts =  1
+volume = 257.484253
+[03_barriers_support_required.3mf]
+size_x = 19.000000
+size_y = 8.000000
+size_z = 13.000000
+min_x = -9.500000
+min_y = -4.000000
+min_z = -6.500000
+max_x = 9.500000
+max_y = 4.000000
+max_z = 6.500000
+number_of_facets = 3014
+manifold = yes
+number_of_parts =  1
+volume = 257.484070
+[03_barriers_support_required.3mf]
+size_x = 19.000000
+size_y = 8.000000
+size_z = 13.000000
+min_x = -9.500000
+min_y = -4.000000
+min_z = -6.500000
+max_x = 9.500000
+max_y = 4.000000
+max_z = 6.500000
+number_of_facets = 3014
+manifold = yes
+number_of_parts =  1
+volume = 257.484100
+[03_barriers_support_required.3mf]
+size_x = 19.000000
+size_y = 8.000000
+size_z = 13.000000
+min_x = -9.500000
+min_y = -4.000000
+min_z = -6.500000
+max_x = 9.500000
+max_y = 4.000000
+max_z = 6.500000
+number_of_facets = 3014
+manifold = yes
+number_of_parts =  1
+volume = 257.484344

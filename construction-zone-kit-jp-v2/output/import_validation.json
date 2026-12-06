@@ -1,0 +1,36 @@
+{
+  "application": "Bambu Studio --info",
+  "scope": "geometry import only; not toolpaths",
+  "plates": {
+    "00_fit_trial.3mf": {
+      "import_exit_code": 0,
+      "manifold_objects": 6,
+      "sliced": false
+    },
+    "01_cones_feet.3mf": {
+      "import_exit_code": 0,
+      "manifold_objects": 12,
+      "sliced": false
+    },
+    "02_signs_signals.3mf": {
+      "import_exit_code": 0,
+      "manifold_objects": 4,
+      "sliced": false
+    },
+    "03_barriers_support_required.3mf": {
+      "import_exit_code": 0,
+      "manifold_objects": 4,
+      "sliced": false
+    },
+    "04_equipment.3mf": {
+      "import_exit_code": 0,
+      "manifold_objects": 4,
+      "sliced": false
+    },
+    "05_storage_optional.3mf": {
+      "import_exit_code": 0,
+      "manifold_objects": 1,
+      "sliced": false
+    }
+  }
+}

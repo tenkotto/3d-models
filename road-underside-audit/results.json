@@ -1,0 +1,338 @@
+{
+  "method": "Lowest downward surface raster, 0.5 mm grid. Exact horizontal face heights also reported. Grid can miss sub-grid features; not a physical or slicer-support guarantee.",
+  "parts": [
+    {
+      "file": "tomica-overpass-efficient-v2/parts/bridge_deck.stl",
+      "sha256": "c9873dc3bca74322dc21792d566d117313d4a9da3c5c1c1f03ed6fd7f84d8451",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        22.0
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 146.0,
+      "sampled_bed_xy_area_mm2": 17709.0,
+      "lowest_surface_above_bed_mm": [
+        2.3,
+        5.9
+      ],
+      "horizontal_downward_face_heights_mm": [
+        2.3,
+        5.9
+      ],
+      "flat_at_sampled_points": false
+    },
+    {
+      "file": "tomica-overpass-efficient-v2/parts/ramp_1.stl",
+      "sha256": "f636f1fd6f9cb4490efe7fca68379dd2f9666c419f1ab58651bbc1d90ce813d7",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        24.947399139404297
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 1584.5,
+      "sampled_bed_xy_area_mm2": 16278.5,
+      "lowest_surface_above_bed_mm": [
+        1.2
+      ],
+      "horizontal_downward_face_heights_mm": [
+        1.2
+      ],
+      "flat_at_sampled_points": false
+    },
+    {
+      "file": "tomica-overpass-efficient-v2/parts/ramp_2.stl",
+      "sha256": "6066cf98c9ec595f5aff834847aaa024fd4f3725475af373d3fbddd386c5ebd8",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        44.84429931640625
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17849.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    },
+    {
+      "file": "tomica-overpass-efficient-v2/parts/ramp_3.stl",
+      "sha256": "dcbc61f47cf88538fa9aeabdc5ab31f6e919f741261802d4aa17e4cf18e36c9d",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        69.36160278320312
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17849.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    },
+    {
+      "file": "tomica-overpass-efficient-v2/parts/ramp_4.stl",
+      "sha256": "58098c0a7cf1792990ddf280c9c7a571d3440f35945e2d8afc37cdcbf36de6fb",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        89.48380279541016
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 17849.0,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    },
+    {
+      "file": "tomica-overpass-efficient-v2/parts/ramp_5_abutment.stl",
+      "sha256": "0b1073c04d79bfec29b50530273dfbccbb23af007b80ce69efc090e52e9d2c43",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        96.4000015258789
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 0.0,
+      "sampled_bed_xy_area_mm2": 18140.5,
+      "lowest_surface_above_bed_mm": [],
+      "horizontal_downward_face_heights_mm": [],
+      "flat_at_sampled_points": true
+    },
+    {
+      "file": "tomica-road-flow-v1/parts/bend_left_15.stl",
+      "sha256": "bac57a7c549ae8481bcf9d67442ddbe4e5c38db1369155269a63fa199d414303",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        199.10470581054688,
+        130.8616943359375,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 3175.5,
+      "sampled_bed_xy_area_mm2": 14707.0,
+      "lowest_surface_above_bed_mm": [
+        1.2
+      ],
+      "horizontal_downward_face_heights_mm": [
+        1.2,
+        2.8
+      ],
+      "flat_at_sampled_points": false
+    },
+    {
+      "file": "tomica-road-flow-v1/parts/bend_right_15.stl",
+      "sha256": "2be848c188aeeb64cbcc75ec3335a20192d5b066c6b0113435aec79a0d758281",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        187.7563018798828,
+        130.8616943359375,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 3177.0,
+      "sampled_bed_xy_area_mm2": 14705.5,
+      "lowest_surface_above_bed_mm": [
+        1.2
+      ],
+      "horizontal_downward_face_heights_mm": [
+        1.2,
+        2.8
+      ],
+      "flat_at_sampled_points": false
+    },
+    {
+      "file": "tomica-road-terrain-v1/parts/gentle_hill.stl",
+      "sha256": "8031891a17623cac209d1f7224c625b53b7a2680d06446847b982d905a848bf5",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        6.799999237060547
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 1561.0,
+      "sampled_bed_xy_area_mm2": 16340.0,
+      "lowest_surface_above_bed_mm": [
+        1.2
+      ],
+      "horizontal_downward_face_heights_mm": [
+        1.2
+      ],
+      "flat_at_sampled_points": false
+    },
+    {
+      "file": "tomica-road-terrain-v1/parts/hill_curve.stl",
+      "sha256": "8b6681b31a9c69967bd38f5ff4f346cf523ab53f6e93b7e4658d2d7b7ac21ee6",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        151.5,
+        151.5,
+        4.299999237060547
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 2558.75,
+      "sampled_bed_xy_area_mm2": 11554.5,
+      "lowest_surface_above_bed_mm": [
+        1.2
+      ],
+      "horizontal_downward_face_heights_mm": [
+        1.2,
+        2.4
+      ],
+      "flat_at_sampled_points": false
+    },
+    {
+      "file": "tomica-road-terrain-v1/parts/rolling_road.stl",
+      "sha256": "72929d9e0a8a65c76dcdf33aafdb1d37ef87155ffb38487c57ee5d85cee00d30",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        4.299737930297852
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 1561.0,
+      "sampled_bed_xy_area_mm2": 16340.0,
+      "lowest_surface_above_bed_mm": [
+        1.2
+      ],
+      "horizontal_downward_face_heights_mm": [
+        1.2
+      ],
+      "flat_at_sampled_points": false
+    },
+    {
+      "file": "tomica-road-kit-v5/cross.stl",
+      "sha256": "bce43ad7e9aefdb7fc8502c5a704379dd7a83b47e759ddb3a26cd74763542e1b",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        191.0,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 19130.0,
+      "sampled_bed_xy_area_mm2": 6384.0,
+      "lowest_surface_above_bed_mm": [
+        1.2
+      ],
+      "horizontal_downward_face_heights_mm": [
+        1.2
+      ],
+      "flat_at_sampled_points": false
+    },
+    {
+      "file": "tomica-road-kit-v5/cross_crosswalk.stl",
+      "sha256": "56d2bfcfebfbe11529bceb0ab2bc187e778d921252718ab844fbd3f897295eab",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        191.0,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 19472.0,
+      "sampled_bed_xy_area_mm2": 6384.0,
+      "lowest_surface_above_bed_mm": [
+        1.2,
+        2.38
+      ],
+      "horizontal_downward_face_heights_mm": [
+        1.2,
+        2.38
+      ],
+      "flat_at_sampled_points": false
+    },
+    {
+      "file": "tomica-road-kit-v5/curve.stl",
+      "sha256": "e87da8162a50e26a90a848bc7312226934156057afd3e570b7b7fc8d652155bc",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        151.5,
+        151.5,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 10785.0,
+      "sampled_bed_xy_area_mm2": 3228.5,
+      "lowest_surface_above_bed_mm": [
+        1.2
+      ],
+      "horizontal_downward_face_heights_mm": [
+        1.2,
+        2.4
+      ],
+      "flat_at_sampled_points": false
+    },
+    {
+      "file": "tomica-road-kit-v5/straight.stl",
+      "sha256": "75f1331bd7e4dc2e5829ca90b838d62c44ce894daa6a7c7076a9ad637820b719",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 13879.0,
+      "sampled_bed_xy_area_mm2": 3998.0,
+      "lowest_surface_above_bed_mm": [
+        1.2
+      ],
+      "horizontal_downward_face_heights_mm": [
+        1.2
+      ],
+      "flat_at_sampled_points": false
+    },
+    {
+      "file": "tomica-road-kit-v5/straight_crosswalk.stl",
+      "sha256": "3040250ad5161ee021fedd8cca61df56cc1b71d495433c69133dce81175cc767",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        191.0,
+        112.0,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 13879.0,
+      "sampled_bed_xy_area_mm2": 3998.0,
+      "lowest_surface_above_bed_mm": [
+        1.2
+      ],
+      "horizontal_downward_face_heights_mm": [
+        1.2,
+        2.38
+      ],
+      "flat_at_sampled_points": false
+    },
+    {
+      "file": "tomica-road-kit-v5/straight_half.stl",
+      "sha256": "d5ea5257037123db811c66ec58fcca43fa828bfe5c0654b3e0df97610779f4f7",
+      "minimum_z_mm": 0.0,
+      "size_mm": [
+        111.0,
+        112.0,
+        2.799999952316284
+      ],
+      "sample_step_mm": 0.5,
+      "sampled_recess_xy_area_mm2": 6127.0,
+      "sampled_bed_xy_area_mm2": 2790.0,
+      "lowest_surface_above_bed_mm": [
+        1.2
+      ],
+      "horizontal_downward_face_heights_mm": [
+        1.2
+      ],
+      "flat_at_sampled_points": false
+    }
+  ]
+}

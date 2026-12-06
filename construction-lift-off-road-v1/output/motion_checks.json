@@ -1,0 +1,26 @@
+[
+  {
+    "lift_mm": 0.001,
+    "intersection": "EMPTY"
+  },
+  {
+    "lift_mm": 0.25,
+    "intersection": "EMPTY"
+  },
+  {
+    "lift_mm": 0.5,
+    "intersection": "EMPTY"
+  },
+  {
+    "lift_mm": 1,
+    "intersection": "EMPTY"
+  },
+  {
+    "lift_mm": 4,
+    "intersection": "EMPTY"
+  },
+  {
+    "lift_mm": 12,
+    "intersection": "EMPTY"
+  }
+]

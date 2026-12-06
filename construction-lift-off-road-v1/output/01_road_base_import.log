@@ -1,0 +1,14 @@
+[01_road_base.3mf]
+size_x = 160.000000
+size_y = 112.000000
+size_z = 6.700000
+min_x = -80.000000
+min_y = -56.000000
+min_z = -3.350000
+max_x = 80.000000
+max_y = 56.000000
+max_z = 3.350000
+number_of_facets = 4524
+manifold = yes
+number_of_parts =  1
+volume = 67215.109375

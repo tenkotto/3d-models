@@ -1,0 +1,29 @@
+{
+  "overlap_mm3": {
+    "seat_2_0": 0.000349,
+    "seat_2_100": 0.000308,
+    "seat_3_0": 0.000992,
+    "seat_3_100": 0.00062,
+    "seat_4_0": 0.000945,
+    "seat_4_100": 0.001336,
+    "seat_5_0": 0.000362,
+    "seat_5_100": 7.4e-05,
+    "seam_1_old_new": 0.0,
+    "seam_2_new_new": 0.0,
+    "seam_2_old_new": 0.0,
+    "seam_2_new_old": 0.0,
+    "seam_3_new_new": 0.0,
+    "seam_3_old_new": 0.0,
+    "seam_3_new_old": 0.0,
+    "seam_4_new_new": 0.0,
+    "seam_4_old_new": 0.0,
+    "seam_4_new_old": 0.0,
+    "deck_lift_0": 0.0,
+    "deck_lift_0.25": 0.0,
+    "deck_lift_1": 0.0,
+    "deck_lift_2.5": 0.0,
+    "deck_lift_55": 0.0,
+    "underpass": 0.0
+  },
+  "tolerance_mm3": 0.035
+}

@@ -1,0 +1,14 @@
+[curve.3mf]
+size_x = 151.500000
+size_y = 151.500000
+size_z = 2.800000
+min_x = -75.750000
+min_y = -75.750000
+min_z = -1.400000
+max_x = 75.750000
+max_y = 75.750000
+max_z = 1.400000
+number_of_facets = 1306
+manifold = yes
+number_of_parts =  1
+volume = 34043.792969

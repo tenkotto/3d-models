@@ -1,0 +1,14 @@
+{
+  "intersection_volume_mm3": {
+    "shell_facade": -8.668621376273222e-13,
+    "facade_return": -3.0397018235817086e-11,
+    "shell_return": -3.893774191965349e-11,
+    "roof_body": 0.0,
+    "front_glazing_frame": 0.0,
+    "side_glazing_frame": 0.0,
+    "glazing_corner": 0.0,
+    "rail_sockets": 0.0
+  },
+  "tolerance_mm3": 0.001,
+  "scope": "Nominal CAD interference checks only; physical fits not verified."
+}

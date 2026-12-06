@@ -1,0 +1,255 @@
+{
+  "printer_assumption": "Bambu Lab A1, 0.4 mm nozzle, textured PEI, Generic PLA 1.24 g/cm3",
+  "slicer": "Bambu Studio 02.09.01.70",
+  "layer_height_mm": 0.2,
+  "walls": 3,
+  "top_layers": 5,
+  "bottom_layers": 3,
+  "infill": "gyroid",
+  "supports": "ramp_1 only, normal auto / snug / on bed only",
+  "brim": false,
+  "colour": "single colour; paint markings",
+  "baseline": [
+    {
+      "part": "ramp_1",
+      "quantity": 2,
+      "infill_percent": 10,
+      "support": true,
+      "grams": 63.90767288208008,
+      "seconds": 8000.6328125,
+      "bbox": {
+        "depth": 112.0,
+        "height": 24.947399139404297,
+        "width": 191.0,
+        "x": 32.4999885559082,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "warning": "",
+      "source_sha256": "f636f1fd6f9cb4490efe7fca68379dd2f9666c419f1ab58651bbc1d90ce813d7",
+      "gcode_sha256": "95b5276127652f5612d99451af116fa26f05d15a0be714a1d9b0d9bca8b697d6"
+    },
+    {
+      "part": "ramp_2",
+      "quantity": 2,
+      "infill_percent": 10,
+      "support": false,
+      "grams": 128.12962341308594,
+      "seconds": 16094.4736328125,
+      "bbox": {
+        "depth": 112.0,
+        "height": 44.84429931640625,
+        "width": 191.0,
+        "x": 32.4999885559082,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "warning": "",
+      "source_sha256": "6066cf98c9ec595f5aff834847aaa024fd4f3725475af373d3fbddd386c5ebd8",
+      "gcode_sha256": "e9c119ddbf31867d69dcc63c08c0be85b4616ae216cfe26c8959e57ceb5715f6"
+    },
+    {
+      "part": "ramp_3",
+      "quantity": 2,
+      "infill_percent": 10,
+      "support": false,
+      "grams": 194.9006805419922,
+      "seconds": 22339.072265625,
+      "bbox": {
+        "depth": 112.0,
+        "height": 69.36160278320312,
+        "width": 191.0,
+        "x": 32.4999885559082,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "warning": "",
+      "source_sha256": "dcbc61f47cf88538fa9aeabdc5ab31f6e919f741261802d4aa17e4cf18e36c9d",
+      "gcode_sha256": "1fec11d04714036f92c6189c0a2732474207004150731029916451309335edec"
+    },
+    {
+      "part": "ramp_4",
+      "quantity": 2,
+      "infill_percent": 10,
+      "support": false,
+      "grams": 266.74102783203125,
+      "seconds": 29217.49609375,
+      "bbox": {
+        "depth": 112.0,
+        "height": 89.48380279541016,
+        "width": 191.0,
+        "x": 32.4999885559082,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "warning": "",
+      "source_sha256": "58098c0a7cf1792990ddf280c9c7a571d3440f35945e2d8afc37cdcbf36de6fb",
+      "gcode_sha256": "8fc54093a0c943bb85c32abdded5e6da97fd9088097027db81816ce1131d6fff"
+    },
+    {
+      "part": "ramp_5_abutment",
+      "quantity": 2,
+      "infill_percent": 10,
+      "support": false,
+      "grams": 307.0198669433594,
+      "seconds": 31471.2578125,
+      "bbox": {
+        "depth": 112.0,
+        "height": 96.4000015258789,
+        "width": 191.0,
+        "x": 32.4999885559082,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "warning": "",
+      "source_sha256": "0b1073c04d79bfec29b50530273dfbccbb23af007b80ce69efc090e52e9d2c43",
+      "gcode_sha256": "8e31775bf0bd6359350b723f8d608b1365d6bdccbf255aba34ad44f7b595cab5"
+    },
+    {
+      "part": "bridge_deck",
+      "quantity": 1,
+      "infill_percent": 15,
+      "support": false,
+      "grams": 73.1986083984375,
+      "seconds": 7717.18798828125,
+      "bbox": {
+        "depth": 112.0,
+        "height": 22.0,
+        "width": 191.0,
+        "x": 32.4999885559082,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "warning": "",
+      "source_sha256": "c9873dc3bca74322dc21792d566d117313d4a9da3c5c1c1f03ed6fd7f84d8451",
+      "gcode_sha256": "e263760d954dd1cb32f45fdb73e0ebe39be0c338b3a60d631c8dff443c965876"
+    }
+  ],
+  "efficient": [
+    {
+      "part": "ramp_1",
+      "quantity": 2,
+      "infill_percent": 10,
+      "support": true,
+      "grams": 63.90767288208008,
+      "seconds": 8000.6328125,
+      "bbox": {
+        "depth": 112.0,
+        "height": 24.947399139404297,
+        "width": 191.0,
+        "x": 32.4999885559082,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "warning": "",
+      "source_sha256": "f636f1fd6f9cb4490efe7fca68379dd2f9666c419f1ab58651bbc1d90ce813d7",
+      "gcode_sha256": "95b5276127652f5612d99451af116fa26f05d15a0be714a1d9b0d9bca8b697d6"
+    },
+    {
+      "part": "ramp_2",
+      "quantity": 2,
+      "infill_percent": 5,
+      "support": false,
+      "grams": 119.1589126586914,
+      "seconds": 15384.287109375,
+      "bbox": {
+        "depth": 112.0,
+        "height": 44.84429931640625,
+        "width": 191.0,
+        "x": 32.4999885559082,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "warning": "",
+      "source_sha256": "6066cf98c9ec595f5aff834847aaa024fd4f3725475af373d3fbddd386c5ebd8",
+      "gcode_sha256": "176039211d826a24e4f8b230d752d82b1438109485ce1a0aabffe69f0b8e7681"
+    },
+    {
+      "part": "ramp_3",
+      "quantity": 2,
+      "infill_percent": 5,
+      "support": false,
+      "grams": 160.7222137451172,
+      "seconds": 18887.044921875,
+      "bbox": {
+        "depth": 112.0,
+        "height": 69.36160278320312,
+        "width": 191.0,
+        "x": 32.4999885559082,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "warning": "",
+      "source_sha256": "dcbc61f47cf88538fa9aeabdc5ab31f6e919f741261802d4aa17e4cf18e36c9d",
+      "gcode_sha256": "ddd0d484d0ec67947bc895672d3bd60b98bd64ccaa0e42107218c3e6032ebb98"
+    },
+    {
+      "part": "ramp_4",
+      "quantity": 2,
+      "infill_percent": 5,
+      "support": false,
+      "grams": 213.51048278808594,
+      "seconds": 23956.32421875,
+      "bbox": {
+        "depth": 112.0,
+        "height": 89.48380279541016,
+        "width": 191.0,
+        "x": 32.4999885559082,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "warning": "",
+      "source_sha256": "58098c0a7cf1792990ddf280c9c7a571d3440f35945e2d8afc37cdcbf36de6fb",
+      "gcode_sha256": "5060fbdbefbc618e7790d6db69d30e3f9b534dc056f6dfc90c574efcd1003c11"
+    },
+    {
+      "part": "ramp_5_abutment",
+      "quantity": 2,
+      "infill_percent": 5,
+      "support": false,
+      "grams": 230.6739044189453,
+      "seconds": 23295.296875,
+      "bbox": {
+        "depth": 112.0,
+        "height": 96.4000015258789,
+        "width": 191.0,
+        "x": 32.4999885559082,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "warning": "",
+      "source_sha256": "0b1073c04d79bfec29b50530273dfbccbb23af007b80ce69efc090e52e9d2c43",
+      "gcode_sha256": "3a7b94bd6b18212c502faf3a0ad337c7b3c378b9ebb32fb4fef61d9c33563d9a"
+    },
+    {
+      "part": "bridge_deck",
+      "quantity": 1,
+      "infill_percent": 15,
+      "support": false,
+      "grams": 73.1986083984375,
+      "seconds": 7717.18798828125,
+      "bbox": {
+        "depth": 112.0,
+        "height": 22.0,
+        "width": 191.0,
+        "x": 32.4999885559082,
+        "y": 72.0,
+        "z": 0.0
+      },
+      "warning": "",
+      "source_sha256": "c9873dc3bca74322dc21792d566d117313d4a9da3c5c1c1f03ed6fd7f84d8451",
+      "gcode_sha256": "e263760d954dd1cb32f45fdb73e0ebe39be0c338b3a60d631c8dff443c965876"
+    }
+  ],
+  "baseline_total": {
+    "grams": 1994.5963516235352,
+    "hours": 61.65640367296007
+  },
+  "efficient_total": {
+    "grams": 1649.1449813842773,
+    "hours": 51.87898885091146
+  },
+  "saved_grams": 345.4513702392578,
+  "saved_percent": 17.31936238417723,
+  "excluded": "Optional coupons, existing lower roads, failed prints, purge/calibration outside slicer estimates; no physical verification"
+}

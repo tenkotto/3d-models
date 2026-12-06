@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <style>text{font-family:Arial,sans-serif;fill:#222}.cut{fill:none;stroke:#111;stroke-width:.2}</style>
+  <text x="15" y="18" font-size="6">1:64 SLIDING DOOR CLEAR INSERTS / 引き戸透明板</text>
+  <text x="15" y="27" font-size="3.5">Print at 100%. Do not fit to page. Cut two pieces from 0.2 mm clear PET.</text>
+  <rect class="cut" x="25" y="45" width="15.6" height="25.1"/>
+  <rect class="cut" x="55" y="45" width="15.6" height="25.1"/>
+  <text x="25" y="76" font-size="3.5">G4 LEFT / 左</text>
+  <text x="55" y="76" font-size="3.5">G4 RIGHT / 右</text>
+  <line class="cut" x1="25" y1="95" x2="75" y2="95"/>
+  <line class="cut" x1="25" y1="93" x2="25" y2="97"/>
+  <line class="cut" x1="75" y1="93" x2="75" y2="97"/>
+  <text x="42" y="102" font-size="3.5">50 mm calibration</text>
+  <text x="15" y="122" font-size="3.5">Insert size: 15.6 × 25.1 mm. Test fit and trim before gluing.</text>
+</svg>

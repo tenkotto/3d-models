@@ -1,0 +1,56 @@
+[02_signs_signals.3mf]
+size_x = 11.000000
+size_y = 33.000000
+size_z = 9.000000
+min_x = -5.500000
+min_y = -16.500000
+min_z = -4.500000
+max_x = 5.500000
+max_y = 16.500000
+max_z = 4.500000
+number_of_facets = 1272
+manifold = yes
+number_of_parts =  1
+volume = 941.159424
+[02_signs_signals.3mf]
+size_x = 11.000000
+size_y = 33.000000
+size_z = 9.000000
+min_x = -5.500000
+min_y = -16.500000
+min_z = -4.500000
+max_x = 5.500000
+max_y = 16.500000
+max_z = 4.500000
+number_of_facets = 1272
+manifold = yes
+number_of_parts =  1
+volume = 941.159424
+[02_signs_signals.3mf]
+size_x = 10.200000
+size_y = 25.000000
+size_z = 3.400000
+min_x = -5.100000
+min_y = -12.500000
+min_z = -1.700000
+max_x = 5.099999
+max_y = 12.500000
+max_z = 1.700000
+number_of_facets = 2258
+manifold = yes
+number_of_parts =  1
+volume = 728.604065
+[02_signs_signals.3mf]
+size_x = 10.199999
+size_y = 25.000000
+size_z = 3.400000
+min_x = -5.099998
+min_y = -12.500000
+min_z = -1.700000
+max_x = 5.100000
+max_y = 12.500000
+max_z = 1.700000
+number_of_facets = 2604
+manifold = yes
+number_of_parts =  1
+volume = 731.005859
