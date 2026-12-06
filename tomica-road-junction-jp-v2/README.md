@@ -1,5 +1,7 @@
 # 日本の交差点と横断歩道 · 1:64
 
+[模型一覧に戻る](../README.md)
+
 ![完成メッシュを上から見た組立図](preview.png)
 
 ## 印刷する部品
@@ -10,17 +12,17 @@
 | 直線の横断歩道 | straight_crosswalk ×1 | 接続ピッチ160 mm、外寸191 × 136 × 4.4 mm |
 | 横断歩道のない小型十字路 | compact_cross ×1 | 接続ピッチ160 mm、外寸191 × 191 × 4 mm |
 
-Each STL is an alternative to the 3MF of the same name. Print at 100%, flat as supplied. The largest unrotated bounding dimension of any individual part is 191 mm. Keep the compact junction square to the bed axes on a 220 mm bed. The assembly shown on the left uses four existing straights for context.
+同名STLと3MFから一方を選び、同梱の平置き姿勢・100%で印刷します。部品単体の、回転前の最大外寸は191 mmです。220 mmベッドでは小型十字路の辺をベッドの軸と平行に置きます。プレビューの左の組立図には、配置例として既存の直線4枚を添えています。
 
 中央板の四辺に、同じ進入路を90度ずつ回し、内側の小さいツメ2個を上からはめます。片側0.25 mmの逃げを設けています。外側の従来型ジョイントに手持ちの道路を接続してください。通常の十字路と直線横断歩道は1枚で使えます。
 
-The four-crossing footprint corresponds to one old 160 mm intersection with an 80 mm half-straight on each of its four sides. Allow 80 mm extra on every approach when replacing the old intersection on its own. The mid-block tile needs an extra 12 mm of scenery clearance on each side for the landings. Other road tiles can be reused. The new road surface replaces the old raised bars. A paint-only change would leave the original ridges across the lanes.
+四面横断歩道の設置範囲は、旧160 mm十字路の各辺へ80 mmハーフ直線を1枚ずつ足した範囲に相当します。十字路だけを置き換える場合は、各方向に80 mmの追加空間を確保します。直線横断歩道の歩道部分には左右各12 mmの余白が必要です。ほかの道路は再利用できます。横断歩道は新しい路面形状として設計し、旧形状の車線を横切る凸線を置き換えています。
 
 ## 実例と模型寸法
 
-The street layout takes its four crossings from the published plan for 市民館前交差点 in Chino. The on-site photographs and plan for 東港線十字路 in Niigata show the relation between street corners, zebra bars and approaching traffic. The model uses the conventional 45 cm spacing and two lanes, with seven bars across each carriageway. The current Chino example uses wider gaps and an escort zone. Buildings, signal equipment and site-specific traffic islands are outside the road model. [長野県警・市民館前の実例](https://www.pref.nagano.lg.jp/police/anshin/koutsu/oudanhodou-hakusenkankaku.html) · [国交省・東港線十字路の現地写真、PDF 29枚目](https://www.hrr.mlit.go.jp/niikoku/jikozero/pdf/04_shiryou.pdf#page=29)
+茅野市の市民館前交差点の公開図を四面横断歩道の配置参考に、新潟市の東港線十字路の写真と図を街角・白線・進入方向の関係の参考にしました。模型は2車線で各側7本の白線を配置し、従来型の45 cm間隔を採用しています。現在の茅野市の例は間隔が広く、エスコートゾーンもあるため、現地の完全再現ではありません。建物、信号設備、現地固有の交通島は省略しています。 [長野県警・市民館前の実例](https://www.pref.nagano.lg.jp/police/anshin/koutsu/oudanhodou-hakusenkankaku.html) · [国交省・東港線十字路の現地写真、PDF 29枚目](https://www.hrr.mlit.go.jp/niikoku/jikozero/pdf/04_shiryou.pdf#page=29)
 
-| Feature | 模型 | 1:64換算 | Basis |
+| 項目 | 模型 | 1:64換算 | 根拠 |
 |---|---:|---:|---|
 | 車両の進行方向に測る横断歩道の幅 | 62.5 mm | 4.00 m | 警察庁の原則4 m以上に合わせた |
 | 白線の太さ／白線間の空き | 7.03125 / 7.03125 mm | 45 / 45 cm | 国内の従来型の配列 |
@@ -28,15 +30,15 @@ The street layout takes its four crossings from the published plan for 市民館
 | 縁石間の片側1車線 | 47.5 mm | 3.04 m | 既存2車線道路との接続に合わせた寸法 |
 | 横断口の歩道奥行き | 20.5 mm | 1.31 m | 既存道路からの張り出しを抑えた模型上の寸法 |
 
-The stop lines run across the incoming left-hand lanes. The raised paint is 0.2 mm high for a one-layer relief. Each curb cut ends in a 0.2 mm lip. The 4.69 mm tactile paver pitch represents a 30 cm module. The reduced dot count and 1.05 mm dot diameter allow the relief to print on a 0.4 mm nozzle. Paint the zebra bars and stop lines white, the sidewalks concrete grey, and the two rows of warning blocks yellow. The 3MF contains a single printable solid per file. [警察庁・交通規制基準 第6](https://www.npa.go.jp/laws/notification/koutuu/kisei/kisei20260316-2.pdf#page=83) · [福島県・白線と間隔](https://www.pref.fukushima.lg.jp/sec/01010d/tenji320.html) · [浜松市・横断歩道手前の点状ブロック](https://www.city.hamamatsu.shizuoka.jp/dourokikaku/traffic/douro_ud/29.html)
+停止線は左側通行の進入車線を横切る位置です。白線の高さと切り下げ先端の段は0.2 mmです。点字ブロックのピッチ4.69 mmは実寸30 cm相当で、0.4 mmノズルで造形するため点の数を減らし、直径を1.05 mmにしています。横断歩道・停止線は白、歩道はコンクリート灰色、警告ブロック2列は黄色に塗装できます。3MFは各ファイルに印刷用の立体を一つ収録しています。 [警察庁・交通規制基準 第6](https://www.npa.go.jp/laws/notification/koutuu/kisei/kisei20260316-2.pdf#page=83) · [福島県・白線と間隔](https://www.pref.fukushima.lg.jp/sec/01010d/tenji320.html) · [浜松市・横断歩道手前の点状ブロック](https://www.city.hamamatsu.shizuoka.jp/dourokikaku/traffic/douro_ud/29.html)
 
 ## 検証
 
-- Final STL and millimetre 3MF files were exported for all four parts. Each STL passed the single-shell, closed-edge, winding and bed-contact checks. A 0.5 mm underside scan found zero recessed area. The final 3MF files were each sliced in Bambu Studio for an assumed A1, Generic PLA, 0.4 mm nozzle, 0.2 mm layers, 3 walls and 10% gyroid. Support and brim were off. The slicer reported zero per-plate warnings and generated zero support paths. The four-crossing assembly is estimated at about 160 g.
-- The four-way assembly and existing straight connectors passed solid-intersection checks at their intended locations. The curb sweeps for straight, left-turn and right-turn paths passed for a 75 × 32 mm rectangular vehicle at 0.2 mm plan resolution. This uses an assumed car envelope. It is not a measurement of the user's car.
+- 4部品の最終STLとmm単位の3MFを出力し、単一の閉じた形状、面の向き、ベッド接触を検査しました。0.5 mm間隔の底面検査では凹み面積ゼロでした。Bambu StudioでA1、Generic PLA、0.4 mmノズル、0.2 mm積層、壁3周、10%ジャイロイドを想定し、サポート・ブリム無効で各3MFをスライスしました。プレート警告とサポート経路はともにゼロで、四面横断歩道一式は約160 gの見積もりです。
+- 四面横断歩道と既存直線の継手を指定位置へ置き、立体干渉を検査しました。想定車75 × 32 mmの長方形を用い、平面解像度0.2 mmで直進・左折・右折時の縁石との干渉を確認しています。車体寸法は計算上の仮定です。
 - 実際の印刷、既存部品とのはめ具合、車輪の転がり、反り、繰り返し着脱でのツメの強度は未確認です。組立試験は中央板1枚と進入路1枚から始められます。
 - 検証結果は validation.json、layout_checks.json、slicing.json にあります。
 
-## Editable CAD
+## CADの編集
 
-Open source/junction.scad in OpenSCAD with both flat-road source meshes alongside it. The default view shows the assembled four-crossing intersection. Set part to centre, approach, straight_crosswalk or compact_cross and render to export the corresponding single part. Use the files in parts for printing. The flat meshes in source supply the legacy connector geometry.
+`source/junction.scad`を、同じ場所の2つの平底道路メッシュと一緒にOpenSCADで開きます。初期表示は四面横断歩道の組み立てです。`part`を`centre`・`approach`・`straight_crosswalk`・`compact_cross`にすると、その単体を出力できます。印刷は`parts/`のファイルを使います。元の継手形状は`source/`の道路メッシュから取得しています。

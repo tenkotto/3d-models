@@ -1,46 +1,39 @@
-TOMICA OVERPASS — efficient v2 / 印刷メモ
+立体交差v2の印刷メモ
 
-Print only files in parts/. STL and 3MF are alternatives, not extra pieces.
-Geometry-only 3MF: apply the following settings in your own slicer.
-parts/ 内が印刷用です。3MF に以下の印刷設定は自動適用されません。
+印刷用はparts/です。同名STLと3MFから一方を選びます。
+3MFには形状を収録しているので、設定はスライサーで指定してください。
 
-PLA / 0.4 mm nozzle / nominal 0.2 mm layers
-3 walls / 5 top layers with 1.0 mm minimum top thickness / 3 bottom layers
-Gyroid infill / supplied orientation (Z=0) / no scaling
+材料PLA、ノズル0.4 mm、積層0.2 mm。
+壁3周、上面5層・最小厚1.0 mm、底面3層、ジャイロイド。
+同梱姿勢、Z=0、100%で使います。
 
-File                  Qty   Infill   Supports
-ramp_1.3mf             2     10%      Normal auto, snug, on build plate only
-ramp_2.3mf             2      5%      Off
-ramp_3.3mf             2      5%      Off
-ramp_4.3mf             2      5%      Off
-ramp_5_abutment.3mf    2      5%      Off
-bridge_deck.3mf        1     15%      Off
+部品名                 数量  インフィル  サポート
+ramp_1.3mf             2     10%        通常・自動、スナッグ、ビルドプレートのみ
+ramp_2.3mf             2      5%        無効
+ramp_3.3mf             2      5%        無効
+ramp_4.3mf             2      5%        無効
+ramp_5_abutment.3mf    2      5%        無効
+bridge_deck.3mf        1     15%        無効
 
-11 main pieces. Every part footprint: 191 x 112 mm.
-220 x 220 mm bed assumed for geometry fit; check your usable bed before slicing.
-Assembled upper route: 1791 mm long, 112 mm wide, 96.4 mm high.
-Lower road: reuse existing v5 straight road. Nominal clearance: 72 mm.
+本体は11個、各部品の平面外寸は191 × 112 mmです。
+想定ベッドは220 × 220 mmです。実機の有効範囲を確認してください。
+上側の組立寸法は全長1,791 mm、幅112 mm、高さ96.4 mmです。
+下道には既存のv5直線を使い、公称クリアランスは72 mmです。
 
-順番: 地面側から 1 → 2 → 3 → 4 → 5 → 橋。
-反対側は同じ部品をテーブル上で180度回転し、左右対称に並べます。
-橋は最後に、4つの受け座と突起に上から載せます。接着は不要です。
+地面側から1 → 2 → 3 → 4 → 5 → 橋の順です。
+反対側は同じ部品を台の上で180°回して置きます。
+下道を先に置き、橋を最後に4つの受け座へ載せます。
 
-Optional fit test: optional/fit_male.3mf + optional/fit_female.3mf, one each.
-Start with coupons, one ramp_1 with the old road, then both abutments + deck.
-Remove ramp_1 underside support before assembly. Check top surfaces and warping.
-Single-colour printing + painted road lines avoids multi-colour purge waste.
+任意の試験片はoptional/fit_male.3mfとfit_female.3mfを各1個です。
+試験片、地上側の坂と既存道路、両方の橋台と橋の順に試します。
+ramp_1の裏面サポートは接続前に除去し、天面と反りを確認してください。
+白線は斜面に沿うため、単色印刷後に塗装する方法を使えます。
 
-Measured slicer estimate for all 11 pieces:
-1,649 g / 51.9 h, saving 345 g (17.3%) against all ramps at 10%.
-Assumption: Bambu A1, 0.4 mm, textured PEI, Generic PLA, Bambu Studio 02.09.01.70.
-Actual printer unconfirmed. Coupons, existing roads and failed prints excluded.
+想定Bambu A1、Generic PLAの条件でツールパス生成を確認しています。
+実印刷、はめ合い、強度、子供が使う際の耐久性は未検証です。
+v1の形状は維持しているため、印刷済み部品を再利用できます。
 
-CAD・メッシュ・上記条件でのスライスは確認済み。
-実印刷・はめ合い・強度・子供が遊ぶ際の耐久性は未検証です。
-Ready for a test print; physical fit and strength are not yet verified.
-Existing v1 parts can be reused: no geometry/interface change is required.
-
-output/ and slicing/experiments/ are viewing/diagnostic files, NOT print plates.
-Local slicing/runs/*.gcode files are benchmark data for an assumed printer.
-They are excluded from the ZIP and are NOT print deliverables.
-See README.md for detailed assembly, Japanese reference and audit evidence.
+output/とslicing/experiments/は組立・検査・試作の確認用です。
+slicing/runs/のG-codeは想定機種での比較記録です。
+使用するプリンターに合わせ、印刷部品からスライスしてください。
+詳しい組み立て、実橋の参考資料、検証結果はREADME.mdにあります。

@@ -1,105 +1,84 @@
-# Gentle 30° curve + shallow S-bend / 自然につながる道路
+# 緩い30°カーブとS字道路
 
-Canonical directory / 保存先:
-`./tomica-road-flow-v1`
+[模型一覧に戻る](../README.md)
 
-Two eased 15° modules build the requested **30° bend** and **shallow S-bend**. These are flat road models, not new hills. They connect to the existing v5 roads and the terrain kit at the same nominal asphalt height. Original files and previously printed parts do not need replacement.
+左右15°の平らな道路を組み合わせて、30°カーブと緩いS字を作ります。既存v5・起伏道路と同じ公称路面高さで接続します。印刷済み90°カーブへの加工は不要です。
 
-## Print files and quantities / 印刷するもの
+## 印刷する部品
 
-| Layout | `parts/bend_left_15.3mf` | `parts/bend_right_15.3mf` | Assembled footprint, mm |
-|---|---:|---:|---:|
-| 30° curve / 緩い30°カーブ | 2 | 0 | 354.70 × 186.16 × 2.8 |
-| Shallow S-bend / 緩いS字 | 1 | 1 | 346.52 × 153.54 × 2.8 |
-| Both layouts at the same time | 3 | 1 | Two separate layouts above |
+`parts/`の同名STL・3MFから一方を使います。
 
-Matching STLs are included; choose **either STL or 3MF**, not both. To follow either supplied assembly by rearranging parts, keep two left modules and one right module. The quantities above describe the supplied assembly orientations, not every possible rotation/reuse arrangement.
-
-| Individual print | Mesh bounds, mm | Bed assumption |
-|---|---:|---|
-| Left 15° | 199.105 × 130.862 × 2.8 | 220 × 220 mm, 5 mm edge allowance |
-| Right 15° | 187.756 × 130.862 × 2.8 | 220 × 220 mm, 5 mm edge allowance |
-
-**180 mm角ベッドには、同梱の向きでは収まりません。** Do not scale down to fit; that changes the connectors. Position each part at least 5 mm from bed edges in the slicer. The printer model is not known; 220 mm is an explicit assumption, not a verified user machine. Parts are saved at Z=0 with non-negative XY coordinates.
-
-`output/curve_30_VIEW_ONLY.3mf` and `output/s_bend_VIEW_ONLY.3mf` are assembled geometry for viewing, **not print plates**. Their overall lengths exceed the assumed bed. Only print the files in `parts/`. Other STLs in `output/` are validation intermediates, not extra parts.
-
-## Assembly / 組み立て
-
-1. Place the first left module face up, with the initially straight end to the left, as in `output/comparison.png`.
-2. For the 30° layout, connect a second left module along the first module's 15° exit direction. The final exit direction is 30° from the entry.
-3. For the S layout, connect a right module instead. The final exit is parallel to the entry, laterally offset by about 41.54 mm.
-4. Place both on a flat table and engage the old tabs/sockets without force. No glue, pins, screws, or separate joiners are required by the design. First check physical fit with your printer/material.
-
-印刷済みの90°カーブを加工する必要はありません。新しいパーツを追加するだけです。The connector geometry is retained, but the road no longer follows the old rectangular layout grid: 160 mm refers to centreline distance between a module's seams, **not** its straight-line displacement. A rectangular loop may need a different arrangement to close.
-
-## Japanese reference and design choices
-
-The real-road reference is **芦ノ湖スカイライン**, using its winding mountain-road character as described by the operator and its official route guide:
-
-- [Official operator homepage](https://www.ashinoko-skyline.co.jp/)
-- [Official route guide](https://www.ashinoko-skyline.co.jp/about/route/)
-- [Official description of its mountain-road curves](https://www.ashinoko-skyline.co.jp/about/rule/)
-
-日本に実在する道路の「地形に沿って曲がる」構成を参考にしています。ただし公式図は模式図であり、測量データではありません。This is a play-adapted design, **not an exact replica of a named bend**, and its radii, 15°/30° angles, widths and markings are not claimed to reproduce that site or comply with road-design regulations.
-
-Each module has 24 mm of straight approach at either end. Heading changes smoothly from 0° to 15° over the middle 112 mm, using `θ = 15° × (3t² − 2t³)`. Curvature tends to zero at both ends; this is a smoothstep transition, not a surveyed clothoid. The S-bend has a gentle straight transition between its opposite bends. There is no banking or elevation change in this release.
-
-The source `tomica-road-kit-v5/straight.stl` supplies both complete connector ends. A copy is in `reference/`; its SHA-256 is recorded. The bend is generated only between the ends, so the tabs/sockets are rigidly translated/rotated, not stretched or mirrored. Source widths, nominal 2.4 mm asphalt and 0.4 mm raised markings are retained. The central underside is solid down to the bed; original end cavities remain.
-
-## Scale and use audit / 縮尺と遊びやすさ
-
-Nominal scale: 1:64 scenery. Actual Tomica dimensions vary; the test car below is an assumption, not a measured user vehicle.
-
-| Feature | Model mm | Implied full size | Reference / verdict |
+| 配置 | `bend_left_15.3mf` | `bend_right_15.3mf` | 組立時の外寸、mm |
 |---|---:|---:|---|
-| Road width including margins | 112 | 7.168 m | Existing v5 mesh; compatible with that scene |
-| Clear lane between raised lines | 43.5 | 2.784 m | Existing marking positions; fits the stated test body on sampled paths |
-| One module centreline length | 160 | 10.24 m | Toy module choice, not a site measurement |
-| Both-module centreline length | 320 | 20.48 m | Toy layout choice |
-| Minimum centreline radius | 285.21 | 18.25 m | Calculated smoothstep design; real-site radius unknown |
-| Smallest lane-centre radius | 261.96 | 16.77 m | Calculated inner-lane offset; not a traffic-design certification |
-| Raised line width / height | 3 / 0.4 | 0.192 m / print feature | Existing toy convention; height is manufacturing exaggeration |
+| 30°カーブ | 2 | 0 | 354.70 × 186.16 × 2.8 |
+| 緩いS字 | 1 | 1 | 346.52 × 153.54 × 2.8 |
+| 両方を同時に作る | 3 | 1 | 上の2つの配置 |
 
-Classification: **scene-compatible toy adaptation; uncertain as a strict reproduction of the real road**. We have no surveyed curve dimensions. `output/scale_audit.json` records deterministic conversions and the 220 mm bed check without inventing reference limits.
+組み替えてどちらかを作るなら左2枚・右1枚を用意します。数量は掲載した配置の向きに対応しています。
 
-### Route and vehicle evidence
+| 単体 | 印刷時の外寸、mm | 想定ベッド |
+|---|---|---|
+| 左15° | 199.105 × 130.862 × 2.8 | 220 × 220 mm、端に5 mm |
+| 右15° | 187.756 × 130.862 × 2.8 | 220 × 220 mm、端に5 mm |
 
-- Test body: 70 × 35 mm rigid rectangle, centred on each lane and aligned to its tangent. Its perimeter is sampled at 1 mm; poses at 1 mm; the route centreline uses 0.5 mm segments with point-to-segment distance. The minimum sampled margin to raised lane markings is about **2.12 mm** across both layouts and lanes. This is a nominal geometric allowance, not a manufacturing tolerance guarantee.
-- Actual exported triangle surfaces are separately sampled under four wheel-centre tracks: 40 mm wheelbase and 24 mm track, poses every 2 mm in both lanes. Existing straight neighbours are included to fill the interlocking end sockets. Results and sample counts are in `output/release_checks.json`.
-- Each layout has 1,288 wheel-track samples. Two land over inherited connector-clearance gaps, not a solid surface. Both sides of these sampled gaps have actual mesh support within 0.3 mm along travel; for a simplified radius-5 mm wheel this bounds the local dip at about 0.0091 mm. This is a sampled geometric check, not a continuous or physical rolling test; the gaps were not silently filled in the calculation.
-- The road is flat at Z=2.4 mm. There is no new grade or crest to test. Body clearance, actual steering, tire width/contact, suspension, speed and child hand-guidance are not physically validated. Oversize cars and trailers need their own check.
-- Both module seams are checked for positive-volume interference, with a 0.01 mm³ allowance for numeric STL/Boolean residue only. End-region mesh surfaces are compared back to the original, with a 0.0001 mm sampled-distance limit.
+180 mm角ベッドには同梱姿勢で入りません。実機の範囲を確認し、継手寸法を維持するため100%で使います。部品はZ=0、XYは正の範囲に配置しています。
 
-The design has an open top and no walls, roofs, movable parts or removable small connectors. Vehicles can be reached directly by hand. Finger-access mechanisms, service access, multi-level supports and parking bays are not applicable. The broad central underside rests on the table/bed; thin inherited end tabs remain the likely repeated-assembly weak point. Impact strength and child safety are not certified.
+`output/curve_30_VIEW_ONLY.3mf`・`s_bend_VIEW_ONLY.3mf`は全体の組み立て確認用です。`output/`の追加STLは検査中間データです。
 
-## Print starting point / 印刷と最初の確認
+## 組み立て
 
-Assumptions, **not a sliced profile**: PLA, 0.4 mm nozzle, 0.2 mm layers, 3 walls, 15% infill, road face up. At this small thickness, top/bottom settings may make much of the part effectively solid. Inspect first-layer adhesion, retained end-cavity bridges, thin tabs, elephant foot and any support cleanup. Do not assume support-free success solely from the closed mesh. Use a brim only as required, and clean sockets without enlarging them blindly.
+1. `output/comparison.png`のように、左部品のまっすぐな入口を左側に向け、路面を上に置きます。
+2. 30°カーブは出口の15°の向きへ、もう1枚の左部品をつなぎます。入口に対して出口が30°になります。
+3. S字は右部品をつなぎます。出口は入口と平行で、横へ約41.54 mmずれます。
+4. 平らな台でツメと穴を上から合わせます。接着剤・ピン・ねじ・別体の接続キーを使わず組む設計です。最初に実際のはめ合いを確認してください。
 
-These roads are flat, so a carefully configured color change above Z=2.4 mm can color the raised markings; single-color printing plus paint is also possible. Preview white is only suggested paint. The generic 3MF files contain no filament assignments, printer settings or G-code.
+160 mmは1枚の継ぎ目間を道路中心に沿って測った長さです。曲がった後の直線変位とは異なるため、長方形の周回路を閉じる場合は配置を確認してください。
 
-まず1枚を印刷し、既存道路との接続を両端で試してください。Then hand-push the longest/widest actual cars across both ends, the centre seam and both lanes. Check rubbing, snagging and warping before printing a whole layout. Start supervised, remove sharp strings/edges, and avoid forcing thin tabs. Physical results remain open until tested.
+## 参考資料と形状
 
-## Validation levels and deliverables
+芦ノ湖スカイラインの、地形に沿って曲がる山岳道路の構成を参考にしています。公開案内は模式図なので、特定のカーブの測量形状の再現には使っていません。角度、幅、半径、標示は模型用に設計しています。 [運営者の案内](https://www.ashinoko-skyline.co.jp/)・[路線案内](https://www.ashinoko-skyline.co.jp/about/route/)・[カーブの説明](https://www.ashinoko-skyline.co.jp/about/rule/)
 
-1. **CAD/source:** end geometry retained; 15° module/30° assembly/S exit angles; eased heading and nominal scale checked.
-2. **Mesh/bed:** closed, consistently wound, positive-volume single-shell parts; finite/nondegenerate triangles; Z=0; dimensions and bed contact; 3MF millimetres and bounds; 220 mm bed envelope checked. Export noise is welded on a 0.0001 mm grid (0.1 micron), with collapsed triangles/opposite zero-thickness pairs removed and every resulting mesh rechecked. Cleanup logs record maximum movement; this is not a physical tolerance adjustment.
-3. **Slicer:** Bambu Studio `--info` imports report manifold geometry. **Toolpaths, actual printer profile, supports and adhesion have not been checked by slicing.**
-4. **Physical print/fit:** not performed.
-5. **Motion/strength/play:** sampled geometric route checks only; physical movement, durability and child use not tested.
+両端24 mmは直線、中央112 mmで向きを0°から15°へ変えます。式は`θ = 15° × (3t² − 2t³)`で、両端の曲率がゼロへ近づく滑らかな移行です。S字では反対向きの曲線の間に緩やかな直線接続が入り、路面の傾き・高低差はありません。
 
-Release verdict: **ready for test print, not physically validated**. The CAD scale audit drove the gentler radius, long straight connector approaches, two-piece print decomposition, and explicit route/bed checks.
+`reference/straight.stl`に元のv5直線の入力を収録し、SHA-256を記録しています。両端の継手は変形せず、平行移動・回転して使います。路面Z=2.4 mm、凸白線0.4 mm、元の幅を維持し、中央裏面はベッドまで埋めています。端の元の凹みは残ります。
 
-Print files: `parts/`. Assembly previews and evidence: `output/`. Editable source: `model.scad`, generated `path_data.scad`, and `build.py`. `reference/straight.stl` is a rebuild input, not a required extra print. `manifest.json` lists package hashes.
+## 縮尺と通過の検査
 
-## Rebuild on this Mac
+| 項目 | 模型、mm | 1/64換算 | 根拠 |
+|---|---:|---|---|
+| 道路幅 | 112 | 7.168 m | 既存v5 |
+| 白線間の片車線 | 43.5 | 2.784 m | 既存の標示位置 |
+| 1枚の道路中心長さ | 160 | 10.24 m | 模型のモジュール寸法 |
+| 2枚の道路中心長さ | 320 | 20.48 m | 模型の配置 |
+| 最小道路中心半径 | 285.21 | 18.25 m | 計算上の設計値 |
+| 最小の車線中心半径 | 261.96 | 16.77 m | 内側車線の計算値 |
+| 白線の幅・高さ | 3・0.4 | 幅0.192 m・造形用の高さ | 既存の表現を維持 |
 
-Requires OpenSCAD with CGAL and Manifold backends, Python + NumPy/Pillow, and Bambu Studio for import checks. CGAL builds the parts; Manifold checks seam intersections:
+公称1/64の街並みに合うよう設計しています。実道路の曲率の測量値は未取得です。`output/scale_audit.json`に換算とベッド範囲を記録しています。
+
+想定車体は70 × 35 mmの剛体長方形です。車体周囲を1 mm、車の移動を1 mm、中心線を0.5 mmの区間で調べ、両配置・両車線の白線との最小余裕は約2.12 mmでした。車輪位置はホイールベース40 mm・トレッド24 mmで4本を使い、2 mmの移動間隔で完成三角形メッシュを検査しています。
+
+各配置の車輪位置1,288点のうち2点が元の継手の隙間に当たりました。隙間の両側には進行方向0.3 mm以内に支持面があり、半径5 mmの車輪を仮定すると落ち込みは約0.0091 mm以内です。隣接する直線も置いて検査し、隙間を埋めたものとして扱わず記録しています。結果は`output/release_checks.json`です。
+
+路面はZ=2.4 mmで平らです。実車のタイヤ幅、接触、操舵、サスペンション、速度、手での誘導、大きい車やトレーラーの通過は実物で確認します。継ぎ目の立体干渉は計算誤差0.01 mm³以内、元形状との端面距離はサンプル差0.0001 mm以内を条件に検査しました。
+
+## 印刷と検証範囲
+
+初回候補はPLA、0.4 mmノズル、0.2 mm積層、壁3周、インフィル15%、路面上向きです。薄い部品なので上下層の設定で大部分が埋まることがあります。第一層、端の凹みのブリッジ、薄いツメ、象足、サポート除去をスライサーで確認します。必要ならブリムを使い、継手の穴を整えてください。
+
+平らな道路なのでZ=2.4 mmより上の色替えを調整して白線を着色することもできます。単色印刷後の塗装も可能です。プレビューの色は塗装例です。
+
+CADでは両端形状、角度、滑らかな移行を検査しました。メッシュでは単一の閉じた形状、面の向き、正の体積、三角形、Z=0、外寸・接地、3MFのmm単位、220 mmベッド範囲を確認しています。0.0001 mm格子で数値誤差を溶接し、面積ゼロの三角形と対向する厚みゼロの面を除去して再検査しています。
+
+Bambu Studioの`--info`による形状の読み込みは確認しました。ツールパス、プリンター設定、サポート、定着のスライス検査、実印刷、はめ合い、実走行、強度・使用時の確認は未実施です。まず1枚を両端で既存道路につなぎ、手持ちで長い車・幅の広い車をゆっくり通してください。
+
+## ファイルと再生成
+
+印刷用は`parts/`、組立図・検査記録は`output/`です。ソースは`model.scad`・`path_data.scad`・`build.py`、ハッシュ一覧は`manifest.json`です。元のmacOS環境ではOpenSCADのCGALを部品生成、Manifoldを干渉検査に使い、Python、NumPy、Pillow、読み込み検査用Bambu Studioが必要です。
 
 ```sh
-~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 build.py
-~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 verify_release.py
+python3 build.py
+python3 verify_release.py
 ```
 
-The build is self-contained using the copied reference. The release script additionally compares it with the original sibling `tomica-road-kit-v5` directory on this workspace, checks the geometry archives, and creates `tomica-road-flow-v1.zip`. Run it again after changing the README or other package files so the manifest and ZIP match.
+コピー済みの参照形状で再生成し、配布検査では隣の`tomica-road-kit-v5`とも照合します。説明・部品の変更後はZIPとハッシュ一覧を更新してください。

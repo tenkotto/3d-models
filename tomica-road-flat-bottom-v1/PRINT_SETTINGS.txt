@@ -1,41 +1,41 @@
-FLAT-BOTTOM TOMICA ROADS / 平底版の印刷設定
+平底版道路の印刷設定
 
-Print files are in parts/. Choose STL OR 3MF, not both.
-All 17 main types were sliced with SUPPORTS OFF. Geometry-only 3MFs do not apply printer settings automatically.
-印刷するのは parts/ 内だけです。必要な道路だけ選び、サポートをOFFにしてください。
+parts/から必要な部品を選び、同名STL・3MFの一方を使います。
+17種類全てをサポート無効でスライスしています。
+3MFは形状データなので、実際の機種と設定をスライサーで指定します。
 
-Assumed profile: Bambu A1 / 0.4 mm / PLA / textured PEI / 0.2 mm layers
-3 walls / 5 top layers (minimum 1 mm) / 3 bottom layers / gyroid / no brim
-Keep the supplied orientation, Z=0, at 100% scale. Check your printer bed.
-Physical printing, fit and strength have NOT been verified.
+想定条件はBambu A1、ノズル0.4 mm、PLA、テクスチャードPEI、積層0.2 mm。
+壁3周、上面5層・最小厚1 mm、底面3層、ジャイロイド、ブリム無効。
+同梱姿勢、Z=0、100%で使い、実機の有効範囲を確認してください。
+実印刷、はめ合い、強度は未確認です。
 
-File path relative to parts/ | Quantity | Infill | Size mm | Estimated grams each | Hours each
-flow/bend_left_15.3mf | as needed | 10% | 199.105 x 130.862 x 2.8 | 39.68 g | 1.15 h
-flow/bend_right_15.3mf | as needed | 10% | 187.756 x 130.862 x 2.8 | 39.68 g | 1.14 h
+parts/からのパス | 数量 | インフィル | 外寸mm | 1個の見積重量 | 1個の時間
+flow/bend_left_15.3mf | 必要数 | 10% | 199.105 x 130.862 x 2.8 | 39.68 g | 1.15 h
+flow/bend_right_15.3mf | 必要数 | 10% | 187.756 x 130.862 x 2.8 | 39.68 g | 1.14 h
 overpass/bridge_deck.3mf | 1 | 15% | 191 x 112 x 22 | 73.20 g | 2.14 h
 overpass/ramp_1.3mf | 2 | 10% | 191 x 112 x 24.9474 | 63.30 g | 2.15 h
 overpass/ramp_2.3mf | 2 | 5% | 191 x 112 x 44.8443 | 119.16 g | 4.27 h
 overpass/ramp_3.3mf | 2 | 5% | 191 x 112 x 69.3616 | 160.72 g | 5.25 h
 overpass/ramp_4.3mf | 2 | 5% | 191 x 112 x 89.4838 | 213.51 g | 6.65 h
 overpass/ramp_5_abutment.3mf | 2 | 5% | 191 x 112 x 96.4 | 230.67 g | 6.47 h
-terrain/gentle_hill.3mf | as needed | 10% | 191 x 112 x 6.8 | 49.85 g | 1.80 h
-terrain/hill_curve.3mf | as needed | 10% | 151.5 x 151.5 x 4.3 | 34.17 g | 1.15 h
-terrain/rolling_road.3mf | as needed | 10% | 191 x 112 x 4.2997 | 44.24 g | 1.53 h
-v5/cross.3mf | as needed | 10% | 191 x 191 x 2.8 | 56.14 g | 1.55 h
-v5/cross_crosswalk.3mf | as needed | 10% | 191 x 191 x 2.8 | 58.00 g | 1.70 h
-v5/curve.3mf | as needed | 10% | 151.5 x 151.5 x 2.8 | 31.27 g | 0.94 h
-v5/straight.3mf | as needed | 10% | 191 x 112 x 2.8 | 39.72 g | 1.15 h
-v5/straight_crosswalk.3mf | as needed | 10% | 191 x 112 x 2.8 | 40.59 g | 1.22 h
-v5/straight_half.3mf | as needed | 10% | 111 x 112 x 2.8 | 20.02 g | 0.67 h
-
-Complete overpass: 11 pieces, estimated 1647.93 g.
-Order: 1 - 2 - 3 - 4 - 5 - BRIDGE - 5 - 4 - 3 - 2 - 1.
-Rotate the opposite approach 180 degrees on the table; do not flip it over.
-Bridge locating pockets remain. Seat the deck on all four pads after positioning the lower road.
-
-立体交差の ramp_2〜5 と bridge_deck は旧版と同じです。印刷済みなら再利用できます。
-旧版の道路もそのまま接続できます。今後の印刷に、この平底版を使用してください。
-最初は直線1枚と ramp_1 を試し、接続・反り・第一層を確認してください。
+terrain/gentle_hill.3mf | 必要数 | 10% | 191 x 112 x 6.8 | 49.85 g | 1.80 h
+terrain/hill_curve.3mf | 必要数 | 10% | 151.5 x 151.5 x 4.3 | 34.17 g | 1.15 h
+terrain/rolling_road.3mf | 必要数 | 10% | 191 x 112 x 4.2997 | 44.24 g | 1.53 h
+v5/cross.3mf | 必要数 | 10% | 191 x 191 x 2.8 | 56.14 g | 1.55 h
+v5/cross_crosswalk.3mf | 必要数 | 10% | 191 x 191 x 2.8 | 58.00 g | 1.70 h
+v5/curve.3mf | 必要数 | 10% | 151.5 x 151.5 x 2.8 | 31.27 g | 0.94 h
+v5/straight.3mf | 必要数 | 10% | 191 x 112 x 2.8 | 39.72 g | 1.15 h
+v5/straight_crosswalk.3mf | 必要数 | 10% | 191 x 112 x 2.8 | 40.59 g | 1.22 h
+v5/straight_half.3mf | 必要数 | 10% | 111 x 112 x 2.8 | 20.02 g | 0.67 h
 v5/curve and terrain/hill_curve are historical 90-degree options; use flow/ for gentle bends.
-output/, reference/ and reference_components/ are NOT print parts.
-See README.md for assembly and validation limits.
+
+立体交差は11個、計約1,647.93 gの見積もりです。
+地面側から1 → 2 → 3 → 4 → 5 → 橋 → 5 → 4 → 3 → 2 → 1と並べます。
+反対側は同じ部品を台の上で180°回します。
+下道を先に置き、橋を4つの受け座へ載せます。橋の位置決め穴は残しています。
+
+ramp_2〜5とbridge_deckは旧版と同じ形状です。印刷済みなら再利用できます。
+旧版の道路も接続できます。新規の印刷に平底版を選べます。
+最初は直線1枚とramp_1を試し、接続、反り、第一層を確認してください。
+v5/curveとterrain/hill_curveは従来の90°カーブです。緩いカーブはflow/にあります。
+output/は確認・検査資料、reference/とreference_components/は生成用の入力です。

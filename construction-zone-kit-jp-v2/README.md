@@ -1,69 +1,59 @@
-# Construction-zone kit — Japan-reference v2
+# 日本の実物を参考にした工事現場セットv2
 
-Canonical revision: **construction-zone-kit-jp-v2**. The original `construction-zone-kit-v1` is unchanged.
+[模型一覧に戻る](../README.md)
 
-保存場所：`./construction-zone-kit-jp-v2`
+日本で販売・使用されている製品を参考にした、簡略化した工事小物の模型です。参考製品、元の寸法、印刷のために変更した部分は[参考資料](REFERENCES.md)に記録しています。旧v1とは別の改訂版です。
 
-This revision uses named products actually sold or used in Japan as design references. It is a simplified, nonfunctional miniature, not an exact product replica or a manufacturer-approved model. [REFERENCES.md](REFERENCES.md) records each source and deliberate departures.
+## 印刷する部品
 
-## Start here / 印刷するファイル
+`parts/`の本体12種類を、下の表の数量で計25個印刷します。収納箱を含む数です。`plates/`には6枚の単色・形状配置用3MFがあります。00は追加試験片、05は任意の収納箱です。
 
-- `parts/*.stl`: 12 main part types, 25 pieces including the organiser. Print the quantities below.
-- `plates/*.3mf`: six **geometry-only, single-material** print layouts. Plate 00 is an extra fit trial, not part of the 25-piece count. Plate 05 is optional storage.
-- `optional/sign_blank.stl` + `output/decals_100percent.svg`: an alternative to printing tiny raised Japanese lettering. Replace both sign bodies with this blank if using decals.
-- `output/assembly_VIEW_ONLY.3mf` and `output/storage_VIEW_ONLY.3mf`: assembled viewing scenes. **Do not print these scenes as supplied.**
-- `output/kit_preview.png`, `japanese_detail.png`: renderings of the actual exported meshes. Colours illustrate painting, not supplied multicolour printing instructions.
-
-3MFにはプリンター設定・サポート・G-codeを含めていません。プレビューの色は塗装例です。180×180 mmのベッドを仮定し、部品間隔5 mm・端から5 mm以上を確認しました。ブリムやサポート追加後の占有面積はスライサーで再確認してください。
-
-## Main parts / 数量・印刷姿勢での外形
-
-| STL stem | Qty | X × Y × Z mm | Notes |
+| 部品名 | 数 | 印刷時の外寸、mm | 内容 |
 |---|---:|---|---|
-| cone | 8 | 6 × 6 × 11 | Togu GSU-70R reference; red square base |
-| foot | 4 | 10 × 14 × 4 | Functional adapter, retains the v1 socket interface |
-| barrier | 4 | 19 × 8 × 13 | Togu AB-1 A-frame; fixed open, not hinged |
-| sign_work | 1 | 10.2 × 25 × 3.4 | Yellow SL-style 工事中 sign; print face up |
-| sign_closed | 1 | 10.2 × 25 × 3.4 | White SL-style 通行止 sign; print face up |
-| arrow_left | 1 | 14.1 × 5.6 × 7.6 | Low red/white ABS-RW-style board |
-| arrow_right | 1 | 14.1 × 5.6 × 7.6 | Opposite arrow, separate piece |
-| signal_stop | 1 | 11 × 33 × 9 | SO2501-DAR reference; print on its flat back |
-| signal_go | 1 | 11 × 33 × 9 | Same geometry; paint the active indication differently |
-| road_plate | 1 | 47.625 × 23.8125 × 1 | Japanese 5×10 steel plate; bevelled, thickened |
-| generator | 1 | 8 × 4.6 × 6.7 | Honda EU18i proportions; very small decorative prop |
-| storage_tray | 1 | 160 × 119.2 × 25.2 | MEIHO-inspired functional organiser; not 1:64 |
+| `cone` | 8 | 6 × 6 × 11 | トーグGSU-70Rを参考にした角底コーン |
+| `foot` | 4 | 10 × 14 × 4 | v1の差し込み寸法を維持した台座 |
+| `barrier` | 4 | 19 × 8 × 13 | トーグAB-1を参考にした開いた固定式バリケード |
+| `sign_work`・`sign_closed` | 各1 | 10.2 × 25 × 3.4 | 工事中・通行止の看板、表を上に印刷 |
+| `arrow_left`・`arrow_right` | 各1 | 14.1 × 5.6 × 7.6 | 赤白の低い矢印板 |
+| `signal_stop`・`signal_go` | 各1 | 11 × 33 × 9 | SO2501-DARを参考にした信号、背面を下に印刷 |
+| `road_plate` | 1 | 47.625 × 23.8125 × 1 | 5×10敷鉄板の模型 |
+| `generator` | 1 | 8 × 4.6 × 6.7 | Honda EU18iを参考にした小物 |
+| `storage_tray` | 1 | 160 × 119.2 × 25.2 | 明邦製品の構成を参考にした収納箱 |
 
-## Efficient print order / 無駄を減らす順番
+日本語の細い凸文字が難しい場合は、看板2枚を`optional/sign_blank.stl`へ置き換え、`output/decals_100percent.svg`のラベルを使えます。`output/assembly_VIEW_ONLY.3mf`・`storage_VIEW_ONLY.3mf`は組立・収納確認用です。`kit_preview.png`・`japanese_detail.png`の色は塗装例です。
 
-1. **00_fit_trial**: one cone, a work sign, three socket clearances and a test stem. Check the Japanese lettering, base stability and fit before batch printing.
-2. **01_cones_feet**: repeat the validated cone and foot geometry. Four existing v1 feet may replace the four new ones if the real fit is satisfactory.
-3. **02_signs_signals**: check the flat-back orientation, raised markings and solar-panel wedge. Use blank signs with decals if lettering is lost in slicing.
-4. **03_barriers_support_required**: start with one barrier. Add supports below the horizontal rails/apron and inspect removal strength before printing the remaining three.
-5. **04_equipment**: arrow boards, road plate and generator. Check the small handle opening and arrow-board hand slot in layer preview.
-6. **05_storage_optional**: print last, or keep the existing v1 tray. The new tray accommodates all 24 loose pieces by non-overlapping bounding-box checks; two cells remain spare.
+## 試し刷りから組み立てまで
 
-組立：看板2枚・信号機2本の4×3 mmの差込部を台座へ3 mm挿入します。標準穴は4.4×3.4 mm（片側0.2 mmクリアランス）。実機の収縮・押出量次第で変わるため、きつい場合は無理に押し込まず試験用の穴サイズを比較してください。Aバリケードと矢印板には別台座を使いません。旧版の連結機構は廃止しました。
+1. `00_fit_trial`でコーン、看板、隙間3種類の台座穴と試験支柱を確認します。文字、安定性、差し込みを見てから本番へ進みます。
+2. `01_cones_feet`でコーンと台座を印刷します。実物のはめ合いがよければ、v1の台座4個を再利用できます。
+3. `02_signs_signals`は背面を下に置き、凸文字と低いソーラーパネルのくさび形状を確認します。
+4. `03_barriers_support_required`はまず1個を試します。横棒・幕の下へサポートを追加し、除去時の破損を確認してから残り3個へ進みます。
+5. `04_equipment`で矢印板、鉄板、発電機を印刷します。小さな取っ手穴を層プレビューで確認します。
+6. `05_storage_optional`は最後に印刷するか、既存のv1収納箱を使います。計算上は24個の小物が干渉せず入り、2区画が余ります。
 
-## Printing and painting / 印刷上の注意
+看板2枚・信号2本の4 × 3 mmの支柱を、台座へ3 mm差し込みます。標準穴は4.4 × 3.4 mmで、片側の公称隙間0.2 mmです。旧部品との実際のはめ合いを試してください。バリケードと矢印板は自立式で、旧v1の連結機構はありません。
 
-- The supplied orientations put every individual STL at Z=0. Signs/signals lie on their backs; barriers, cones, arrow boards and generator stand on their bases.
-- **Barriers require support review and added supports.** Their rails span roughly 16 mm with thin legs; this is not a support-free design. Test support removal and strength before children handle them.
-- Fine glyph strokes, solar grid lines and generator vents are smaller than a typical 0.4 mm extrusion line. They may disappear or merge. A fine nozzle or decals may improve appearance, but no nozzle/layer/material combination has been physically validated here.
-- The SVG label sheet is 100 × 80 mm. Print at **100% / Actual size**, disable “Fit to page,” and measure the 20 mm calibration line. Japanese lettering is outlined and does not require the source font. Cut the two sign labels to 9 × 20.8 mm. Barrier labels are 17 × 3.7 mm; use thin film or paint because their surface is already raised.
-- STOP/GO models do not light up or switch mechanically. Their meshes are identical; red X versus blue-green up-arrow is a paint choice. Optional `30`/`00` stickers suggest a static waiting-time display.
-- The steel plate is free-standing, not connected to road-tile joints. Its top is 1 mm above the play surface; wheel passage and sliding resistance require an actual Tomica test.
+## 印刷と塗装
 
-**安全面：これは安全認証済みの玩具ではありません。小さな部品、折れやすい突起、取り外せるラベルがあります。3歳未満や物を口に入れる子には渡さず、大人の監督下で使用してください。印刷後にバリ・割れ・尖り・部品の脱落を確認してください。**
+全STLは指定姿勢でZ=0に置いてあります。コーン・矢印板・発電機・バリケードは底面、看板・信号は背面を下にします。バリケードの横棒は約16 mmをまたぐため、サポートを検討・追加して除去を試してください。
 
-## Validation boundaries / 検証範囲
+想定180 × 180 mmのベッドで部品間5 mm・端5 mm以上を確認しました。ブリムやサポートを追加した状態の範囲はスライサーで再確認します。3MFにはプリンター設定、サポート、G-code、材料の割り当てを含めていません。
 
-`output/validation.json` records dimensions, positive volume, consistent winding, one connected shell, closed edges, nondegenerate triangles, Z=0 and bed contact for all 16 STL variants. It also checks plate spacing, BOM counts, the insertion envelope and disassembled storage bounds. `output/import_validation.json` records Bambu Studio geometry imports, not slicing.
+文字の細線、パネル格子、発電機の通気口には0.4 mmの押出線幅より小さい部分があります。細いノズルやラベルも検討できますが、実際の組み合わせは未検証です。
 
-CAD/mesh checks do **not** prove printability, strength, physical fit, paint safety, toy safety, wheel clearance or material compatibility. No printer profile, G-code, physical print or assembly was tested. The nominal 1:64 scale excludes the reusable base adapters and functional storage tray; deliberate thickness/width changes are documented in REFERENCES.md.
+ラベル用SVGは100 × 80 mmです。実寸・100%で印刷し、20 mmの検尺線を測ります。看板ラベルは9 × 20.8 mm、バリケードは17 × 3.7 mmに切ります。日本語は輪郭化済みです。凸文字の上に重ねる場合は薄いラベルにしてください。
 
-## Rebuild
+信号2種類は同じメッシュで、上の赤い×と下の青緑の上矢印を塗り分けます。`30`・`00`は待ち時間表示用の静止ラベルです。鉄板の上面は置いた地面より1 mm高く、車輪通過と滑りは実車で確認します。
 
-Requirements: OpenSCAD, Python 3 with NumPy and Pillow. The Japanese CAD text uses macOS Hiragino Sans W8. Fonts are not included. On other systems install an appropriate licensed Japanese font and change `font_jp`/the label text font if required; rebuilding with another font can change glyph geometry. Existing STL files do not require any fonts.
+小さく折れやすい部品と剥がれるラベルがあります。安全認証済みの玩具ではありません。3歳未満や物を口へ入れる子には渡さず、大人がバリ・割れ・鋭い部分・脱落を確認してください。
+
+## 検証と再生成
+
+`output/validation.json`では16種類のSTLについて寸法、正の体積、面の向き、単一の閉じた殻、三角形、Z=0、接地、配置間隔、数量、支柱の差し込み範囲、収納外形を確認しています。`import_validation.json`はBambu Studioの形状読み込み記録です。
+
+ツールパス、実印刷、強度、はめ合い、塗料、車輪通過、実際の収納や小物の取り出しは未確認です。台座と収納箱は機能上の部品で、公称1/64の換算対象から除いています。
+
+生成にはOpenSCAD、Python 3、NumPy、Pillowを使います。日本語CAD文字はmacOSのヒラギノ角ゴシックW8を参照します。別環境で再生成する場合は使用可能な日本語フォントを指定してください。STLの印刷にはフォントは不要です。元のmacOSスクリプトはIntel版OpenSCADを`arch`経由で使い、収納箱はCGALで生成しています。
 
 ```sh
 python3 build.py
@@ -71,4 +61,4 @@ python3 tools/make_labels.py
 python3 tools/release.py
 ```
 
-The macOS scripts use the x86_64 OpenSCAD binary through `arch`; the tray uses CGAL to avoid a degenerate coplanar triangulation encountered in the other backend. Export logs are retained. The release script imports all plates with Bambu Studio, validates their mesh counts, then creates and tests the distributable ZIP. Downloaded reference photos/HTML remain local and are not redistributed in that ZIP.
+説明を更新した後も、配布ZIPとハッシュ一覧を更新してください。

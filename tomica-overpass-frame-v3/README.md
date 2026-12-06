@@ -1,4 +1,6 @@
-# トミカ用高架道路 v3 · Open-frame overpass
+# フレーム式の高架道路v3
+
+[模型一覧に戻る](../README.md)
 
 完成時の上側道路は **1,791 × 112 × 96.4 mm**。v2の坂の曲線、路面、車線、地上の接続、中央橋を引き継ぎ、2〜5段目の土台を路面パネルと左右の筋交い入りフレームに分けました。模型として試し刷りできる段階です。
 
@@ -20,11 +22,11 @@ Bambu Studio 02.09.01.70、A1、0.4 mmノズル、Generic PLA、テクスチャ�
 
 **印刷済み区間の刷り直しは不要です。** v2の完成済みの坂は番号ごとそのまま使えます。未印刷の区間だけv3の同番号のパネルとフレーム2個にします。1段目と中央橋のSTLはv2と同一です。下道は既存の v5 直線を使います。
 
-## Slicer settings
+## スライサーの設定
 
-Use the supplied STL orientations at 100% scale. Center each item on the plate. Layer height 0.20 mm, 3 walls, 5 top layers (minimum 1 mm), 3 bottom layers, gyroid infill, brim off. Set infill to 5% for each new panel and frame, 10% for ramp_1, and 15% for bridge_deck. **Only ramp_1 uses support** (normal auto, snug, build plate only) for its inherited 1.2 mm underside recess. Remove that support before joining the ground road. All eight new part types sliced with supports off and an empty plate-warning field.
+STLを同梱姿勢・100%で読み込み、各部品をプレート中央へ置きます。積層0.20 mm、壁3周、上面5層・最小厚1 mm、底面3層、ジャイロイド、ブリム無効で比較しています。インフィルは新しいパネルとフレームが5%、`ramp_1`が10%、`bridge_deck`が15%です。`ramp_1`だけは元の深さ1.2 mmの裏面凹みに、通常・自動・スナッグ・ビルドプレート限定のサポートを使います。地上道路と接続する前に除去してください。新しい8種類はサポート無効でスライスし、プレート警告はありませんでした。
 
-Panels print with their inclined underside rotated onto the bed. Each panel has four small underside key sockets measuring 9.6 × 4.6 mm in plan; check their bridged roofs after printing. Frames print on their broad side. The bridge has four inherited underside sockets. The largest new panel footprint is 193.75 × 112 mm. All files fit individually on an assumed 220 × 220 mm usable bed with 5 mm edge allowance. Paint the raised markings after printing if desired.
+パネルは傾斜した裏面をベッドへ向けた姿勢、フレームは広い側面を下にして印刷します。パネル裏には平面寸法9.6 × 4.6 mmのキー穴が4か所あり、印刷後に天井のブリッジを確認します。橋にも従来の穴が4か所あります。新しいパネルの最大占有範囲は193.75 × 112 mmで、想定220 × 220 mmベッドに各部品を個別配置し、端に5 mmの余裕を確保できます。白線は印刷後に塗装できます。
 
 ## 組み立て
 
@@ -45,8 +47,10 @@ Panels print with their inclined underside rotated onto the bed. Each panel has 
 | 中央橋の継ぎ目間 | 160 mm | 10.24 m | v2の参考橋17.2 mを玩具用に短縮 |
 | 片側の坂の長さ | 800 mm | 51.2 m | v2と同じ。最大勾配15.56% |
 
-Upper-route footprint is approximately 0.201 m², excluding the crossroad. The pier frames are a new toy-scale structure. The original bridge reference informed the road-over-road layout. The panel is at least approximately 3.5 mm thick outside the key sockets; the side supports leave a roughly 92 mm transverse span between upper chords. The center bridge seats on four 12.4 × 12 mm pads.
+下道を除く上側道路の設置面積は約0.201 m²です。フレームは模型用の新設計で、実橋は道路が道路をまたぐ構成の参考にしています。パネルはキー穴以外で約3.5 mm以上の厚みを持ち、左右フレームの上弦材の間は約92 mmです。中央橋は12.4 × 12 mmの受け座4か所に載ります。
 
-Every printable STL passed single-shell closure, edge orientation, volume, bed-contact and bounding-box checks. Intersections were checked for new and mixed v2/v3 ramp joints, frame seats, five bridge lift positions and the 129 mm-wide crossing corridor. Exported wheel tracks were sampled every 0.2 mm. The ideal 70 × 35 mm car with 40 mm wheelbase and 2 mm ground clearance retained about 1.68 mm minimum clearance in both lanes. Physical print, joint fit, deck deflection, frame strength and rolling performance remain untested.
+全印刷用STLについて、単一の閉じた立体、辺の向き、体積、ベッド接触、外寸を検査しました。新部品同士とv2・v3混在の継手、フレームの着座、橋の5段階の持ち上げ位置、幅129 mmの横断通路で干渉を確認しています。車輪位置のメッシュを0.2 mm間隔で調べ、70 × 35 mm、ホイールベース40 mm、最低地上高2 mmの理想化した車が、両車線で最小約1.68 mmの余裕を保つ計算結果です。実印刷、接続、橋のたわみ、フレーム強度、車の転がりは未確認です。
 
-**Files.** Print the STLs in `parts/`. The two PNGs in `output/` show assembled print meshes; JSON files contain per-part weights, dimensions and numerical checks. `model.scad` is the editable panel/frame source. Keep `source/` beside it for its original v2 input meshes. Set stage to 2–5, piece to "panel" or "frame", and print_pose to true before exporting. The geometry uses millimeters.
+## ファイルと編集
+
+印刷は`parts/`のSTLを使います。`output/`の2枚のPNGは出力メッシュの組立図、JSONは部品ごとの重量・寸法・検査記録です。編集用の`model.scad`は、隣に置いた`source/`のv2入力メッシュを使います。書き出し時は`stage`を2〜5、`piece`を`"panel"`または`"frame"`、`print_pose`を`true`にします。単位はmmです。

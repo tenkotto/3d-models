@@ -1,33 +1,37 @@
-# Japanese references and scale audit
+# 工事道路の参考資料と縮尺
 
-Reference review: 2026-11-23. The Japanese real-world references are the steel plate, blue water pipe and temporary roadwork-covering concept. The road base is an original functional play/display fixture, not a replica of a particular construction site.
+[模型の説明に戻る](README.md)
 
-| Element | Model mm | Implied full size at 1:64 | Reference / verdict |
+2026年11月23日に確認した資料です。鉄板、青い水道管、仮復旧で穴を覆う構成を参考にしています。道路本体とアプローチは、台の上で遊ぶための独自の設計です。
+
+| 項目 | 模型寸法、mm | 1/64換算 | 根拠・変更点 |
 |---|---|---|---|
-| Steel plate plan | 47.625 × 23.8125 | 3048 × 1524 mm | Matches Japanese 5×10 plate plan; plausible at scale |
-| Plate thickness | 1 | 64 mm | Actual reference 22 mm; deliberately 2.91× scale thickness for printing |
-| Blue pipe OD | 2.8125 | 180 mm | Matches DN150 water-distribution PE pipe outside diameter |
-| Collars | Ø3.6 × 2 long | Ø230.4 × 128 mm | Simplified connection cues; not a dimensionally verified fitting model |
-| Work opening | 19 × 42 | 1.216 × 2.688 m | Original scene composition; no surveyed excavation dimensions, uncertain as a specific site replica |
-| Excavation depth | 4.4 below deck | 281.6 mm | Deliberately shallow cutaway; not representative of prescribed pipe cover or an engineered excavation |
-| Road width | 112 | 7.168 m | Chosen to match the existing model road width; original 2-lane scenery, not a surveyed road |
-| Stripe width | 2 | 128 mm | Plausible visual line width; exact pattern/spacing is a toy layout, not a road-marking compliance claim |
-| Raised base / approaches | 160 × 112 × 6.7 overall | Not interpreted literally | Functional floor-use support and approaches, exempt from literal terrain scale |
+| 鉄板の平面 | 47.625 × 23.8125 | 3,048 × 1,524 mm | 日本の5×10敷鉄板と一致 |
+| 鉄板の厚さ | 1 | 64 mm | 参考製品22 mmに対し、模型の厚みを約2.91倍に拡大 |
+| 青い管の外径 | 2.8125 | 180 mm | DN150水道配水用ポリエチレン管の外径 |
+| 継手 | 直径3.6 × 長さ2 | 直径230.4 × 長さ128 mm | 形状を簡略化した接続の表現 |
+| 開口 | 19 × 42 | 1.216 × 2.688 m | 街の構成に合わせた独自寸法 |
+| 穴の深さ | 路面から4.4 | 281.6 mm | 管を見せるための浅い切り欠き |
+| 道路幅 | 112 | 7.168 m | 既存の2車線道路に合わせた幅 |
+| 白線幅 | 2 | 128 mm | 見た目を合わせた模型用の配列 |
+| 台座と坂 | 全体160 × 112 × 6.7 | 直接の換算対象外 | 台の上で車を通すための機能部 |
 
-## Sources
+## 出典
 
-- [ジェコス：敷鉄板](https://www.gecoss.co.jp/products_service/products/kozai/shikiteppan/) lists the 5×10 plate as 1524 × 3048 × 22 mm. The existing JP v2 miniature is preserved byte-for-byte; its bevel and enlarged lifting holes remain print-oriented simplifications.
-- [クボタケミックス：水道配水用ポリエチレン管](https://www.kubota-chemix.co.jp/product/pickup/hppe.html) identifies the Japanese blue water-distribution pipe family. Its [installation manual, water PE section](https://www.kubota-chemix.co.jp/dcms_media/other/A21_%E6%96%BD%E5%B7%A5%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB_%E6%B0%B4%E9%81%93PE.pdf) lists DN150 outside diameter 180 mm. The model uses that OD but makes the pipe solid and partly buried, with simplified collars.
-- [国土交通省：土木工事安全施工技術指針掲載文](https://www.mlit.go.jp/notice/noticedata/sgml/012/74000345/74000345.html) discusses temporary road restoration and, in limited situations, steel-plate covering, transition treatment and prevention of plate movement. This is evidence of a real Japanese roadwork practice, **not engineering approval for this toy geometry**. The detachable plate and finger scoops deliberately prioritise play access.
+- ジェコスの敷鉄板資料には、5×10の寸法を1,524 × 3,048 × 22 mmと記載しています。模型は工事セットv2の鉄板をバイト単位で再利用し、周囲の面取りと拡大した吊り穴も引き継いでいます。 [ジェコスの敷鉄板](https://www.gecoss.co.jp/products_service/products/kozai/shikiteppan/)
+- クボタケミックスの資料を青い水道配水用ポリエチレン管の参考にしています。施工マニュアルのDN150外径180 mmを使い、模型では中実・一部埋設・簡略化した継手に変更しています。 [製品案内](https://www.kubota-chemix.co.jp/product/pickup/hppe.html)・[施工マニュアル](https://www.kubota-chemix.co.jp/dcms_media/other/A21_%E6%96%BD%E5%B7%A5%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB_%E6%B0%B4%E9%81%93PE.pdf)
+- 国土交通省の指針は、仮復旧、条件に応じた鉄板覆工、段差処理、鉄板の移動防止を説明しています。模型の着脱鉄板と指用の逃げは遊びやすさのための設計で、実際の土木施工の承認を意味しません。 [土木工事安全施工技術指針](https://www.mlit.go.jp/notice/noticedata/sgml/012/74000345/74000345.html)
 
-## Release decisions
+## 設計上の判断と確認状況
 
-The scale-audit workflow caused the first ramp to be rejected: a 48 mm approach produced a negative bumper-clearance result for the assumed car. The released 64 mm approaches yield approximately 0.39 mm minimum sampled clearance. Exact toy dimensions were not supplied, so the physical route remains unverified.
+初案の長さ48 mmの坂は、想定車のバンパーが接触する計算結果だったため不採用です。長さ64 mmへ変更し、最小の計算余裕は約0.39 mmになりました。実物の車の寸法・走行は未確認です。
 
-Existing prints are preserved: no old source, road connector or plate was altered. The new tile is standalone, with no mechanical v5-road join. Original JP v2 plate SHA-256:
+元の道路継手・鉄板・既存部品は変更していません。この模型は独立配置用で、v5道路への機械的な継手を持ちません。再利用した工事セットv2鉄板のSHA-256は次のとおりです。
 
-`c273ded45cf6c345637e88fd56a2db51f9fed366e5ef55ea90fc3ddc2df03a90`
+```text
+c273ded45cf6c345637e88fd56a2db51f9fed366e5ef55ea90fc3ddc2df03a90
+```
 
-The mechanism has no hinge, spring, magnet, loose fastener or inaccessible service cavity. Removal is a straight lift; optional coupon testing comes before the full road. This reduces complexity but does not certify finger safety, strength, fatigue or suitability for children. Plate flexure under wheel loads and the ability to grip its edge require a real print test.
+鉄板は真上へ持ち上げて外します。ヒンジ、ばね、磁石、別体の小さな固定具、手の届かない内部機構はありません。試験片で載り方を試してから本体へ進めます。車輪荷重でのたわみ、縁のつまみやすさ、指の安全性、強度、疲労、子供が使う適性は実印刷で確認が必要です。
 
-See `output/scale_audit.json` for deterministic conversion/bed checks and `output/validation.json` for mesh, ramp, clearance, import and motion-check results. Release verdict: **ready for test print**.
+換算とベッド範囲は`output/scale_audit.json`、形状・坂・クリアランス・読み込み・着脱の結果は`output/validation.json`にあります。現時点は試し刷りの段階です。

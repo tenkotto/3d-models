@@ -1,94 +1,86 @@
-# Flat-bottom Tomica roads / 道路の裏面を平らにした修正版
+# 道路の裏面を平らにした修正版
 
-Canonical folder:
-`./tomica-road-flat-bottom-v1`
+[模型一覧に戻る](../README.md)
 
-**Use `parts/` for new prints.** This collection fills the inherited 1.2 mm underside recesses in 12 road types. It also includes five unchanged overpass types so the complete overpass can be assembled from one folder. All 17 main types were sliced with **supports OFF**, with no support paths and no per-plate warnings under the documented comparison profile. Physical printing is not yet verified.
+12種類の道路に残っていた深さ1.2 mmの裏面凹みを埋めた版です。立体交差をこのフォルダだけでそろえられるよう、変更していない高架部品5種類も含めています。使いたい部品を`parts/`から選んでください。既存の道路・印刷済み部品と組み合わせる形状を維持しています。
 
-裏面の凹みを埋め、道路の接続穴・低い接続用の段・道路面の高さを維持しました。元のフォルダと印刷済みの部品はそのまま使えます。全種類を印刷する必要はありません。使いたい道路だけを選んでください。
+![出力STLの裏面比較](output/underside_before_after.png)
 
-![Actual STL underside comparison](output/underside_before_after.png)
+17種類全てを、後述の比較条件でサポート無効のままスライスし、サポート経路・プレート警告はゼロでした。実際の印刷・はめ合い・強度は未確認です。
 
-## Print files / 印刷用ファイル
+## 印刷ファイルと数量
 
-Every `.3mf` has an equivalent `.stl`; they are alternatives, not extra pieces. The 3MF files contain geometry only. Apply the settings below in your own slicer.
+同名のSTLと3MFから一方を選びます。3MFには形状を収録しているので、スライサーで設定を指定してください。
 
-| Folder | Files, without extension | Change / quantity |
+| フォルダ | 拡張子を除く部品名 | 内容・数量 |
 |---|---|---|
-| `parts/v5/` | `straight`, `straight_half`, `straight_crosswalk`, `cross`, `cross_crosswalk`, `curve` | Six existing flat-road varieties; choose quantities for your layout |
-| `parts/flow/` | `bend_left_15`, `bend_right_15` | Gentle 15-degree modules; L + L makes 30 degrees, L + R makes an S bend |
-| `parts/terrain/` | `gentle_hill`, `rolling_road`, `hill_curve` | Existing height variations, now with flat undersides |
-| `parts/overpass/` | `ramp_1` | Revised flat underside; print 2 for a full overpass |
-| `parts/overpass/` | `ramp_2`, `ramp_3`, `ramp_4`, `ramp_5_abutment` | Unchanged copies; print 2 each for a full overpass |
-| `parts/overpass/` | `bridge_deck` | Unchanged copy; print 1 for a full overpass |
+| `parts/v5/` | `straight`・`straight_half`・`straight_crosswalk`・`cross`・`cross_crosswalk`・`curve` | 標準道路6種類。配置に必要な数 |
+| `parts/flow/` | `bend_left_15`・`bend_right_15` | 左2枚で30°、左と右でS字 |
+| `parts/terrain/` | `gentle_hill`・`rolling_road`・`hill_curve` | 丘、2つの起伏、起伏付きカーブ |
+| `parts/overpass/` | `ramp_1` | 裏面を修正した最下段。立体交差では2個 |
+| `parts/overpass/` | `ramp_2`・`ramp_3`・`ramp_4`・`ramp_5_abutment` | 従来と同じ形状。立体交差では各2個 |
+| `parts/overpass/` | `bridge_deck` | 従来と同じ橋。立体交差では1個 |
 
-`curve` and `hill_curve` are the historical 90-degree versions, included only as repaired existing options. For the gentler bends you prefer, use `parts/flow/`. No new 90-degree road design was added.
+`curve`・`hill_curve`は従来の90°カーブを修正したものです。緩いカーブには`parts/flow/`を使えます。
 
-**立体交差は計11個です。** 地面側から `1 → 2 → 3 → 4 → 5 → 橋 → 5 → 4 → 3 → 2 → 1` の順に並べます。反対側の坂道は同じ部品をテーブル上で180度回転し、裏返さずに使います。下の道路を先に置き、橋を最後に4つの受け座へ上から載せます。
+立体交差は計11個です。下道を先に置き、地面から`1 → 2 → 3 → 4 → 5 → 橋 → 5 → 4 → 3 → 2 → 1`の順に並べます。反対側の坂は台の上で180°回し、橋を最後に4つの受け座へ載せます。
 
-The bridge deck intentionally retains its 2.3 mm-deep locating pockets and existing edge details. **It is not a completely featureless flat underside.** Those pockets locate the removable deck on its pegs; they were sliced without supports in the stated profile. They should not be filled. The assembled upper route is 1791 mm long, 112 mm wide and 96.4 mm high. Lower-road clearance is nominally 72 mm above asphalt / 71.6 mm above raised markings.
+橋の下面には深さ2.3 mmの位置決め穴を残しています。この穴は取り外す橋の位置を決めるためのもので、埋めずに使います。上側の全長は1,791 mm、幅112 mm、高さ96.4 mm。下道路面から橋裏は公称72 mm、凸白線上からは71.6 mmです。
 
-## What changed / 修正内容
+## 修正した形状
 
-- The road body's section at Z=2 mm is extended down to the bed to fill the nonfunctional underside cavity. Existing low connector ledges remain at their original height.
-- Overlapping road and marking shells in the two crosswalk inputs are united into one closed mesh.
-- The four-way crosswalk originally had white-stripe overhangs across connector openings. Only the unsupported portions outside the road body's outline are trimmed, so the openings remain usable. Small unsupported corner remnants in the two historical curve types are also trimmed.
-- Road profiles, lane widths, main dimensions and markings on the supported road surface remain unchanged within the mesh tolerances in `output/validation.json`.
+- Z=2 mmの道路本体の断面をベッドまで延ばし、裏面凹みを埋めました。低い接続段と穴は元の高さ・形状を残しています。
+- 横断歩道2種類で重なっていた道路と白線の殻を、一つの閉じたメッシュへ統合しました。
+- 四面横断歩道の接続開口上に張り出していた白線を、道路本体の外側にある未支持部分に限って切り取りました。従来の2種類のカーブの隅に残る小さな未支持部分も切り取っています。
+- 路面の形状、車線幅、主な寸法、道路本体上の白線は、`output/validation.json`の数値許容範囲で維持しています。
 
-接続穴を埋めて大きな板にしたわけではありません。直線・坂道・緩いカーブの互換性を保つため、穴の形状と接続用の段を確認しています。旧版をすでに印刷していれば、交換は必須ではありません。今後の印刷にこの平底版を使ってください。
+旧版の印刷済み部品を置き換える必要はありません。新しく印刷する道路に、この版を選べます。
 
-## Print settings / サポートを付けない設定
+## 印刷設定
 
-Comparison profile: Bambu Studio 02.09.01.70, assumed Bambu A1, 0.4 mm nozzle, Generic PLA, textured PEI plate, 0.2 mm layers, 3 walls, 5 top layers / minimum 1 mm top thickness, 3 bottom layers, gyroid infill. The user's actual printer is unconfirmed.
+比較条件はBambu Studio 02.09.01.70、想定Bambu A1、0.4 mmノズル、Generic PLA、テクスチャードPEI、0.2 mm積層、壁3周、上面5層・最小厚1 mm、底面3層、ジャイロイドです。
 
-| Parts | Infill | Supports |
+| 部品 | インフィル | サポート |
 |---|---:|---|
-| v5, flow, terrain, overpass `ramp_1` | 10% | **OFF** |
-| Overpass `ramp_2–5` | 5% | **OFF** |
-| `bridge_deck` | 15% | **OFF** |
+| 標準道路・緩いカーブ・起伏・`ramp_1` | 10% | 無効 |
+| 高架の`ramp_2`〜`ramp_5_abutment` | 5% | 無効 |
+| `bridge_deck` | 15% | 無効 |
 
-Keep the supplied orientation, Z=0, and 100% scale. Each part fits an assumed 220 × 220 mm bed with at least 5 mm margin; some do not fit a 180 mm bed. Actual per-file dimensions and grams are listed in `PRINT_SETTINGS.txt` and `output/validation.json`. Do not scale connectors to fit a smaller printer.
+同梱姿勢、Z=0、100%で使います。各部品は想定220 × 220 mmベッドに端5 mm以上の余裕で個別配置できます。一部は180 mm角に入りません。実寸と重量は`PRINT_SETTINGS.txt`・`output/validation.json`にあります。
 
-No brim was used for the controlled comparison; add one only if your own adhesion requires it and account for the additional material. Single-colour printing followed by painting the lines avoids multi-colour purge waste. The slope markings cannot all be coloured correctly by one fixed-height filament swap.
+比較ではブリムを使っていません。実機で必要なら追加し、増える材料も見込んでください。単色で印刷後に白線を塗る方法なら、多色パージを抑えられます。斜面の線は一定高さで1回色替えするだけでは塗り分けられません。
 
-サポートを付けた旧版 `ramp_1` は約63.91 g、新しい平底版はサポートなしで約63.30 gというスライス見積もりです。立体交差全11個は約1,648 gです。一般の薄い道路は肉抜きを埋める分、材料が増える場合があります。全道路の材料が減るという意味ではありません。
+旧`ramp_1`のサポート込み約63.91 gに対し、平底版はサポートなし約63.30 g、立体交差全11個は約1,647.93 gの見積もりです。薄い一般道路は凹みを埋める分だけ材料が増える場合があります。材料・時間はスライサーの計算値です。
 
-These are slicer estimates, not measured print weights. Inspect the first layer and top closure on your printer. Start with one straight road and the revised `ramp_1` against an existing road; check the connector fit and remove elephant foot if present. For the overpass, test both abutments with the deck before printing the complete approach set. Fit, warping, strength and child-play durability remain unverified.
+初回は直線1枚と`ramp_1`を既存道路に接続し、第一層・天面・反り・象足・継手を確認します。高架は左右の橋台と橋を先に試し、その後に坂全体を印刷してください。
 
-## Scale, function and reference audit
+## 縮尺と参考資料
 
-This is an underside manufacturing revision of the existing 1:64 scenery. No new full-size survey or exact-replica claim is made. Existing Japanese references are retained: the rolling-road character of [上富良野・ジェットコースターの路](https://www.visit-hokkaido.jp/spot/detail_10167.html), the winding-road character of [芦ノ湖スカイライン](https://www.ashinoko-skyline.co.jp/about/route/), and the abutment/deck arrangement of [飯田市・市道伊賀良505号橋](https://www.ccer.co.jp/works/?id=works-11). The toy geometry is adapted to existing connectors and vehicles.
+公称1/64の既存道路の底面を修正した版です。形状の参考は、上富良野の起伏道路、芦ノ湖スカイラインのカーブ、市道伊賀良505号橋の橋台と橋の構成を引き継いでいます。 [上富良野の道路](https://www.visit-hokkaido.jp/spot/detail_10167.html)・[芦ノ湖スカイライン](https://www.ashinoko-skyline.co.jp/about/route/)・[市道伊賀良505号橋](https://www.ccer.co.jp/works/?id=works-11)
 
-| Feature | Model | At 1:64 | Reference / verdict |
+| 項目 | 模型 | 1/64換算 | 扱い |
 |---|---:|---:|---|
-| Nominal straight connection pitch | 160 mm | 10.24 m | Existing system retained |
-| Standard road width | 112 mm | 7.168 m | Existing two-lane scene size retained |
-| Overpass nominal clearance | 72 mm | 4.608 m | Existing geometry retained; measure actual tall toys |
-| Filled underside depth | 1.2 mm | 76.8 mm | Manufacturing feature, not a full-size road detail |
+| 標準直線の接続ピッチ | 160 mm | 10.24 m | 既存仕様を維持 |
+| 標準道路の幅 | 112 mm | 7.168 m | 既存の2車線道路に合わせた幅 |
+| 高架の下側クリアランス | 72 mm | 4.608 m | 背の高い車は実測が必要 |
+| 埋めた裏面の深さ | 1.2 mm | 76.8 mm | 造形上の変更 |
 
-The CAD scale-audit review focused on unchanged routes/heights, unobstructed connectors, flat bed contact, existing deck access and print completeness. Filling the underside does not change the previously evaluated ramp slopes or upper vehicle paths. The bridge remains removable and gravity-seated; no latch or load rating is added. The long approach footprint remains a layout constraint. This is suitable for a **test print**, not physically approved as a finished toy.
+坂の勾配と上面の車両経路、橋の取り外しは従来の構成を保っています。長い進入路の設置範囲と、橋が自重で載ることを考慮してください。
 
-## Verification / 検証範囲
+## 検証範囲
 
-1. **CAD/source:** original STL inputs are frozen under `reference/`. Boolean checks compare the modified shape with those inputs: permitted fill below the old cavity ceiling, retained road surfaces, and the combined low/high connector outline. The crossed white-stripe overhang is explicitly excluded from preservation outside the road outline.
-2. **Meshes/bed:** all 17 main types have a closed, consistently oriented single shell, finite nondegenerate faces, Z=0 and checked dimensions. Road-bottom maps at 0.5 mm spacing show no recesses. Exact downward-facing triangles are also checked; remaining boundary slivers are under 0.0002 mm wide, from float32 export/welding. Bridge locating pockets are the documented exception.
-3. **Slicing:** all 17 types completed toolpath generation with supports OFF, zero support-feature time and empty per-plate warning fields under the stated profile. The output geometry hashes are matched to the sliced files.
-4. **Physical print/fit:** not performed.
-5. **Motion/strength/play:** not physically tested. A slicer pass does not establish strength or child safety.
+1. **CAD・ソース**では`reference/`の固定入力と比較し、凹み天井より下の充填、路面、継手の低い部分と高い部分の輪郭を確認しています。道路本体外へ張り出した白線は維持対象から除いています。
+2. **メッシュ・ベッド**では17種類の単一の閉じた形状、面の向き、有限座標、三角形の面積、Z=0、外寸を確認しています。底面は0.5 mm間隔で凹みゼロを確認し、下向き三角形も調べています。境界に残る数値誤差片は幅0.0002 mm未満です。橋の位置決め穴は意図して残しています。
+3. **スライサー**では17種類でツールパス生成を完了し、サポート無効、サポート時間ゼロ、プレート警告ゼロを確認しています。出力形状のハッシュとスライス対象を照合しています。
+4. **実印刷・はめ合い・走行・強度・使用時の確認**は未実施です。
 
-The mesh weld uses a 0.0001 mm grid. Collinear zero-area triangles are repaired by splitting an adjacent edge while retaining meaningful vertices; any additional edge collapse must preserve all incident face planes and orientation. Cleanup is logged. Whole-surface Boolean numerical residues are bounded at 0.2 mm³, independently checked against sampled top-height differences below 0.0002 mm. These numerical thresholds are not physical fit clearances.
+メッシュ溶接には0.0001 mm格子を使います。一直線上の面積ゼロの三角形は周辺の辺を分割して修復し、意味のある頂点を残します。追加の辺縮約では、周囲の面と向きを保ちます。全体のブーリアン演算残差は0.2 mm³以内、上面高さのサンプル差は0.0002 mm未満で検査しています。これらは数値処理の許容値です。
 
-## Files and rebuilding
+## ファイルと再生成
 
-- `parts/`: the only main print files; use the table above for quantities.
-- `output/underside_before_after.png`: actual underside comparison.
-- `output/parts_overview.png`: right-side-up views of the 12 revised road types; suggested paint only.
-- `output/validation.json`: mesh, underside, surface-preservation and slicer evidence.
-- `reference/`, `reference_components/`: source inputs, not additional prints.
-- `output/*DIAGNOSTIC.stl`: geometry differences, never print these.
-- `slicing/runs/`: local benchmarking data. Machine-specific G-code and caches are excluded from the ZIP and are not print deliverables.
+`parts/`が印刷用、`output/underside_before_after.png`が底面比較、`parts_overview.png`が修正12種類の上面、`validation.json`が検査記録です。`reference/`・`reference_components/`は入力データ、`DIAGNOSTIC`のSTLは形状差分、`slicing/runs/`は比較記録です。
 
-Rebuild with OpenSCAD, Bambu Studio, NumPy and Pillow available on this Mac:
+元のmacOS環境ではOpenSCAD、Bambu Studio、NumPy、Pillowを使います。入力形状を収録しているので、元の隣接フォルダを参照せずに形状を再生成できます。
 
 ```sh
 python3 build.py
@@ -98,4 +90,4 @@ python3 preview.py
 python3 package.py
 ```
 
-`build.py` supplies the correct source components and per-part clipping options to `model.scad`. The included frozen inputs let the archive rebuild without relying on the original sibling kit directories. Generic geometry-only 3MFs do not contain your printer settings or ready-to-run G-code.
+`build.py`が`model.scad`へ部品別の入力と切り取り条件を渡します。説明や部品を変更した後は、ZIPとハッシュ一覧も更新してください。

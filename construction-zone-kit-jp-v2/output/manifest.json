@@ -1,11 +1,11 @@
 {
   "README.md": {
-    "bytes": 7584,
-    "sha256": "aef319f8eaddb85b03ae76d6470b829a20afce2c6187307107cfd62a6a4c5e0f"
+    "bytes": 5936,
+    "sha256": "4824fd65cf5c076566c28526e0a2a314f9b8b3f2332e5fbf4074e7445d605b44"
   },
   "REFERENCES.md": {
-    "bytes": 7784,
-    "sha256": "2b18bc21e7f7274c2eee6a5c68ef49a9bdbcdbb3f9db5483c564df3c66cbd2d7"
+    "bytes": 6144,
+    "sha256": "bb327f833f093b128050fd8596bbe45b8df3480befe17af7180d1df051d7dbd2"
   },
   "build.py": {
     "bytes": 12796,

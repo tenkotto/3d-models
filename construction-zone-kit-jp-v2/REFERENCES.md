@@ -1,40 +1,43 @@
-# Reference and scale audit / 実物との対応
+# 工事小物の参考資料と縮尺
 
-Reviewed 2026-11-23. Reference dimensions below are real-product dimensions, in millimetres. This kit is **reference-based simplification**, not a dimensionally exact replica. Product names identify references; logos and manufacturer photographs are not included in the distributable model package.
+[模型の説明に戻る](README.md)
 
-今回の方針：外観の出発点を日本で実在する製品に揃え、実物の比率を1/64へ換算。その後、印刷・強度・旧部品との接続に必要な変更だけを明記しています。収納容器と差込台座は模型の縮尺対象外です。
+2026年11月23日に確認した、実在する日本の製品と模型の対応です。寸法はmmです。製品の外観と比率を出発点にし、造形、強度、既存の台座への接続に必要な変更を記録しています。メーカー公式の模型としての承認は受けていません。
 
-| Part / actual reference | Reference size | Exact 1:64 | Delivered dimensions / deliberate changes |
+## 製品と模型の寸法
+
+| 部品・参考製品 | 実物寸法 | 厳密な1/64換算 | 模型の寸法と変更点 |
 |---|---|---|---|
-| Cone — トーグ GSU-70R | 380 square × H700 | 5.938 square × H10.938 | 6 square × H11. Plain red, square base and tapered body; solid rather than hollow. |
-| A-frame barrier — トーグ AB-1 | W1200 × D500 × H800 | 18.75 × 7.813 × 12.5 | 19 × 8 × 13. Thickened 1.4 mm legs, fixed-open frame, raised striped apron and 安全＋第一. No working hinges or replaceable apron. |
-| Work sign — 仙台銘板 SL-11 工事中 | Panel W550 × H1400; listed frame H1550 | Panel 8.594 × 21.875; frame H24.219 | Coloured panel 9 × 20.8; body/frame 10.2 × 25; with socket adapter H26. Panel height shortened 4.9% to clear the reusable base. Enlarged margins and 3 mm backing. Yellow, red vertical text, worker/diamond symbol. |
-| Closed sign — 仙台銘板 SL-2A 通行止 | Panel W550 × H1400 | 8.594 × 21.875 | Same panel dimensions. White, red vertical text and circle/cross symbol; tiny text within symbol omitted. Separate sign, not reversible English signage. |
-| Arrow board — 安全興業 ABS-RW 矢印君 | W900 × H450; depth not confirmed | W14.063 × H7.031 | 14.1 × 5.6 × H7.6. Red/white low board, top handle slot, filled wedge instead of thin folding rear legs. Depth is a print-stability choice, not verified scale geometry. |
-| Temporary signal — ティオック SO2501-DAR | W540 × D600 × H2100; lamps φ250 | 8.438 × 9.375 × 32.813; lamps φ3.906 | Head W8.4, overall W11 from enlarged solar panel; assembled H34. Lamps φ4.7, backing/stand thickened. Two lamps: red X above blue-green up-arrow, counter below, low angled solar panel. Adapter footprint 10 × 14 and solid wedge are functional simplifications. |
-| Generator — Honda EU18i | L509 × W290 × H425 | 7.953 × 4.531 × 6.641 | 8 × 4.6 × 6.7. Red/black suitcase-style silhouette, carry handle, cap, recessed end and vents. Controls, fasteners, lettering and exact casing curvature are simplified. |
-| Road plate — Japanese 5×10 敷鉄板 | 3048 × 1524 × T22 | 47.625 × 23.813 × T0.344 | Exact plan size; T1 for handling, bevelled perimeter with 0.4 mm edge and two φ1.4 lifting holes. Thickness is 2.91× scale value. Hole placement/detail is simplified. |
-| Storage — 明邦 フリーケースNo.1200ND | 255 × 190 × 40 | Not applicable | 160 × 119.2 × 25.2 functional organiser. Similar rectangular four-row organisation, but fixed eight-cell partitions, no lid/hinge/latch. It is not 1:64 street scenery. |
-| Socket foot | No standalone product-replica claim | Not applicable | v1-compatible 10 × 14 × 4 adapter with a 4.4 × 3.4 socket. Grey base is an explicit assembly aid, not a replica of the real steel sign/signal legs. |
+| コーン・トーグGSU-70R | 底380角 × 高700 | 5.938角 × 高10.938 | 6角 × 高11。赤い角底と先細り形状を中実で表現 |
+| バリケード・トーグAB-1 | 幅1,200 × 奥行500 × 高800 | 18.75 × 7.813 × 12.5 | 19 × 8 × 13。脚を1.4 mmに太くし、開いた姿勢で固定。縞模様の幕と「安全＋第一」を凸で表現 |
+| 工事中看板・仙台銘板SL-11 | 看板幅550 × 高1,400、掲載枠高1,550 | 看板8.594 × 21.875、枠高24.219 | 色面9 × 20.8、本体10.2 × 25、台座込み高さ26。高さを約4.9%短縮し、余白と厚さ3 mmの裏板を拡大 |
+| 通行止看板・仙台銘板SL-2A | 看板幅550 × 高1,400 | 8.594 × 21.875 | 工事中看板と同寸法。白地、赤い縦文字、丸と×。小さな文字は省略 |
+| 矢印板・安全興業ABS-RW矢印君 | 幅900 × 高450、奥行未確認 | 幅14.063 × 高7.031 | 14.1 × 5.6 × 高7.6。赤白の板と上部の取っ手穴、後ろは安定用の中実くさびに変更 |
+| 仮設信号・ティオックSO2501-DAR | 幅540 × 奥行600 × 高2,100、灯径250 | 8.438 × 9.375 × 32.813、灯径3.906 | 頭幅8.4、ソーラーパネル込み幅11、組立高34、灯径4.7。赤い×・青緑の上矢印、カウンター、低いパネルを表現。裏板と支えを厚くした |
+| 発電機・Honda EU18i | 長509 × 幅290 × 高425 | 7.953 × 4.531 × 6.641 | 8 × 4.6 × 6.7。赤黒の本体、ハンドル、ふた、端面、通気口を簡略化 |
+| 敷鉄板・5×10 | 3,048 × 1,524 × 厚22 | 47.625 × 23.813 × 厚0.344 | 平面寸法を維持し、厚1へ拡大。端厚0.4の面取り、直径1.4の吊り穴2個。厚さは縮尺値の約2.91倍 |
+| 収納箱・明邦フリーケースNo.1200ND | 255 × 190 × 40 | 縮尺対象外 | 160 × 119.2 × 25.2の道具。4列の構成を参考に、固定8区画・ふたなしに変更 |
+| 差込台座 | 製品の精密再現は対象外 | 縮尺対象外 | v1互換の10 × 14 × 4、穴4.4 × 3.4。組立補助用 |
 
-## Source URLs / 根拠
+## 出典と外観の扱い
 
-1. Togu cone: [product page](https://www.tougu.co.jp/safety/colorcone/000055.html), [manufacturer digest catalogue](https://www.tougu.co.jp/files/digest_catalogue_2023.pdf). The catalogue/product data provides the 700 mm-class cone reference. No reflective stripes have been invented.
-2. Togu barrier: [manufacturer AB-series page](https://www.tougu.co.jp/safety/foldablebaricade/000067.html), with product photograph. The orange frame, tiger-striped apron and white Japanese lettering were visually referenced.
-3. Work sign: [仙台銘板 SL-11](https://www.meiban-online.com/shop/g/g1013119/). Closed sign: [SL-2A](https://www.meiban-online.com/shop/g/g1013142/). Both product photographs were inspected. [石井マーク SL sign reference](https://www.ishiimark.com/sgnplt_10-2.html) also documents the 550 × 1400 panel class; frame heights vary by manufacturer, so do not treat one frame height as universal.
-4. Arrow board: [矢印板 product listing with ABS-RW photo and size](https://y-syoko.com/yagirusiita.htm). This is a retailer listing, not an engineering drawing. Appearance confidence is higher than depth/internal construction confidence.
-5. Signal: [ティオック SO2501-DAR manufacturer page](https://tiock.co.jp/so2501-dar/). Manufacturer photo inspected. Its solar panel is low on the stand, not a top-mounted roof; the model follows that arrangement. Counter and battery enclosure details are simplified.
-6. Generator: [Honda EU18i manufacturer specification](https://www.honda.co.jp/generator/lineup/eu18i/). Dimensions confirmed on the official page. External shape is only a recognisable simplified EU18i-style casing; detailed photo matching was not completed because direct reference-image downloads were unavailable.
-7. Steel plate: [ヒロセ 敷鉄板](https://www.hirose-net.com/technique/shikiteppan.html), [ジェコス 敷鉄板](https://www.gecoss.co.jp/products_service/products/kozai/shikiteppan/), [小牧木材 listing with lifting-hole data](https://komakimokuzai.co.jp/product/list/052/index.html). These establish an actual Japanese construction material, rather than a fictional plate size.
-8. Storage: [明邦 フリーケースNo.1200ND](https://meihokagaku.co.jp/?p=3069). Dimensions and compartment-case concept are referenced; lid and movable dividers are not reproduced.
+1. コーンはメーカーのGSU-70Rと700 mm級の製品データを参照しています。反射帯は追加していません。 [トーグの製品ページ](https://www.tougu.co.jp/safety/colorcone/000055.html)・[カタログ](https://www.tougu.co.jp/files/digest_catalogue_2023.pdf)
+2. バリケードはオレンジの枠、虎縞の幕、白い日本語を写真で確認しています。ヒンジと交換式の幕は省略しました。 [トーグABシリーズ](https://www.tougu.co.jp/safety/foldablebaricade/000067.html)
+3. 工事中と通行止は両製品写真を確認しています。看板550 × 1,400 mmの例を補足資料と照合していますが、枠高は製品ごとに異なります。 [仙台銘板SL-11](https://www.meiban-online.com/shop/g/g1013119/)・[SL-2A](https://www.meiban-online.com/shop/g/g1013142/)・[石井マークの看板資料](https://www.ishiimark.com/sgnplt_10-2.html)
+4. 矢印板は販売店のABS-RWの写真・寸法を参照しました。奥行きや内部構造の精度は未確認で、模型では安定性を優先しています。 [矢印板の商品案内](https://y-syoko.com/yagirusiita.htm)
+5. 信号はメーカー写真を確認し、低い位置のソーラーパネルを採用しました。カウンターと電池箱の細部は簡略化しています。 [ティオックSO2501-DAR](https://tiock.co.jp/so2501-dar/)
+6. 発電機は公式寸法を確認しました。写真との詳細な形状照合は未完了で、操作部、ねじ、文字、ケース曲率を簡略化した外観です。 [Honda EU18i](https://www.honda.co.jp/generator/lineup/eu18i/)
+7. 鉄板の規格寸法と吊り穴を、実際に使われる日本の建設資材の資料から確認しています。 [ヒロセ](https://www.hirose-net.com/technique/shikiteppan.html)・[ジェコス](https://www.gecoss.co.jp/products_service/products/kozai/shikiteppan/)・[小牧木材](https://komakimokuzai.co.jp/product/list/052/index.html)
+8. 収納箱は寸法と区画式の構成を参考にし、ふた、ヒンジ、留め具、可動仕切りを省略しています。 [明邦フリーケースNo.1200ND](https://meihokagaku.co.jp/?p=3069)
 
-## Compatibility and release decisions / 監査結果
+## 互換性と検証の判断
 
-- **Scale plausibility: PASS with documented exceptions.** Cone, barrier, generator and road-plate plan sizes are close to 1:64. Sign frames, signal lamps/solar panel, plate thickness, structural members and symbols are deliberately enlarged or thickened. Adapters/storage are exempt functional parts, not secretly oversized scenery.
-- **Scene layout: REVIEW physically.** A 6 mm cone, 19 mm barrier and 47.6 mm road plate provide plausible small roadwork props for 1:64 scenery. They have no road-tile connector or assumed attachment to an existing road system. Vehicle turning, wheels crossing the plate and scene stability have not been tested.
-- **Assembly: CAD clearance only.** v1 nominal 4 × 3 stem / 4.4 × 3.4 socket interface is preserved. Existing feet may be reused after checking fit; original files were not overwritten. Sign/signal panels are replacements, not adapters for v1 barrier tongues. A-frame barriers and arrows no longer require v1 feet.
-- **Storage: CAD bounding-box PASS.** All 24 loose pieces fit without overlap or crossing partition bounds, disassembled and without extra trial parts. Ability to pick up tiny pieces from the deep compartments is not physically tested.
-- **Print sizing: PASS for assumed 180 × 180 bed.** Largest part is 160 × 119.2. Six supplied plates have 5 mm minimum part spacing and margin before adding supports/brims. Actual printer volume is unspecified.
-- **Print strength / toy suitability: UNVERIFIED.** Thin frames and miniature parts can break or be swallowed. A technically closed mesh is not evidence of child-safe construction. Consider a larger, supervised-play derivative if these parts prove too delicate; that would be a separate revision, not silently rescaling this one.
+コーン、バリケード、発電機、鉄板の平面は1/64に近い寸法です。看板枠、信号灯とパネル、鉄板厚、脚、記号は拡大しています。収納箱と差込台座は機能部品として別に扱います。
 
-The preferred default for future model work is to identify a real Japanese reference first, record its source dimensions and appearance, then document necessary print-oriented departures. User-specified exceptions take precedence.
+街での配置は実物で確認が必要です。道路タイルへの継手はなく、車両の旋回、鉄板上の車輪通過、置いた際の安定性は未確認です。
+
+支柱4 × 3 mmと穴4.4 × 3.4 mmはv1の仕様を維持しました。台座は実物のはめ合いを確認して再利用できます。看板と信号は置き換え用で、v1バリケードの横連結とは異なります。v2のバリケードと矢印板は自立します。
+
+収納は、試験片を除く24個の小物を分解して入れ、外形が重ならず仕切りを越えないことをCADで確認しました。深い区画からの取り出しやすさは未確認です。最大部品は160 × 119.2 mmで、6枚の配置は想定180 × 180 mmベッド、部品間と端5 mm以上で検査しています。
+
+薄い枠と小部品の強度、誤飲、子供が扱う適性は実物の確認が必要です。大きくして扱いやすさを変える場合は、元の1/64版との寸法・接続を別の改訂として記録してください。

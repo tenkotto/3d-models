@@ -1,46 +1,61 @@
-# Six-space parking lot / 6台用駐車場
+# 街をつくる3Dモデル集
 
-**Latest version / 店舗幅に合わせた最新版:** See [parking_300/README.md](parking_300/README.md). It has six scale-corrected 42 mm-pitch bays centered on a 300 mm base, an 18 mm smooth entrance ramp, and two 150 × 128 mm printable halves. 以下は旧216 mm幅モデルの説明です。
+道路、交差点、コンビニ、駐車場、工事現場を組み合わせて、小さな街をつくるための模型データです。主に1/64スケールのミニカーと並べて遊ぶことを想定し、編集用CAD、印刷用STL・3MF、組み立て図、形状の検証記録を収録しています。
 
-A printable parking lot for 1/64-scale toy-car play, with six side-by-side bays, raised white markings and six yellow wheel stops. The preview is rendered from the exported CAD mesh.
+![コンビニと道路工事のある街](tomica-town-layout-v1/town_preview.png)
 
-1/64スケールのトミカ遊び用に、横一列の6区画と前面通路を設けています。寸法はすでに模型サイズです。スライサーでは **100%・mm単位** で読み込み、さらに1/64へ縮小しないでください。
+## はじめに
 
-| Feature / 項目 | Dimension / 寸法 |
-| --- | --- |
-| Overall / 全体 | 216 × 128 × 6 mm |
-| Base / 土台 | 3 mm thick; rounded corners R3 mm |
-| Bay pitch × depth / 区画ピッチ×奥行 | 34 × 78 mm |
-| Clear width between lines / 枠線間の有効幅 | 32.8 mm |
-| Approach lane / 前面通路 | 38 mm + 6 mm front margin |
-| Markings / 枠線 | 1.2 mm wide, 0.6 mm above base |
-| Wheel stops / 車止め | 22 × 4 × 3 mm each, sloped sides and ends |
+1. 下の一覧から作りたい模型を選び、各フォルダのREADMEで印刷部品と必要数を確認します。
+2. リポジトリをダウンロードするか、次のコマンドで取得します。
+3. 印刷用ファイルをスライサーに読み込み、実際に使うプリンターの造形範囲と設定を確認します。
 
-The layout assumes cars approximately 30 mm wide and 70 mm long or smaller. These are design assumptions, not measurements of your cars. The approach lane is for placing and moving toys; it does not represent a verified steering path.
+```sh
+git clone https://github.com/tenkotto/3d-models.git
+cd 3d-models
+```
 
-トミカの実寸やタイヤ位置は車種によって異なるため、手元の車で確認してください。車止め手前から区画入口までは67 mm、車止めの奥から後方の枠線までは約6.4 mmです。全長だけでなくタイヤ位置・前後の張り出しで停めたときの位置が変わります。
+**寸法は模型サイズです。スライサーでは100%・mm単位で読み込みます。** はめ合い部品があるため、ベッドに収める目的の一括縮小は避け、まず試験片や接続する部品を試し刷りしてください。
 
-## Files / ファイル
+## 模型を選ぶ
 
-- `output/parking_6.stl`: one watertight solid for single-color printing and painting.
-- `output/parking_6.3mf`: the same solid with surface colors and millimeter units. This is a geometry file, not a printer-specific project or sliced toolpath. Color-to-filament assignment depends on the slicer.
-- `output/base.stl`, `output/markings.stl`, `output/wheel_stops.stl`: aligned parts for assigning separate filaments.
-- `parking_6.scad`: editable, parametric OpenSCAD source.
-- `output/parking_6_preview.png`: preview of the exported geometry.
-- `output/validation.json`: mesh validation results.
+| 作りたいもの | 案内 | 収録内容 |
+|---|---|---|
+| 街全体の配置 | [コンビニと道路工事のある街](tomica-town-layout-v1/README.md) | 28枚の道路と店舗・駐車場・工事区画の配置図、部品数、接続検査 |
+| 基本の道路 | [平底版の道路](tomica-road-flat-bottom-v1/README.md) | 直線、横断歩道、カーブ、起伏、立体交差。道路裏面の凹みを埋めた版 |
+| 日本の交差点 | [交差点と横断歩道](tomica-road-junction-jp-v2/README.md) | 大きな四面横断歩道、小型十字路、直線横断歩道 |
+| 丁字路・分割カーブ | [丁字路と2分割の90°カーブ](tomica-road-t-and-curve-v1/README.md) | 丁字路1枚と、2枚で90°になる45°カーブ |
+| 緩いカーブ | [30°カーブと緩いS字](tomica-road-flow-v1/README.md) | 左右15°のモジュールを組み合わせる道路 |
+| 起伏のある道路 | [丘と起伏の道路](tomica-road-terrain-v1/README.md) | ゆるい丘、2つの起伏、起伏付き90°カーブ |
+| 高架道路 | [フレーム式高架道路](tomica-overpass-frame-v3/README.md) | 路面パネルと側面フレームを分けた省材料版。既存v2部品も再利用可能 |
+| コンビニ | [屋根着脱・スライドドア版](convenience_store/flat_kit/README.md) | 300 × 202 mmの店舗。床・壁を平らに印刷して組み立てるキット |
+| 平面駐車場 | [店舗幅に合わせた6台用駐車場](parking_300/README.md) | 300 mm幅、左右分割、入口スロープ付き |
+| 立体駐車場・小物 | [2階建て駐車場と追加部品](tomica-parking-kit-detailup/README.md) | 各階16台、後付け柱、可動ゲート、信号、料金所など |
+| 工事現場の小物 | [日本の実物を参考にした工事セット](construction-zone-kit-jp-v2/README.md) | コーン、バリケード、看板、信号、発電機、鉄板、収納箱 |
+| 鉄板を外す道路 | [工事穴と水道管のある道路](construction-lift-off-road-v1/README.md) | 持ち上げて外す鉄板と、一体造形の青い水道管 |
 
-色分け用の3つのSTLは、**ひとつのオブジェクトの複数パーツとして同時に読み込み、元の座標を保持**してください。枠線と車止めの底面はZ=3 mmです。それぞれを自動でベッド面へ落とすと位置が崩れます。土台は濃いグレー、枠線は白、車止めは黄色の想定です。単色プリントの場合は一体STLを使い、凸部分を塗装できます。
+起伏・緩いカーブ・立体交差には、個別に設計した版と、その裏面を修正した平底版があります。新しく印刷する道路は平底版の一覧から選び、各原版のREADMEを形状・組み立ての補足に使えます。部品の互換性と路面高さは、各モデルの説明で確認してください。
 
-## Printing / 印刷
+## 印刷前に読む
 
-Place the large flat base on the bed. The geometry has no unsupported overhangs requiring support. A 0.4 mm nozzle and 0.2 mm layers are reasonable starting settings; review the sliced result for your printer and material.
+- [印刷用ファイルの選び方](docs/printing.md)では、STL・3MF・組み立て見本の違い、造形範囲、接続部の確認方法を説明しています。
+- [編集と再生成](docs/development.md)には、フォルダ構成、必要なツール、モデルごとの再生成条件をまとめています。
 
-必要な造形範囲は少なくとも216 × 128 mmです。220 mm幅のベッドでは左右に2 mmずつしか余裕がないため、ブリムやスカートを含めて収まるか確認してください。実機用の温度・速度・充填率は設定していません。
+検証の範囲は模型ごとに異なります。CAD・メッシュ検査、スライサーでの確認、実際の印刷・はめ合い、実車の走行・強度を、各READMEに記載しています。スライス済みの部品についても、実物でのはめ合い・耐久性は試し刷りで確認してください。
 
-## Rebuild and validation / 再生成・検証
+## 以前の版と検討記録
 
-With OpenSCAD installed, run `python3 build.py`. To also render the preview, run `python3 build.py --preview` in a Python environment with Pillow and NumPy. The build script falls back to the x86_64 OpenSCAD executable on macOS if its native Qt build reports the NEON startup error.
+| フォルダ | 内容 |
+|---|---|
+| [標準道路v5](tomica-road-kit-v5/README.md) | 横断歩道と停止線を追加した道路。平底版の入力元 |
+| [立体交差v1](tomica-overpass-v1/README.md) | 大きな橋台と着脱式の橋を備えた設計 |
+| [立体交差v2](tomica-overpass-efficient-v2/README.md) | v1の形状を引き継ぎ、部品別のスライス設定と材料使用量を比較した版 |
+| [工事セットv1](construction-zone-kit-v1/README.md) | 共通台座と連結式バリケードを使う初期版 |
+| [コンビニの初期版](convenience_store/README.md) | 固定ドア・大きめの印刷部品を使う構成 |
+| [216 mm幅の駐車場](docs/parking-216.md) | リポジトリ直下のCADと`output/`に対応する初期版 |
+| `road-underside-audit/` | 道路裏面の検査記録 |
+| `tomica-overpass-cutout-study/` | 高架道路の肉抜き形状の比較記録 |
 
-Edit the parameters near the top of `parking_6.scad` to change the design. The validation script intentionally checks this delivered six-bay, 216 × 128 × 6 mm configuration; update its expected values if you change those dimensions.
+検討用フォルダや`DIAGNOSTIC`を含むファイルは、形状・使用量を調べるための資料です。印刷部品は各READMEの指定から選んでください。
 
-検証では、一体STLが閉じた単一の連結メッシュであること、面の向き、外形寸法、分割パーツとの体積整合、6個の独立した車止め、3MFの単位と色データを確認しています。**実車との適合、スライサーによる確認、試し印刷は未実施です。**
+実在する日本の道路・製品を参考にした模型には、組み立て、強度、造形のための寸法変更があります。参考資料と変更点は各モデルのREADME・REFERENCES.mdに記載しています。

@@ -1,97 +1,75 @@
-# Interactive flat-print store kit / 屋根着脱・スライドドア版
+# コンビニの平面印刷キット
 
-This revision adds a **lift-off roof cap** and a **manually operated two-leaf sliding entrance** while preserving the 300 × 202 mm store footprint and flat-print construction. The two 18 mm door leaves each travel 18 mm outward, opening the full 36 mm entrance. The roof remains removable and is located by eight shallow strips glued to its underside.
+[模型一覧に戻る](../../README.md)
 
-入口ドアは手で左右へ動かすギミックです。自動開閉用のモーターやばねは含みません。屋根は壁へ接着せず、内側の位置決めストリップを壁内へ差し込む「被せる方式」です。
+300 × 202 mmの店舗を、平らに印刷した床と壁から組み立てるキットです。屋根は持ち上げて取り外せ、入口の2枚のドアは手で左右へスライドします。各ドアの幅と移動量は18 mmで、全開時の入口幅は36 mmです。屋根裏に接着した8本の位置決めストリップが、壁の内側へ入ります。
 
-## Key dimensions / 主な寸法
+## 寸法と印刷部品
 
-| Item / 項目 | Dimension / 寸法 |
-| --- | --- |
-| Assembled store / 店舗全体 | 300 × 202 × 67 mm |
-| Largest print part / 最大印刷パーツ | 150 × 101 × 5 mm |
-| Door opening / 入口開口 | 36 mm |
-| Door leaves / 引き戸 | 18 mm wide × 27.5 mm high, 2 copies |
-| Travel / 移動量 | 18 mm per leaf |
-| Track channel / レール溝 | 1.3 mm |
-| Printed frame + clear insert / 枠＋透明板 | 0.8 mm nominal |
-| Nominal track clearance / レール片側隙間 | 0.25 mm |
-| Roof locator clearance / 屋根リップ隙間 | 0.35 mm per wall side |
-| Loose floor/roof keys / 床・屋根キー | 12 × 6 mm; 0.2 mm nominal edge clearance |
-| Wall insertion tabs / 壁タブ | 8 × 1.6 × 2 mm; 0.2 mm nominal clearance |
-| Generic print layouts / 配置済みプレート | 8 plates for 180 × 180 mm beds |
+| 項目 | 寸法・数量 |
+|---|---|
+| 店舗全体 | 300 × 202 × 67 mm |
+| 最大印刷部品 | 150 × 101 × 5 mm |
+| 引き戸 | 幅18 × 高さ27.5 mm、2枚 |
+| レール溝・完成ドア厚 | 1.3 mm・公称0.8 mm |
+| レール片側クリアランス | 0.25 mm |
+| 屋根位置決め部の片側クリアランス | 0.35 mm |
+| 床・屋根の接続キー | 12 × 6 mm、周囲の公称クリアランス0.2 mm |
+| 壁タブ | 8 × 1.6 × 2 mm、公称クリアランス0.2 mm |
+| 印刷用レイアウト | 180 × 180 mmベッド向け8枚 |
 
-All geometry is already at model size. Import at **100%, in millimeters**; do not scale by 1/64 again. The 3MF plates are generic geometry layouts rather than printer-specific projects or G-code.
+[印刷用プレート01〜08](plates/)を各1組使います。繰り返し使うキー、ドア、柵はプレート上に必要数を配置済みです。任意の透明板は含めず、任意の屋根補強板J1は含めています。STLを個別に選ぶ場合は`parts/`の36種類を使い、下の数量に従ってください。**100%・mm単位**で読み込みます。
 
-## Added feature parts / 追加パーツ
+| 記号 | 内容 | 数 | 印刷時の外寸、mm |
+|---|---|---:|---|
+| F1・F2 | 下レール・上レール | 各1 | 73 × 1.7 × 1.6 |
+| F3 | 引き戸枠 | 2 | 27.5 × 18 × 0.6 |
+| G4 | 任意の引き戸透明板 | 2 | 25.1 × 15.6 × 0.2 |
+| K1 | 床の接続キー | 8 | 12 × 6 × 1 |
+| K2 | 屋根の接続キー | 8 | 12 × 6 × 0.8 |
+| R1〜R4 | 屋根の前後位置決めストリップ | 各1 | 141.25 × 5 × 1.2 |
+| R5〜R8 | 屋根の左右位置決めストリップ | 各1 | 80.25 × 5 × 1.2 |
 
-| ID | Part / 内容 | Copies | Print size, mm |
-| --- | --- | ---: | --- |
-| F1 | Lower sliding track / 下レール | 1 | 73 × 1.7 × 1.6 |
-| F2 | Upper sliding track / 上レール | 1 | 73 × 1.7 × 1.6 |
-| F3 | Sliding door frame / 引き戸枠 | **2** | 27.5 × 18 × 0.6 |
-| G4 | Optional clear insert / 引き戸透明板 | **2** | 25.1 × 15.6 × 0.2 |
-| K1 | Floor seam key / 床接続キー | **8** | 12 × 6 × 1 |
-| K2 | Roof seam key / 屋根接続キー | **8** | 12 × 6 × 0.8 |
-| R1–R4 | Front/rear roof locator strips / 屋根前後リップ | 1 each | 141.25 × 5 × 1.2 |
-| R5–R8 | Side roof locator strips / 屋根左右リップ | 1 each | 80.25 × 5 × 1.2 |
+壁・正面パネルB1〜B5、C1〜C3には差し込みタブが一体化しています。透明板はG4を印刷するか、`templates/door_glazing_template_A4.svg`を100%で印刷し、厚さ約0.2 mmの透明PET板を2枚切り出します。ドア枠だけでも動作を試せます。
 
-The wall and storefront tabs are integrated into B1–B5 and C1–C3; no separate wall-tab STL is required. There are 36 unique STL files. Repeated keys, doors and rails are already duplicated on the print plates.
+## 床と壁を組み立てる
 
-透明板にはG4を透明材料で造形するか、`templates/door_glazing_template_A4.svg`を100%で印刷し、0.2 mm程度の透明PET板を2枚切り出してください。透明板を使わない場合もドア枠だけでスライド動作を確認できます。
+1. 前列A1・A2をK1キー2個、後列A3・A4をK1キー2個で接続します。各キーは両方の床へ6 mmずつ入ります。
+2. 前後の列を残り4個のK1で接続します。少量の接着剤を使い、平らな台の上で床裏をそろえ、300 × 202 mmの床を作ります。
+3. 後ろにB4・B5、左にB1・B2、右にB3を差し込みます。壁が直角に立つことを確認して接着します。
+4. 正面にC1・C2、右角にC3を取り付けます。駐車場から見てレンガ面が左です。固定窓G1〜G3を取り付け、屋根を置く前にドアを組み込みます。
+5. 柵E1を6個差し込み、入口にE2を付けます。
 
-## Sliding-door assembly / スライドドアの組み立て
+タブとキーは位置合わせと接着面の補強に使います。塗装前に仮組みし、きつい場合はタブ側面を少しずつ研磨してください。床の溝を広げすぎると壁が傾きます。
 
-1. Print F1, F2 and two F3 frames. Dry-fit one F3 before adding clear inserts. The channel is 1.3 mm and the complete leaf is 0.8 mm thick, leaving 0.25 mm per side in CAD.
-2. 必要に応じてF3の裏面へG4透明板を接着します。接着剤が枠の外へはみ出すとレールに当たるため、完全硬化後に厚みと端面を確認してください。
-3. Glue F1 behind the storefront threshold with its channel facing upward. Its ends extend 18 mm behind the fixed glazing on both sides of the entrance.
-4. Put both leaves into F1: the left leaf closes at X=140–158 mm and the right leaf at X=158–176 mm.
-5. Set F2 over the leaves with its channel facing downward. Check full travel, then glue **only F1 and F2** to the fixed structure. Do not glue the leaves.
-6. 左ドアはX=122–140 mm、右ドアはX=176–194 mmまで移動すると全開です。固定窓の裏側へ収納されます。突出する取っ手は干渉を避けるため設けていません。
+## スライドドアを組み立てる
 
-The track ends include stops. Sand only the moving surfaces and keep the track straight while the glue cures. Start with the printed frame alone; add glazing after confirming motion if your printer produces dimensional oversize.
+1. F1・F2とF3を2枚印刷し、まず枠だけで仮組みします。
+2. 必要に応じてF3の裏へG4を接着します。完全硬化後、接着剤のはみ出しと厚みを確認します。
+3. F1を入口下部の裏へ、溝が上向きになるよう接着します。両端は固定窓の裏へ18 mmずつ延びます。
+4. 左ドアをX=140〜158 mm、右ドアをX=158〜176 mmに置くと閉じた状態です。
+5. F2の溝を下へ向けて上からかぶせ、全移動量を試します。レールだけを固定部へ接着し、ドアは動かせる状態にします。
+6. 左ドアがX=122〜140 mm、右ドアがX=176〜194 mmに来ると全開です。固定窓の裏へ収納されます。
 
-## Floor and wall insertion tabs / 床・壁の差し込み
+レール端にはストッパーがあります。接着剤が固まるまでレールをまっすぐ保ち、研磨は可動面に限って少しずつ行います。寸法が大きめに出る場合は、枠だけで動きを確認してから透明板を加えてください。
 
-1. Join A1 to A2 with two K1 keys, then join A3 to A4 with two K1 keys. Each key enters 6 mm into both floor pieces.
-2. 前後2列を残り4個のK1で接続します。キーとポケットに少量の接着剤を付け、平らな台の上で床裏が揃うように固定してください。
-3. B1–B5 and C1–C3 have their tabs built in. Insert the tabs vertically into the matching slots on the floor, check that each wall is square, then glue.
+## 取り外せる屋根を組み立てる
 
-The keys and tabs provide alignment and reinforce the glued seams; they are not snap locks. 公称クリアランスは周囲0.2 mmです。塗装前に仮差しし、きつい場合はタブ側面を少し研磨してください。スロットを広げすぎると壁が傾くため、床側よりタブ側を調整します。
+1. D1・D2、D3・D4を、それぞれK2キー2個で接続します。前後の列を残り4個でつなぎ、292 × 180 mmの屋根を作ります。任意のJ1補強板4枚は、キーのポケットを塞がない位置に付けます。
+2. `templates/roof_cap_locator_template_A4.svg`を横向き・100%で印刷し、50 mmの検尺線を測ります。
+3. 屋根を裏返し、R1・R2を前、R3・R4を後ろ、R5・R6を左、R7・R8を右へ、型紙の位置で平らに接着します。
+4. 完全硬化後、屋根を真上から下ろします。ストリップが壁内側へ入り、屋根板が壁上端に載ります。
 
-## Lift-off roof assembly / 被せ屋根の組み立て
+壁の直角、接着剤、印刷誤差によって実際の隙間は変わります。塗装前に試し、きつい場合はストリップの外縁を研磨します。着脱できるよう、屋根と壁の間は接着せずに仕上げます。
 
-1. Join D1/D2 at the front with two K2 keys and D3/D4 at the rear with two K2 keys. Join the front and rear rows using four more K2 keys, forming one 292 × 180 mm roof. Use the four optional J1 backing strips across the quarter seams after checking that they do not cover a key pocket.
-2. Print `templates/roof_cap_locator_template_A4.svg` at 100% in landscape orientation. Confirm its 50 mm calibration line.
-3. 屋根を裏返し、R1～R8をテンプレート位置へ平らに接着します。R1/R2が前、R3/R4が後、R5/R6が左、R7/R8が右です。
-4. After the adhesive cures, lower the roof vertically over the walls. The locator strips enter the wall interior and the roof slab rests on the wall tops.
+## ファイルと検証
 
-The nominal locator clearance is 0.35 mm per side. Wall squareness, adhesive thickness and printer calibration affect the real fit. Dry-fit before paint; sand the **outer edges of the locator strips** if the cap is tight. 屋根は持ち上げて外す構成なので、壁には接着しません。
+- `parts/`と`plates/`が印刷用です。3MFには形状配置を収録しており、プリンター設定は使用機種に合わせて指定します。
+- `output/assembly.3mf`と`assembly_open.3mf`は、ドアの開閉を確認する組み立て場面です。
+- `output/interactive_preview.png`・`exploded_preview.png`・`print_layouts.png`は完成メッシュの図です。
+- `templates/`にドアの透明板と屋根の位置決め型紙があります。
+- `output/validation.json`に形状・寸法・公称クリアランスの検査結果、`output/seven_eleven_interactive_print_kit.zip`に一式を収録しています。
 
-## Existing structure / 本体の組み立て
+0.4 mmノズル・0.16〜0.2 mm積層を初回の候補にします。建物全体より先にドアを試し、必要に応じてスライサーのXY補正を調整してください。薄いドア枠と屋根ストリップは冷めてからベッドから外します。
 
-1. Assemble A1/A2 at the front and A3/A4 at the rear using the K1 keys, making a flat 300 × 202 mm floor.
-2. Insert B4/B5 at the rear, B1/B2 at the left and B3 at the right into their matching floor slots. Keep all walls square while gluing.
-3. Join C1/C2 along the front and attach C3 at the glazed right corner. The brick panel is on the left when viewed from the parking lot.
-4. Fit fixed G1/G2/G3 glazing, then install the sliding-door system before fitting the roof.
-5. Insert six E1 guardrails and attach E2 at the doorway.
-
-## Files / ファイル
-
-- `parts/`: 36 individual STL files; print K1 and K2 eight times each.
-- `plates/`: eight 180 mm generic 3MF layouts. Optional clear glazing is omitted; optional J1 roof joiners are included.
-- `output/assembly.3mf`: doors closed; inspection model.
-- `output/assembly_open.3mf`: doors fully open; inspection model.
-- `output/interactive_preview.png`, `exploded_preview.png`, `print_layouts.png`: actual exported geometry.
-- `templates/door_glazing_template_A4.svg`: two door inserts at actual size.
-- `templates/roof_cap_locator_template_A4.svg`: roof underside placement guide at actual size.
-- `output/validation.json`: topology, dimensions and nominal mechanism-clearance checks.
-- `output/seven_eleven_interactive_print_kit.zip`: complete package.
-
-## Printing and verification / 印刷と検証
-
-A 0.4 mm nozzle and 0.16–0.2 mm layers are reasonable starting points. Print the moving door parts before the full building and compensate XY size in your slicer if the test leaf binds. The roof strips and door frames are thin; allow them to cool before bed removal.
-
-Every STL was checked for closed edges, consistent winding, positive volume and one connected shell. CAD intersection checks report zero solid overlap for doors closed/open, roof locators, floor keys, roof keys and wall tabs in their matching slots. The eight layouts were checked for 5 mm bed margins and spacing.
-
-**CAD上の形状・分割・公称クリアランス確認まで完了しています。** Actual slicing, printing, repeated sliding wear, paint thickness, adhesive buildup and physical fit remain untested. The 0.25 mm door clearance and 0.35 mm roof clearance may need printer-specific adjustment.
+全STLの閉じた形状、面の向き、正の体積、一つの連続した立体を確認しています。ドア開閉、屋根位置決め、床・屋根キー、壁タブのCAD干渉はゼロで、8枚のレイアウトは端と部品の間隔5 mmを検査しています。実際のスライス、印刷、繰り返し開閉の摩耗、塗装・接着剤の厚み、実物のはめ合いは未確認です。

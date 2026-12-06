@@ -1,76 +1,74 @@
-# Lift-off road plate / 鉄板を外す道路工事ギミック
+# 鉄板を外す道路工事ギミック
 
-Canonical folder: `./construction-lift-off-road-v1`
+[模型一覧に戻る](../README.md)
 
-**Ready for a test print, not physically verified.** This is an independent add-on. Existing JP v2 parts and v5 roads are unchanged.
+鉄板を持ち上げると浅い工事穴と青い水道管が見える道路です。管と継手は道路本体と一体化し、鉄板を戻すと車を通せる遊びを想定しています。試し刷りの段階で、実物は未確認です。塗装は任意で、単色でも使えます。
 
-鉄板を持ち上げると、浅い工事穴と青い水道管が見える道路です。戻すと車を通せる遊びを想定しています。青い管と継手は道路本体に一体化しており、取り外せる小石・ピン・磁石はありません。色は塗装例で、単色でも印刷できます。
+## 印刷ファイルと数量
 
-## Print files / 印刷対象
-
-| File | Qty | Print bounds, mm | Use |
+| ファイル | 数 | 外寸、mm | 用途 |
 |---|---:|---|---|
-| `parts/road_base.stl` | 1 | 160 × 112 × 6.7 | New road with integral pipe and markings |
-| `parts/road_plate_reuse.stl` | 1, only if needed | 47.625 × 23.8125 × 1 | Unchanged copy of JP v2 `road_plate.stl` |
-| `optional/fit_coupon.stl` | Optional 1 | 32 × 62 × 6.4 | Small plate-seat test before printing the road |
+| `parts/road_base.stl` | 1 | 160 × 112 × 6.7 | 管と標示を一体化した道路 |
+| `parts/road_plate_reuse.stl` | 必要なら1 | 47.625 × 23.8125 × 1 | 工事セットv2と同一の鉄板 |
+| `optional/fit_coupon.stl` | 任意1 | 32 × 62 × 6.4 | 鉄板の載り方を確認する試験片 |
 
-**JP v2の鉄板を印刷済みなら、鉄板は再印刷不要です。** 新規の本番部品は道路本体1点です。元の鉄板STLと同じSHA-256であることを確認しました。旧v1の50 × 36 mm鉄板とは寸法が異なり、互換ではありません。
+工事セットv2の鉄板を印刷済みなら、そのまま再利用できます。SHA-256で同一性を確認しています。旧v1の50 × 36 mm鉄板とは寸法が異なります。
 
-- `plates/00_fit_trial.3mf`: fit coupon and one plate; remove the plate object in your slicer if reusing an existing print.
-- `plates/01_road_base.3mf`: the new road only.
-- `plates/02_plate_only_if_needed.3mf`: spare plate only.
-- `output/*_VIEW_ONLY.3mf`: assembled open/closed scenes, **not print layouts**.
-- `output/open_preview.png`, `closed_preview.png`, `fit_detail.png`: actual exported-mesh previews. Colour is a painting guide, not filament assignment.
+- `plates/00_fit_trial.3mf`は試験片と鉄板です。鉄板を再利用する場合はスライサーで重複分を削除します。
+- `plates/01_road_base.3mf`は道路本体、`02_plate_only_if_needed.3mf`は任意の鉄板です。
+- `output/*_VIEW_ONLY.3mf`は開閉状態の確認用です。
+- `output/open_preview.png`・`closed_preview.png`・`fit_detail.png`は完成メッシュの画像で、色は塗装例です。
 
-All print 3MF files are geometry-only, millimetres, at 100% scale. They contain no printer profile, supports, G-code or multicolour settings. Assumed bed: 180 × 180 mm, at least 5 mm edge clearance before skirt/brim.
+3MFは形状を配置したもので、mm単位・100%で使います。想定180 × 180 mmベッド、端の余裕5 mm以上を確認しています。プリンター設定・サポート・材料はスライサーで指定します。
 
-## How to use / 組立と遊び方
+## 組み立てと遊び方
 
-1. Print the fit coupon first. Test the plate's drop-in fit and easy removal. Do not force it into the pocket; check elephant foot and paint thickness if it binds.
-2. Print the road with its flat bottom on the bed. Paint the roadway dark grey, markings white, excavation earth-brown and fixed pipe blue if desired. Keep the seat and plate edges thinly painted or unpainted.
-3. Place the road on a flat, firm surface. Rotate the plate so its **long side runs across one lane**; the two lifting holes are near the road edge and centre line. Lower it onto the recessed ledges. Its maximum top surface is nominally flush with the 6.4 mm deck.
-4. Lift vertically using the two edge scoops. Grip the exposed plate edges; the small lifting holes are decorative and do not need a tool. Put the removed plate beside the road, not in the open lane.
-5. Use your existing cones/signs to close the excavated lane. Let cars use the other lane until the plate is replaced. No sign/cone reprint is needed.
+1. 試験片で鉄板の落とし込みと取り外しを確認します。きつい場合は象足と塗膜を確認し、無理に押し込まないでください。
+2. 平らな底面を下に道路を印刷します。路面は濃灰色、白線は白、穴は土色、管は青などに塗れます。受け面と鉄板周囲は薄塗りにします。
+3. 平らな台へ置き、鉄板の長辺が片側車線を横切る向きで受け座へ下ろします。設計上、最上面は路面Z=6.4 mmとほぼそろいます。
+4. 両端のくぼみで鉄板の縁をつまみ、真上に持ち上げます。鉄板は横へ置きます。直径14 mm相当のくぼみは縁をつまむための逃げで、指を通す穴ではありません。
+5. 手持ちのコーンや看板で工事車線を閉じ、鉄板を戻すまで反対車線へ車を通します。
 
-鉄板は接着しないでください。手でそっと置く方式で、ロックやスナップはありません。指を穴へ押し込まず、くぼみから鉄板の縁をつまんで持ち上げます。14 mmのくぼみは指を通す穴ではなく、縁をつまむための逃げです。
+鉄板は手で置く構成で、接着・ロック・スナップはありません。小さな吊り穴は装飾なので道具を引っ掛けず、縁をつまんでください。
 
-## Compatibility / 接続と寸法
+## 接続と寸法
 
-This is a **standalone floor-use section**, not a replacement v5 road tile. Its 112 mm width matches the existing road kit's width, but it has no dovetails and its approach lips are 0.4 mm high, not the v5 road's 2.4 mm deck. Do not claim a flush mechanical join by butting the two together. No original road needs cutting or reprinting.
+この道路は床・台へ直接置く独立区画です。全幅112 mmは既存道路に合わせていますが、ダブテールはありません。入口先端は0.4 mm、既存v5の路面は2.4 mmなので、並べただけでは高さがそろいません。
 
-- Flat work deck: Z6.4 mm; painted markings add 0.3 mm.
-- Two eased approaches: 64 mm run each, 6 mm rise from a 0.4 mm lip. Maximum analytic grade 14.0625% (about 8.0°); average grade 9.375%.
-- Plate seat: Z5.4 mm, 0.3 mm clearance per side. The nominal 1 mm plate rests on continuous side ledges, interrupted locally by the two scoops. Four non-collinear support positions were checked against the actual mesh.
-- Central trench opening: 19 × 42 mm, rounded corners; floor Z2 mm, 4.4 mm below the road surface. This is deliberately shallow cutaway scenery, not a literal burial-depth model.
-- Pipe: outside diameter 2.8125 mm, partly buried in the base. Simplified collars reach Z3.8, leaving 1.6 mm below the plate underside.
-- Main unsupported plate span: 19 mm along vehicle travel. This is a thin miniature plate, not a hand-load-bearing bridge.
-- Narrowest conservative opposing-lane space: about 44.9 mm between the scoop extent and outer edge marking. Assumed car body width 35 mm leaves about 9.9 mm total side clearance; centre that car around Y83.6 or Y84 mm. No turning manoeuvre is required for the straight path.
+| 項目 | 設計値 |
+|---|---|
+| 平らな作業路面・凸白線 | Z=6.4 mm・高さ0.3 mm |
+| 両側アプローチ | 各64 mm、先端0.4 mmから6 mm上昇 |
+| 最大・平均勾配 | 14.0625%、約8.0°・9.375% |
+| 鉄板の受け面 | Z=5.4 mm、片側隙間0.3 mm |
+| 開口 | 19 × 42 mm、隅に丸み |
+| 穴の底・路面からの深さ | Z=2 mm・4.4 mm |
+| 管の外径・継手上端 | 2.8125 mm・Z=3.8 mm |
+| 鉄板下面と継手の余裕 | 1.6 mm |
+| 鉄板の主な支持間隔 | 進行方向に19 mm |
+| 反対車線の保守的な有効幅 | 約44.9 mm |
 
-## Printing / 初回の設定候補
+鉄板は連続した側面受けに載り、くぼみで一部が途切れます。実メッシュで同一直線上にない4か所の支持を検査しています。幅35 mmの想定車には約9.9 mmの左右合計余裕があり、車線中心Y=83.6〜84 mmを目安にします。
 
-Start with a 0.4 mm nozzle and 0.2 mm layers. For the road, 3 walls and 4 top/bottom layers with roughly 15–20% infill are starting assumptions, not validated settings. Use **solid layers / 100% infill for the 1 mm plate**; weak bridging cannot be compensated by the CAD check. Material choice, temperature, cooling and speeds remain printer-specific.
+## 印刷と検証
 
-The source geometry is intended for support-free printing: a flat bottom, upward-open pocket and pipe fused into the floor. Still inspect layer preview for the plate ledges, shallow end lips and pipe collars. A brim may help warping, but must be trimmed away from the plate fit. No actual slicing or printing has been performed. If you use another nozzle, layer height or material, repeat the coupon test.
+初回候補は0.4 mmノズル・0.2 mm積層、道路は壁3周・上下4層・15〜20%インフィルです。厚さ1 mmの鉄板は中実層・100%インフィルを使います。温度・速度・冷却は材料と機種に合わせて確認してください。
 
-## Verification / 検証済み・未確認
+平底、上に開いた穴、床へ一体化した管で、サポートを使わず作ることを意図しています。受け座、入口先端、管継手を層プレビューで確認し、必要ならブリムを使います。実際のツールパス・印刷は未確認です。
 
-**CAD and exported meshes:** all three STL files are closed, consistently wound, positive-volume, single-shell, finite and nondegenerate; dimensions and Z=0 contact were checked. Plate clearance is 0.3 mm per side. Six lifted positions (0.001–12 mm) produced empty actual-mesh intersections. The recess has no overhanging catch, so the intended release is straight upward, not sliding or twisting.
+3種類のSTLは閉じた単一の立体で、面の向き、正の体積、座標、三角形、寸法、Z=0を検査しています。鉄板を0.001〜12 mm持ち上げた6位置で干渉ゼロを確認し、真上に外す経路を検査しました。Bambu Studioでは3レイアウトの形状読み込みを確認しています。
 
-**Vehicle-route simulation:** an assumed 70 × 35 mm car, 40 mm wheelbase, 5 mm wheel radius, 2 mm flat-ground body clearance and 15 mm front/rear overhang was sampled over exported triangle profiles. Minimum calculated bumper/body clearance is about **0.39 mm** on the revised ramps, for the covered lane and clear opposing lane. The first, shorter ramp failed this check and was lengthened. This small computed margin is not a guarantee for your toys: longer vehicles, low bumpers, different wheels and print warp may still catch.
+車両計算は70 × 35 mm、ホイールベース40 mm、車輪半径5 mm、最低地上高2 mm、前後の張り出し15 mmの仮想車です。出力メッシュ上で、鉄板側と反対車線の最小バンパー・腹下余裕は約0.39 mmでした。最初の短い坂が接触したため64 mmへ延長しています。長い車、低い車、異なる車輪、反りは実物で確認が必要です。
 
-**Slicer geometry import:** all three layouts imported into Bambu Studio with each object reported manifold. This is an import/layout check, not a sliced toolpath or material validation.
+実印刷、車両走行、鉄板のたわみ、強度、着脱のしやすさ、子供が扱う際の安全性は未確認です。試験片から始め、割れ・引っ掛かり・鋭い部分があれば修正してください。3歳未満や物を口に入れる子には渡さず、大人の監督下で使い、手や体重を載せないでください。
 
-**実印刷・実車での走行・鉄板のたわみ・強度・着脱のしやすさ・子供が扱う際の安全性は未確認です。** まず試験片と鉄板を確認し、道路を印刷したら手元のトミカをゆっくり往復させてください。浮き、引っ掛かり、割れ、鋭い縁があれば使用を止めて修正してください。
+## 再生成
 
-小部品の誤飲や薄い板の破損に注意してください。安全認証済みの玩具ではありません。3歳未満・物を口に入れる子には渡さず、大人の監督下で使ってください。上から手や体重をかけたり、踏んだりしないでください。実物の道路工事・覆工の設計として使用できません。
-
-## Rebuild
-
-Python 3 + NumPy + Pillow, OpenSCAD and Bambu Studio are required by the supplied macOS scripts.
+元のmacOS用スクリプトではPython 3、NumPy、Pillow、OpenSCAD、Bambu Studioを使います。
 
 ```sh
 python3 build.py
 python3 package.py
 ```
 
-`tools/kit_support.py` is the copied internal mesh/3MF utility from JP v2; do not run it as a model builder. The supplied plate STL is the authoritative unchanged reuse part. `model.scad` generates only the new road and fit coupon. `package.py` runs the scale-audit helper, verifies the current source hash and package manifest, and tests the final ZIP. See REFERENCES.md for sources and scale exceptions.
+`model.scad`は道路と試験片を生成します。鉄板STLは再利用元の形状を維持しています。`tools/kit_support.py`は内部処理用です。`package.py`は縮尺、ソースハッシュ、ハッシュ一覧を確認し、最終ZIPを検査します。参考資料と縮尺の変更点は[こちら](REFERENCES.md)です。

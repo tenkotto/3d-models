@@ -1,92 +1,74 @@
-# Terrain roads v1 — 日本の道路を参考にした起伏パーツ
+# 日本の道路を参考にした起伏パーツ
 
-Save directory / 保存先:
-`./tomica-road-terrain-v1`
+[模型一覧に戻る](../README.md)
 
-Three printable prototypes extend the existing `tomica-road-kit-v5` system. Originals are unchanged. These are scenery-inspired toy adaptations, **not surveyed replicas** of the real roads below.
+標準道路v5に接続する、ゆるい丘、2つの起伏、起伏付き90°カーブです。日本の道路景観を参考に、車体の腹擦りと既存継手を考慮して高さを調整しています。元の道路や印刷済み部品を加工せずに追加できます。新しい印刷には、裏面を修正した[平底版](../tomica-road-flat-bottom-v1/README.md)も選べます。
 
-## Print files / 印刷するファイル
+## 印刷ファイル
 
-Each variant is one piece. Print one of each desired type; STL and 3MF are alternatives, not separate components.
+各種類は一体型です。必要な種類を1個ずつ、`parts/`の同名STL・3MFから一方を選んで印刷します。
 
-| Model | Canonical file (quantity) | Approx. overall mm | Extra road rise |
-|---|---|---:|---:|
-| Gentle hill / ゆるい丘 | `parts/gentle_hill.3mf` (1) | 191 × 112 × 6.8 | 4 mm |
-| Rolling road / 2つの小さな起伏 | `parts/rolling_road.3mf` (1) | 191 × 112 × 4.30 | 1.5 mm |
-| Hill curve / 起伏付き90°カーブ | `parts/hill_curve.3mf` (1) | 151.5 × 151.5 × 4.30 | 1.5 mm |
+| 部品 | 3MF | 外寸、mm | 路面の追加高さ |
+|---|---|---|---|
+| ゆるい丘 | `parts/gentle_hill.3mf` | 191 × 112 × 6.8 | 4 mm |
+| 2つの起伏 | `parts/rolling_road.3mf` | 191 × 112 × 4.30 | 1.5 mm |
+| 起伏付き90°カーブ | `parts/hill_curve.3mf` | 151.5 × 151.5 × 4.30 | 1.5 mm |
 
-Matching `.stl` files are provided in `parts/`. Generic 3MF files contain geometry only: no printer profile, supports, filament assignment, or G-code. `plates/*_220bed.3mf` contain the same individual parts shifted 5 mm from the XY origin; they are not additional parts.
+想定ベッドは220 × 220 mmです。端に5 mm確保すると、直線は最低201 × 122 mm、カーブは161.5 × 161.5 mmが必要です。直線2種類は180 mm角に入りません。継手を保つため100%・mm単位で読み込みます。
 
-**直線2種類は180 mm角ベッドには入りません。** With a 5 mm edge allowance, the straight parts need at least 201 × 122 mm of usable rectangular space; the curve needs 161.5 × 161.5 mm. A 220 × 220 mm bed is the documented assumption, not a confirmed user printer. Do not shrink the models to fit: that changes the connectors. No split version is included.
+`plates/*_220bed.3mf`は同じ単体をXY原点から5 mmずらした配置です。`output/comparison_view_only.3mf`は比較用の組み立て場面です。3MFには形状を収録し、プリンター・材料・サポートはスライサーで指定します。画像は完成メッシュを高さの誇張なしで描画し、白は塗装例です。
 
-`output/comparison_view_only.3mf` is an arranged comparison scene, NOT a print plate. PNG images are rendered from the final exported meshes without vertical exaggeration; white is suggested paint only.
+## 日本の参考資料と既存部品
 
-## Japanese references / 実在する日本の道路
+直線の起伏は上富良野町の町道西11線「ジェットコースターの路」、カーブは芦ノ湖スカイラインの山岳道路景観を参考にしています。特定区間の測量形状の再現は行っていません。 [北海道の案内](https://www.visit-hokkaido.jp/spot/detail_10167.html)・[十勝岳ジオパーク](https://tokachidake-geopark.jp/geoname/1816/)・[神奈川県の案内資料](https://visitkanagawa.jp/media/Za8WOzftI9ysABL85l147QBEHbWdLRpvHKXJdRrJ/180_ashinokoskyline_j.pdf)
 
-- **Gentle hill and rolling road:** 上富良野町・町道西11線「ジェットコースターの路」. Its rolling straight-road character is the reference, not its exact profile. [Official Hokkaido tourism page](https://www.visit-hokkaido.jp/spot/detail_10167.html), [Tokachidake Geopark](https://tokachidake-geopark.jp/geoname/1816/).
-- **Hill curve:** 芦ノ湖スカイラインの山間を巡る道路景観. [Kanagawa official tourism guide](https://visitkanagawa.jp/media/Za8WOzftI9ysABL85l147QBEHbWdLRpvHKXJdRrJ/180_ashinokoskyline_j.pdf). The 90° footprint is inherited from the existing toy road; it does not copy a specific surveyed bend.
+既存の直線・ハーフ・カーブ・十字路・横断歩道を資料とファイルで確認し、直線とカーブの完成STLを入力に使っています。コピーは`reference/`にあります。元のv4データへの依存はありません。接続ピッチ160 mm、幅112 mm、端の路面Z=2.4 mm、白線高さ0.4 mmを維持しています。中央の裏面はZ=0まで埋め、両端の元の凹みは残しています。
 
-実物の勾配・曲率・標示寸法をそのまま縮尺化したものではありません。既存道路との接続と車体の腹擦りを優先し、起伏を小さく調整しています。White edge lines and a broken centre line retain the existing Japanese-road visual language; this is not a road-marking compliance model.
+坂の始点と終点は理論上勾配ゼロで、出力メッシュでは細かい直線区間で近似します。
 
-## What was inspected and retained
+## 縮尺と通過の確認
 
-Existing `straight`, `straight_half`, `curve`, `cross`, and crossing variants were reviewed through their files/source documentation. The actual `straight.stl` and `curve.stl` meshes are the geometry inputs. Their unchanged copies live in `reference/`; the older Downloads v4 source was unavailable, so the build does not depend on it.
+| 項目 | 模型、mm | 1/64換算 | 扱い |
+|---|---:|---|---|
+| 接続ピッチ | 160 | 10.24 m | 既存形状を維持 |
+| 道路全幅 | 112 | 7.168 m | 既存形状を維持 |
+| 白線間の片車線 | 43.5 | 2.784 m | 想定幅35 mmの車に計8.5 mm |
+| 白線幅 | 3 | 0.192 m | 模型の標示 |
+| 丘の追加高さ | 4 | 0.256 m | 遊びと接続を優先した設定 |
+| 小さい起伏の追加高さ | 1.5 | 0.096 m | 遊びと接続を優先した設定 |
+| カーブの道路中心半径 | 80 | 5.12 m | 既存の急カーブ |
+| 元の最小肉厚・白線高さ | 1.2・0.4 | 造形上の寸法 | 実物の舗装構造は表さない |
 
-- Straight pitch: 160 mm; width: 112 mm; endpoint asphalt height: 2.4 mm; markings: 0.4 mm proud.
-- Existing end tabs/sockets are retained. New central terrain is merged into the body; the central underside is filled to Z=0 for printability.
-- The original end underside cavities remain. No replacement of already printed roads, screws, glue, or loose joiners is required by the design. Actual fit remains a test-print check.
-- 坂の開始・終了は理論上勾配ゼロ。出力メッシュでは細かい直線分割で近似しています。No abrupt raised seam is introduced into the driving surface at the connection ends.
+直線の計算には、70 × 35 mm、ホイールベース40 mm、車輪半径5 mm、トレッド24 mm、前後の張り出し15 mm、最低地上高2 mmの仮想車を使います。タイヤ位置を0.1 mm、車の移動を0.5 mmで調べ、車輪の円形接触を近似しています。隣に平らな既存道路がつながる前提です。
 
-## Scale and function audit
+| 部品 | 計算上の最小車体クリアランス | サンプル上の最大勾配 |
+|---|---:|---:|
+| ゆるい丘 | 0.79 mm | 10.56% |
+| 2つの起伏 | 0.47 mm | 7.92% |
 
-Nominal scale is 1:64 scenery; Tomica vehicle sizes vary. `output/scale_audit.json` is the deterministic conversion/bed report. No official dimensional range was invented to turn an unverified reference into a PASS.
+サスペンション、タイヤ変形、全幅の接触、印刷誤差、全ての車種は計算に含みません。低い車や長い車は実物で確認してください。
 
-| Feature | Model mm | Implied full size | Basis and verdict |
-|---|---:|---:|---|
-| Straight connection pitch | 160 | 10.24 m | Existing mesh; retained |
-| Road width including margins | 112 | 7.168 m | Existing mesh; compatible scenery width |
-| Clear lane between raised lines | 43.5 | 2.784 m | Existing line positions; 35 mm car has 8.5 mm total lateral allowance on a straight |
-| Edge/centre line width | 3 | 0.192 m | Existing toy marking; not regulatory validation |
-| Hill extra height | 4 | 0.256 m | Play-tuned, not site survey |
-| Smaller extra height | 1.5 | 0.096 m | Play-tuned, not site survey |
-| Curve centre radius | 80 | 5.12 m | Existing toy radius; REVIEW for realistic public-road scale and long cars |
-| Original minimum skin/marking height | 1.2 / 0.4 | Manufacturing feature | Not scaled pavement construction |
+カーブは車輪位置の縦断面を`output/validation.json`で確認していますが、車体全体の旋回は未検証です。内側の車線中心半径56.75 mmに対し、70 × 35 mm車体の外側角は半径約82.09 mmとなり、中央線端78.5 mmを越えます。大きな車は内側車線で中央線をまたぐため、小さい車を使うか、1台ずつ通してください。
 
-### Vehicle checks / 車体の通過
+## 印刷と初回の確認
 
-The straight-road calculation uses a **hypothetical** 70 × 35 mm car, 40 mm wheelbase, 5 mm wheel radius, 24 mm wheel track, 15 mm overhangs, and 2 mm flat-ground body clearance. It samples the actual STL tire-track surfaces at 0.1 mm and car poses at 0.5 mm, using a rolling-circle contact envelope. Adjacent flat original tiles are assumed to fill the end sockets and provide a 2.4 mm-high continuation. The model does not include suspension, flexible tires, all tire-width effects, manufacturing error, or every Tomica shape.
+初回候補はPLA、0.4 mmノズル、0.2 mm積層、壁3周、Z=0の平置きです。内部はスライサーのインフィルで調整します。端の凹みのブリッジ、第一層、薄いツメ、天面の段差を確認し、必要ならブリムを使います。サポートなしの実印刷は未確認です。
 
-- Gentle hill: minimum sampled underside clearance **0.79 mm**, maximum sampled grade **10.56%**.
-- Rolling road: minimum sampled underside clearance **0.47 mm**, maximum sampled grade **7.92%**.
-- Hill curve: actual-mesh longitudinal profiles are checked in `output/validation.json`; full turning rigid-body clearance is **not** validated. At inner-lane centre radius 56.75 mm, a 70 × 35 mm body has an outer corner radius about 82.09 mm versus the 78.5 mm centre-line edge. **内側車線では大きい車が中央線をまたぐため、2台の同時すれ違いを保証しません。** Use a small car or take turns; the original tight radius is the limiting factor.
+斜面の白線は高さが変わるので、単色で印刷後に塗るか、対応スライサーで塗り分けます。一定Zでの1回の色替えでは全体を塗り分けられません。
 
-These are positive results for the stated simplified straight-road model, not physical driving approval. Low-clearance or long-wheelbase cars can still scrape. Hand-push testing is required; no downhill speed or free-rolling performance is claimed.
+造形範囲に入る場合、まず計算上の余裕が大きいゆるい丘1個から試せます。両端を既存直線へつなぎ、低い車・長い車を両車線・両方向へ手で通して、入口、頂上、出口、バンパー、腹下、車輪を確認します。カーブは1台で試してから対向通行を検討してください。
 
-## Printing and first test
+## 検証と再生成
 
-Starting point only: PLA, 0.4 mm nozzle, 0.2 mm layers, 3 walls, flat Z=0 orientation. Confirm settings in your own slicer. Central terrain is a closed solid envelope; slicer infill controls its interior. Inspect retained end-cavity bridges, first-layer adhesion, thin tabs, and top-surface stair stepping. Use a brim if needed, keeping it clear of sockets after removal. Support-free performance has not been verified.
+CADの高さ・端部・入力ハッシュ・参考資料を確認しています。STLは単一の閉じた形状、面の向き、正の体積、三角形、Z=0、寸法・接触面積、220 mmベッド範囲を検査しました。完全に対向する重複面がある場合だけ除去し、頂点移動や穴埋めは行わず記録しています。Bambu Studioの`--info`で読み込みを確認しました。
 
-白線は起伏に沿って高さが変わります。**固定Zで1回フィラメントを交換する方法は使えません。** Print in one color and paint the raised markings, or manually configure surface painting in a compatible slicer. Preview colors do not configure multi-material printing.
+ツールパス生成、実印刷、はめ合い、収縮・反り、実車の旋回、複数台の走行、耐久性、落下・衝撃、子供が扱う際の安全性は未確認です。現時点は試し刷り用の試作です。
 
-Start with one gentle hill if the bed fits: it has more simulated belly clearance than the rolling road. First fit each end to an existing straight without force, then hand-push the lowest/longest actual cars in both lanes and directions. Check entrance, crest, exit, underbody, bumper and tire clearance. Try the curve alone before using it for two-way traffic. Remove sharp strings/edges and supervise initial play. 子ども向けの耐久性・安全性認証や、落下・衝撃試験は行っていません。
-
-## Validation levels / 検証の範囲
-
-1. **CAD/source:** parameterized heights, preserved end zones, input hashes, Japanese reference attribution.
-2. **Exported mesh/bed:** closed consistently wound single-shell STLs, positive volume, no degenerate triangles, Z=0, actual dimensions/contact areas, 220 mm bed envelope. Exact opposite duplicate face pairs are cancelled only if present; no vertex relocation/hole filling is performed. Logs record this.
-3. **Slicer import:** Bambu Studio `--info` geometry checks; **not toolpath slicing**. Per-part logs included.
-4. **Physical print/fit:** not done. Socket tolerances, warping, bridges and adhesion remain open.
-5. **Motion/strength/play:** simplified straight-car calculation only. Actual turning, multiple cars, durability and child use remain unverified.
-
-The overall release status is **printable prototype / REVIEW**, not a physically validated product. The CAD audit led to preserving the old interfaces, lowering the waves, and explicitly flagging the inherited tight curve.
-
-## Rebuild
-
-Requires OpenSCAD with CGAL, Python with NumPy and Pillow, and Bambu Studio for the optional import check. On this Mac:
+元のmacOS環境ではOpenSCADのCGAL、Python、NumPy、Pillowを使い、任意の読み込み検査にBambu Studioを使います。
 
 ```sh
-~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 build.py
-~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 verify_release.py
+python3 build.py
+python3 verify_release.py
 ```
 
-`model.scad` is the editable geometry; `build.py` exports and renders it. `check_connections.scad` compares retained end zones by Boolean symmetric difference, with a 0.0001 mm³ numerical-residue tolerance for float32 STL re-tessellation. `verify_release.py` checks 3MF archives and creates the ZIP and SHA-256 manifest. The reference files are rebuild inputs, not additional new parts to print. Diagnostics in `output/` are not print files.
+編集用は`model.scad`、生成は`build.py`です。`check_connections.scad`は端部の形状差を比較し、float32の再分割に伴う体積誤差0.0001 mm³を許容します。`verify_release.py`は3MFを検査し、ZIPとハッシュ一覧を作ります。`reference/`は入力、`output/`の診断形状は検査用です。

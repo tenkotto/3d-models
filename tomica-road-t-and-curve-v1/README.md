@@ -1,5 +1,7 @@
 # T字路と2分割の90°カーブ
 
+[模型一覧に戻る](../README.md)
+
 ![印刷用メッシュから作った組立上面図](preview.png)
 
 | 印刷用3MF | 必要数 | 1枚の外寸 (mm) | PLA目安／枚 |
@@ -7,31 +9,31 @@
 | [T字路](parts/t_junction.3mf) | 1 | 191 × 151.5 × 4 | 50.0 g |
 | [45°カーブ](parts/curve_45.3mf) | 2 | 169.3 × 142.5 × 2.8 | 31.8 g |
 
-Print each tile flat at 100%. The matching STL files provide the same geometry. The 3MF files contain a single solid each. White paint on the raised markings and grey on the T-junction sidewalks reproduce the preview.
+各タイルは平置き・100%で印刷します。同名STLにも同じ形状を収録しています。3MFは各ファイルに一つの立体を収めています。凸線を白、丁字路の歩道を灰色に塗るとプレビューの配色になります。
 
 ## 組み立て
 
 1. T字路は3方向に既存の道路をつなげます。枝道から本線へ出る左側車線に停止線があります。突き当たり側は歩道です。
-2. Place both curve pieces face up. Turn the second piece 45° on the table to continue the bend, align both tabs with the opposite sockets and lower it into place. The other ends accept existing road tiles.
+2. カーブ2枚を路面が上になる向きで置きます。2枚目を台の上で45°回してカーブを続け、互いのツメと穴を合わせて上から置きます。両端には既存道路をつなげます。
 3. 入口から進行方向に160 mm、その直角方向に160 mm進んだ地点が出口の中心です。ツメまで含むカーブ2枚の外寸は231.5 × 231.5 mm。旧1枚カーブより両軸とも80 mm広く場所を取ります。
 
-## Scale and compatibility
+## 縮尺と互換性
 
-| Feature | Model | At 1:64 | Basis |
+| 項目 | 模型 | 1:64換算 | 根拠 |
 |---|---:|---:|---|
-| Road width at connections | 112 mm | 7.17 m | Existing two-lane tiles |
-| T-junction lane, centre to curb | 47.5 mm | 3.04 m | Existing compact Japanese junction |
-| Through-road connection pitch | 160 mm | 10.24 m | Existing straight |
-| Radius of each curved section, road centre | 111.72 mm | 7.15 m | Tight model-town corner with 20 mm tangents for the joints |
+| 接続部の道路幅 | 112 mm | 7.17 m | 既存の2車線道路 |
+| 丁字路の中央から縁石まで | 47.5 mm | 3.04 m | 既存の小型交差点 |
+| 本線の接続ピッチ | 160 mm | 10.24 m | 既存直線 |
+| 各カーブの道路中心半径 | 111.72 mm | 7.15 m | 継手用の20 mm直線を持つ模型用の急カーブ |
 
 三方向の配置は福島市の実在する丁字交差点を参考にし、枝道側に停止線のある住宅街向けの形に簡略化しました。カーブは手持ちのタイルの接続ピッチから半径を決めました。[国土交通省・西道路入口交差点](https://www.thr.mlit.go.jp/Bumon/J77101/homepage/fukushima_jikozero/route13/f36.html) · [警察庁・交通規制基準「一時停止」](https://www.npa.go.jp/laws/notification/koutuu/kisei/kisei20240301_1.pdf#page=152)
 
-## Verification
+## 検証
 
-- The editable OpenSCAD uses the flat-bottom kit's road meshes for the original connectors. Both final STL files are closed, single-shell solids. The 3MF unit is millimetres. The 0.5 mm underside scan found zero recessed footprint in either tile. Small numerical slivers on elevated downward faces total under 0.002 mm² per tile.
+- 編集用OpenSCADは平底版の道路メッシュから継手を取得します。最終STL2種類は単一の閉じた立体で、3MFはmm単位です。0.5 mm間隔の底面検査では両方とも凹み面積ゼロでした。高い位置の下向き面にある微小な数値誤差片は、各部品の合計0.002 mm²未満です。
 - 各接続面に既存の直線を置き、45°同士およびT字路と45°の接続も完成STLで確認しました。計算上の最大重複体積は0.000019 mm³です。
-- A swept 75 × 32 mm rectangle cleared the curbs on all six legal T-junction movements. Through both curve lanes the swept bodies cleared the painted lines and each other, checked on a 0.2 mm grid. The test models a hand-guided car and assumes those dimensions.
+- 75 × 32 mmの長方形を移動させ、丁字路の6通りの通常進路で縁石との干渉を確認しました。カーブの両車線では0.2 mm格子で、車体と白線および対向車との余裕を検査しています。手で動かす想定車の計算です。
 - 参考機種をBambu A1とし、Generic PLA、ノズル0.4 mm、積層0.2 mm、壁3周、インフィル10%のジャイロイドで最終3MFを個別スライスしました。ブリム・サポートをオフにして両方ともプレート警告0件、サポート経路0本です。全3枚の合計目安は約114 gです。
-- Ready for a test print. Actual connector fit, wheel travel, warping and repeated handling still need a physical trial.
+- 試し刷りの段階です。実物の接続、車輪の通過、反り、繰り返し着脱は未確認です。
 
-To edit geometry, open source/roads.scad beside its two reference meshes. Select t_junction or curve_45 in the part selector to export one printable tile. The default assembly is a viewing layout. The numerical results are in mesh_checks.json, layout_checks.json and slicing.json. The Python rebuild and validation scripts use the sibling flat-bottom and junction projects in the original workspace.
+`source/roads.scad`は2つの参照メッシュを隣に置いて編集します。`part`を`t_junction`または`curve_45`にすると印刷用の単体を出力できます。初期表示は組立確認用です。結果は`mesh_checks.json`・`layout_checks.json`・`slicing.json`にあります。Pythonの再生成・検査処理は、隣接する平底道路と交差点のフォルダを使います。

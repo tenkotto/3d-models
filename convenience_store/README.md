@@ -1,88 +1,76 @@
-# Seven-Eleven-inspired store / 1:64 コンビニ模型
+# コンビニ模型の初期版
 
-**Latest printable revision / 最新版:** [flat_kit/README.md](flat_kit/README.md) includes a lift-off roof cap with internal locator strips and two manually sliding entrance doors. The store footprint remains 300 × 202 mm. 以下の説明には旧固定ドア版の情報が含まれます。
+[模型一覧に戻る](../README.md)
 
-This model uses the **Seven-Eleven Misato Kamihikona store / セブン‐イレブン三郷上彦名店** as its exterior reference. The official March 15, 2024 release provides a clear photograph of the façade and glazed right corner.
+このページは固定ドアと大きめの印刷部品を使う初期構成を説明します。屋根の位置決めと手動スライドドアを備えた平面印刷キットは、[こちら](flat_kit/README.md)です。店舗の設置面積はどちらも300 × 202 mmです。
 
-- [Official source and exterior photograph](https://www.sej.co.jp/company/news_release/news/2024/202403151300.html)
-- [Full-size reference photograph](https://www.sej.co.jp/var/rev0/0008/7975/12434112450.png)
+セブン‐イレブン三郷上彦名店の外観写真を参考に、左端のレンガ調壁、大きな窓と横桟、入口、右角のガラス、3色の帯、歩道、防護柵を取り入れました。2024年3月15日の公式発表を参照し、写真は配布模型へ複製していません。 [公式発表](https://www.sej.co.jp/company/news_release/news/2024/202403151300.html)・[外観写真](https://www.sej.co.jp/var/rev0/0008/7975/12434112450.png)
 
-写真で確認した、左端のレンガ調壁、大きな窓と上部の横桟、両開き風の入口、右側へ回り込むガラス面、オレンジ・緑・赤の帯、歩道と防護柵を模型に取り入れました。写真は資料として閲覧し、配布ファイルには複製していません。
+実測図面がないため、寸法・窓の数と間隔・高さは模型として設定しました。見えない側面・背面と屋根は推定し、ロゴを簡略化しています。内部は空洞で、棚や設備はありません。細いサッシと柵は造形のため太くしています。
 
-**This is a photo-based interpretation, not a measured architectural replica.** The footprint, window counts, precise spacing and heights are model-design choices. Unseen side and rear walls and the roof treatment are inferred. The logo is a simplified hand-drawn interpretation. The interior is hollow, with no shelves or equipment. Doors are fixed.
+## 寸法と配置
 
-実測図面がないため、店舗の実寸を正確に1/64へ縮小したものではありません。1/64の車と並べるための寸法設定で、細いサッシや柵は造形しやすい太さに調整しています。
+| 項目 | 寸法 |
+|---|---|
+| 台座・歩道を含む全体 | 300 × 202 × 67 mm |
+| 建物本体 | 288 × 174 mm |
+| 建物の公称実寸換算 | 18.432 × 11.136 m |
+| 初期駐車場 | 216 × 128 mm |
+| 合計設置範囲 | 300 × 330 mm |
+| 台座厚 | 3 mm |
+| 歩道上面 | Z=5 mm、駐車場より2 mm高い |
+| 最大印刷部品の占有範囲 | 150 × 202 mm |
 
-## Dimensions and placement / 寸法と並べ方
+駐車場の車止め側へ店舗を置きます。この初期配置では、216 mm幅の駐車場を中央に寄せ、左右各42 mm余らせます。原点は店舗台座の左手前底面で、合成3MFでは店舗Y=128 mm、駐車場X=42 mmです。両者は同じ台に置き、接続ラッチはありません。300 mm幅の駐車場は[別フォルダ](../parking_300/README.md)です。
 
-| Item | Model size |
-| --- | --- |
-| Store module including sidewalk / 店舗台座込み | 300 × 202 × 67 mm |
-| Nominal building footprint / 建物本体 | 288 × 174 mm |
-| Nominal full-size equivalent / 建物の実寸換算・推定 | 18.432 × 11.136 m |
-| Existing parking / 既存の6台用駐車場 | 216 × 128 mm |
-| Combined footprint / 合計設置範囲 | 300 × 330 mm |
-| Ground slab / 台座 | 3 mm, matching the parking |
-| Sidewalk top / 歩道上面 | Z = 5 mm, 2 mm above parking |
-| Largest individual printed footprint | 150 × 202 mm |
+## 印刷部品
 
-Put the store behind the wheel-stop edge of the parking lot. Center the 216 mm parking module in front of the 300 mm store: it leaves 42 mm on each side. Both slabs sit on the same table. They are separate modules without a connecting latch.
+`print_parts/`のSTLを、同梱姿勢・Z=0・100%・mm単位で使います。
 
-原点は店舗台座の左手前・底面です。組み合わせ用3MFでは店舗をY=128 mm、駐車場をX=42 mmに配置しています。駐車場の元データとサイズは変更していません。
+| 部品 | 数 | 印刷時の外寸、mm | 用途 |
+|---|---:|---|---|
+| `shell_left.stl`・`shell_right.stl` | 各1 | 150 × 202 × 63 | 床、台座、側壁、背面 |
+| `facade_left.stl` | 1 | 144 × 58 × 4.48 | レンガ、左窓、帯、ロゴ |
+| `facade_right.stl` | 1 | 144 × 58 × 3 | 右窓、固定ドア、帯 |
+| `side_return.stl` | 1 | 58 × 30 × 3 | 右角の窓枠 |
+| `roof_left.stl`・`roof_right.stl` | 各1 | 146 × 180 × 4 | 着脱屋根 |
+| `glass_left.stl` | 任意1 | 114.6 × 41.2 × 0.5 | 左窓の裏板 |
+| `glass_right.stl` | 任意1 | 141.4 × 41.2 × 0.5 | 右窓の裏板 |
+| `glass_side.stl` | 任意1 | 41.2 × 25.6 × 0.5 | 角の窓の裏板 |
+| `rail.stl` | 6 | 約25.8 × 15.70 × 1.55 | 防護柵 |
+| `mat.stl` | 1 | 32 × 6 × 0.5 | 入口マット |
 
-## Files / ファイル
+## 組み立て
 
-- `print_parts/*.stl`: use these for printing; already oriented and moved onto Z=0. Print one of each, except **six copies of `rail.stl`**.
-- `output/store_assembled.3mf`: colored model in its assembled position, for inspection and reference. Colors are not assigned to printer filaments.
-- `output/store_assembled.stl`: assembled geometry for viewing; use the separated parts for printing and a removable roof.
-- `output/store_with_parking.3mf`: store and original parking arranged together for viewing; not a printer-specific project.
-- `output/store_with_parking.png`, `store_preview.png`, `store_front.png`: previews rendered from the actual exported meshes.
-- `output/decals_A4.svg`: full-size, editable fascia, logo and window stickers.
-- `output/glazing_templates_A4.svg`: full-size clear-window cutting templates.
-- `store.scad`: editable CAD source; `part` selects individual parts, `print_orientation` selects the flat print orientation.
-- `output/validation.json`: topology, dimensions, print orientation and parking-file integrity checks.
+1. 左右の本体を平面上で接着し、幅300 mmにします。接合面は平らな突き合わせです。
+2. 正面の左右パネルを接着し、X=6〜294 mm、前面Y=20 mm、下面Z=5 mmに置きます。正面から見てレンガが左です。
+3. 正面の裏、Y=22.4〜50 mmに右角の窓枠を取り付け、帯の高さを合わせます。
+4. 窓枠の裏へ窓を付けます。厚さ0.2〜0.5 mmの透明板を型紙で切り出すか、任意のガラスSTLを使えます。プレビューではガラスを水色の面で表示しています。
+5. 屋根の左右を接着し、壁と正面パネルへ載せます。この版の屋根には位置決めリップやラッチがありません。取り外す場合は壁へ接着しません。
+6. 柵6個を歩道の穴へ差し込みます。脚中心の間隔は24 mm、穴径2.2 mm、柵径1.8 mmで、片側0.2 mmの公称隙間です。先に1個で試してください。
+7. マットを置き、必要なら窓と帯のデカールを貼ります。「たばこ・酒」などは模型部品をデカールで仕上げます。
 
-## Parts and assembly / パーツと組み立て
+## 印刷とファイル
 
-| Print file | Copies | Size in print orientation, mm | Use |
-| --- | ---: | --- | --- |
-| `shell_left.stl` / `shell_right.stl` | 1 each | 150 × 202 × 63 | Base, floor, side and back walls |
-| `facade_left.stl` | 1 | 144 × 58 × 4.48 | Brick, left windows, fascia and logo |
-| `facade_right.stl` | 1 | 144 × 58 × 3 | Right windows, door and fascia |
-| `side_return.stl` | 1 | 58 × 30 × 3 | Glazed right corner frame |
-| `roof_left.stl` / `roof_right.stl` | 1 each | 146 × 180 × 4 | Removable roof halves |
-| `glass_left.stl` | optional 1 | 114.6 × 41.2 × 0.5 | Opaque/transparent printed window backing |
-| `glass_right.stl` | optional 1 | 141.4 × 41.2 × 0.5 | Right window backing |
-| `glass_side.stl` | optional 1 | 41.2 × 25.6 × 0.5 | Corner window backing |
-| `rail.stl` | **6** | about 25.8 × 15.70 × 1.55 | Flattened rear face for printing |
-| `mat.stl` | 1 | 32 × 6 × 0.5 | Door mat |
+初回候補は0.4 mmノズル・0.16〜0.2 mm積層です。0.6 mmノズルでは0.4 mmの目地やロゴ細部が失われる場合があります。最大150 × 202 mmにブリム・スカートを含む余裕が必要です。薄い窓とマットは板材で代用できます。
 
-1. Glue the two shell halves along their straight center edges, on a flat surface. Their combined width is 300 mm. These are plain butt joints, not snap fits.
-2. Glue the two façade halves together, then set them on the sidewalk. The façade extends from X=6 to X=294 mm, with its front at Y=20 mm and bottom at Z=5 mm. Keep the brick wall on the left when viewed from the front.
-3. Add the right corner return behind the façade, from Y=22.4 to 50 mm. Align its stripes with the front stripes.
-4. Attach the glazing behind the frames. For a more realistic finish, use clear sheet cut from the templates instead of printing the three glass STL parts.
-5. Join the two roof halves to each other. Rest the completed roof on top of the walls and fascia. **Do not glue it to the walls if you want it removable.** There is no friction-fit locating rim or latch.
-6. Insert six guardrails into the sidewalk holes. Their straight leg centers are 24 mm apart. The 2.2 mm sockets allow 0.2 mm radial clearance around the nominal 1.8 mm rails. Dry-fit first; these clearances have not been physically tested.
-7. Add the mat at the entrance and apply the optional window/fascia decals.
+- `output/store_assembled.3mf`・`store_assembled.stl`は組み立て確認用です。色は材料への割り当てを表しません。
+- `output/store_with_parking.3mf`は初期駐車場との配置です。
+- `output/store_with_parking.png`・`store_preview.png`・`store_front.png`は完成メッシュの図です。
+- `output/decals_A4.svg`は帯・ロゴ・窓のラベル、`glazing_templates_A4.svg`は透明板の型紙です。A4実寸で印刷し、50 mmの検尺線を測ります。
+- `store.scad`の`part`で部品、`print_orientation`で平面印刷姿勢を選びます。
+- `output/validation.json`は形状・寸法・姿勢・元駐車場との照合、`assembly_clearance_checks.json`は干渉の検査結果です。
 
-透明板は厚さ0.2～0.5 mm程度を想定し、窓枠の裏側へ貼る構成です。印刷用のガラスSTLは代替品です。カラーのプレビューではガラスを水色の不透明面として表示しています。窓の帯と「たばこ・酒」表示は3MFの見本に含めていますが、印刷部品ではデカールで仕上げます。
+## 再生成と検証
 
-## Printing / 印刷
+OpenSCADで部品を出力します。画像生成にはNumPyとPillowが必要です。
 
-Import the part STLs at **100%, in millimeters**. Do not scale by 1/64 again. The supplied orientations put the façade backs and the flattened rail backs on the bed. The roof has a flat underside and prints with its raised parapet upward. The shells print upright with an open front and top.
+```sh
+python3 build_store.py
+python3 make_templates.py
+python3 render_store.py
+```
 
-A 0.4 mm nozzle with 0.16–0.2 mm layers is a starting point, not a tested printer profile. A 0.6 mm nozzle may lose the 0.4 mm mortar grooves and small logo detail. Use decals for the tiny lettering. Thin glass and mat plates can be replaced by sheet material.
+閉じた形状、面の向き、正の体積、各印刷部品が一つの立体であること、印刷外寸、組立外寸、元駐車場の形状維持を検査しています。正面と右角、屋根と壁、窓と枠、柵と穴を含む8組の接合部も検査し、意図した面接触を許容しながら、立体干渉を0.001 mm³未満に制限しています。
 
-最大パーツは150 × 202 mmです。造形範囲に加え、ブリムやスカートの余裕も確認してください。柵は細いため、6個を作る前に1個を試し印刷して差し込みを確認すると調整しやすくなります。
-
-Print SVG sheets on A4 at actual size, with fit-to-page disabled. Measure the 50 mm calibration line before cutting. SVG colors and printed colors may differ from the screen.
-
-## Validation and rebuild / 検証と再生成
-
-`python3 build_store.py` exports all parts and verifies closed edges, consistent winding, positive volume, one connected solid per printable file, bed dimensions and total assembled dimensions. It also checks that the original parking STL remains unchanged.
-
-The build also checks eight nominal assembly interfaces, including the façade/corner, roof/body, glazing/frame and rail/socket pairs. Intersections must have less than 0.001 mm³ of solid volume; intended surface contacts are allowed. Results are saved in `output/assembly_clearance_checks.json`. These are CAD interference checks, not a guarantee of physical fit.
-
-Run `python3 make_templates.py` to regenerate SVG sheets. Run `python3 render_store.py` in an environment with Pillow and NumPy to regenerate the three previews and the combined 3MF. OpenSCAD is required for model export.
-
-**実施済みなのはCAD・メッシュの検証です。** スライサーでの確認、試し印刷、接着・透明板・柵の実物フィット、実店舗の寸法照合は未実施です。プリンター固有の設定やG-codeは含めていません。
+スライサー、実印刷、接着、透明板・柵の実物のはめ合い、実店舗の実測寸法との照合は未実施です。
